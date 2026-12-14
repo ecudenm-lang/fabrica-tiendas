@@ -1,0 +1,11 @@
+{
+  "startUrls": [
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" }
+  ],
+  "type": "posts", "sort": "top", "time": "year",
+  "maxItems": 400, "maxPostCount": 90, "maxComments": 20,
+  "proxy": { "useApifyProxy": true }
+}

@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Atribución real · Marca2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f6f8; --panel:#fff; --ink:#14171c; --muted:#667085; --line:#e5e7eb; --soft:#f1f3f6;
+  --meta:#1f5eff; --meta-soft:#c9d7ff; --ok:#067647; --ok-bg:#e8f6ee; --bad:#b42318; --bad-bg:#fdeceb;
+  --warn:#9a5b00; --warn-bg:#fff4e0; --bar:#d0d5dd;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1115; --panel:#171a21; --ink:#e7e9ee; --muted:#98a2b3; --line:#2a2f3a; --soft:#1e222b;
+    --meta:#6b95ff; --meta-soft:#2c3d6e; --ok:#75e0a7; --ok-bg:#0f2a1c; --bad:#fda29b; --bad-bg:#3a1512;
+    --warn:#fdc66b; --warn-bg:#3a2a0d; --bar:#3a404c;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1115; --panel:#171a21; --ink:#e7e9ee; --muted:#98a2b3; --line:#2a2f3a; --soft:#1e222b;
+  --meta:#6b95ff; --meta-soft:#2c3d6e; --ok:#75e0a7; --ok-bg:#0f2a1c; --bad:#fda29b; --bad-bg:#3a1512;
+  --warn:#fdc66b; --warn-bg:#3a2a0d; --bar:#3a404c;
+}
+*{box-sizing:border-box}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:14px/1.45 Inter,tienda-xx,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 16px 64px}
+h1{font-size:20px;margin:0;letter-spacing:-.01em}
+h2{font-size:15px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:12.5px;margin:0 0 12px}
+.muted{color:var(--muted)}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.sync{display:flex;gap:10px;align-items:center;font-size:12.5px;color:var(--muted)}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:6px 11px}
+button:hover{border-color:var(--muted)}
+button.on{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:16px}
+.chips input{font:inherit;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:5px 8px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:16px}
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi .l{font-size:12px;color:var(--muted);margin-bottom:6px}
+.kpi .v{font-size:24px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:12px;color:var(--muted);margin-top:4px}
+.kpi.hero{border-color:var(--meta)}
+.kpi.hero .v{color:var(--meta)}
+.row2{display:grid;grid-template-columns:5fr 7fr;gap:12px;margin-bottom:16px}
+@media (max-width:980px){.row2{grid-template-columns:1fr}}
+.canal{display:grid;grid-template-columns:150px 1fr 64px;gap:10px;align-items:center;padding:5px 0;font-size:13px}
+.canal .b{height:10px;border-radius:5px;background:var(--soft);overflow:hidden}
+.canal .b i{display:block;height:100%;background:var(--bar)}
+.canal.meta .b i{background:var(--meta)}
+.canal .n{text-align:right;font-variant-numeric:tabular-nums}
+.canal .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{font-size:11.5px;font-weight:600;color:var(--muted);background:var(--soft);position:sticky;top:0;cursor:pointer;user-select:none}
+th:first-child,td:first-child,th.tl,td.tl{text-align:left}
+tr:last-child td{border-bottom:0}
+td.nm{max-width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{display:inline-block;padding:1px 7px;border-radius:999px;font-size:11.5px;font-weight:600}
+.tag.ok{background:var(--ok-bg);color:var(--ok)}
+.tag.bad{background:var(--bad-bg);color:var(--bad)}
+.tag.warn{background:var(--warn-bg);color:var(--warn)}
+.sec{margin-top:22px}
+.secHead{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;justify-content:space-between;margin-bottom:8px}
+.secHead input[type=search]{font:inherit;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:6px 10px;min-width:220px}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--muted);margin:6px 0 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+svg text{fill:var(--muted);font-size:10.5px}
+.login{max-width:360px;margin:16vh auto;padding:24px}
+.login input{width:100%;font:inherit;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:10px;margin:12px 0}
+.err{color:var(--bad);font-size:13px}
+.foot{margin-top:28px;font-size:12px;color:var(--muted);line-height:1.6}
+.small{font-size:11.5px;color:var(--muted)}
+.cpa-sub{display:block;font-size:11px;color:var(--muted)}
+tr.lv0 td{font-weight:600;background:var(--panel)}
+tr.lv1 td{background:var(--soft)}
+tr.lv2 td{font-size:12.5px}
+td.tree{text-align:left;white-space:normal;min-width:300px;max-width:460px;line-height:1.3}
+td.tree .ind{display:inline-block}
+td.tree .tg{display:inline-block;width:16px;color:var(--muted);cursor:pointer}
+tr.clic{cursor:pointer}
+.est{font-size:10.5px;color:var(--muted);font-weight:500}
+</style>
+</head>
+<body>
+<div id="login" class="login card" hidden>
+  <h1>Atribución real · Marca2</h1>
+  <p class="muted">De dónde vienen las ventas y cuánto cuesta de verdad cada una.</p>
+  <input id="clave" type="password" placeholder="Clave" autocomplete="current-password">
+  <button id="entrar" class="on" style="width:100%">Entrar</button>
+  <p id="lerr" class="err"></p>
+</div>
+
+<div id="app" class="wrap" hidden>
+  <div class="top">
+    <div>
+      <h1>Atribución real · Marca2 Chile</h1>
+      <div class="small">Ventas de Shopify cruzadas con la utm de cada visita · gasto y «compras según Meta» de ADC12</div>
+    </div>
+    <div class="sync"><span id="sync">—</span><button id="refrescar">Actualizar ahora</button></div>
+  </div>
+
+  <div class="chips" id="chips">
+    <button data-r="hoy">Hoy</button><button data-r="ayer">Ayer</button><button data-r="7">7 días</button>
+    <button data-r="14">14 días</button><button data-r="30">30 días</button><button data-r="mes">Este mes</button>
+    <span class="muted" style="margin-left:6px">o</span>
+    <input type="date" id="d1"> <span class="muted">a</span> <input type="date" id="d2">
+  </div>
+
+  <div class="grid" id="kpis"></div>
+
+  <div class="row2">
+    <div class="card">
+      <h2>De dónde vienen las ventas</h2>
+      <p class="sub">Canal de la ÚLTIMA visita antes de comprar (Shopify). «entró por Meta» = su primera visita fue por un anuncio.</p>
+      <div id="canales"></div>
+    </div>
+    <div class="card">
+      <h2>Meta: lo que dice vs lo real, por día</h2>
+      <p class="sub">Barras claras = compras que se atribuye Meta · barras azules = ventas con último clic en un anuncio.</p>
+      <div id="chart"></div>
+      <div class="legend"><span><i style="background:var(--meta-soft)"></i>Meta dice</span><span><i style="background:var(--meta)"></i>Reales (último clic)</span></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="secHead">
+      <div><h2>Campañas › adsets › anuncios</h2><p class="sub" style="margin:0">Como en Ads Manager, pero con las ventas reales. Toca una campaña para ver sus adsets y un adset para ver sus anuncios. Color del CPA real: verde = más barato que el promedio real de la cuenta, rojo = 30% o más caro.</p></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+        <button id="abrirTodo">Abrir todo</button><button id="cerrarTodo">Cerrar todo</button>
+        <input type="search" id="buscarArbol" placeholder="Buscar campaña, adset o anuncio…">
+      </div>
+    </div>
+    <div class="tw" style="max-height:720px"><table id="tarbol"></table></div>
+  </div>
+
+  <div class="sec">
+    <div class="secHead">
+      <div><h2>Por batch</h2><p class="sub" style="margin:0">Un batch = su número dentro de una campaña. «Asistidas» = entraron por ese batch y compraron por otro canal.</p></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+        <label class="small"><input type="checkbox" id="solonuevos"> Solo lanzados en el rango</label>
+        <input type="search" id="buscar" placeholder="Buscar batch, campaña o ángulo…">
+      </div>
+    </div>
+    <div class="tw" style="max-height:640px"><table id="tbatch"></table></div>
+  </div>
+
+  <div class="foot" id="foot"></div>
+</div>
+
+<script>
+const URL_SB = 'https://PROYECTO.supabase.co';
+const ANON = '__ANON__';
+const $ = s => document.querySelector(s);
+const fmtN = n => Math.round(n || 0).toLocaleString('es-CL');
+const fmtUSD = n => (n == null || !isFinite(n)) ? '—' : 'US$' + (Math.round(n * 10) / 10).toLocaleString('es-CL', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+const fmtCLP = n => '$' + Math.round(n || 0).toLocaleString('es-CL');
+const fmtX = n => (n == null || !isFinite(n)) ? '—' : n.toLocaleString('es-CL', {minimumFractionDigits: 1, maximumFractionDigits: 1}) + '×';
+const pct = (a, b) => b ? Math.round(a / b * 100) + '%' : '—';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hoyCL = () => new Date().toLocaleDateString('en-CA', {timeZone: 'America/Santiago'});
+const addD = (iso, n) => { const d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+let ARBOL = null, ABIERTOS = new Set(), CLAVE = null, RANGO = '7', DATA = null, SORT = {camp: ['gasto', -1], batch: ['gasto', -1]};
+try { CLAVE = localStorage.getItem('attr_clave'); RANGO = localStorage.getItem('attr_rango') || '7'; } catch (e) {}
+
+async function rpc(fn, args) {
+  const r = await fetch(URL_SB + '/rest/v1/rpc/' + fn, {method: 'POST',
+    headers: {'apikey': ANON, 'Authorization': 'Bearer ' + ANON, 'Content-Type': 'application/json'}, body: JSON.stringify(args)});
+  const t = await r.text(); let j; try { j = JSON.parse(t); } catch (e) { j = t; }
+  if (!r.ok) throw new Error((j && j.message) || t);
+  return j;
+}
+function rango() {
+  const h = hoyCL();
+  if (RANGO === 'hoy') return [h, h];
+  if (RANGO === 'ayer') return [addD(h, -1), addD(h, -1)];
+  if (RANGO === 'mes') return [h.slice(0, 8) + '01', h];
+  if (RANGO === 'custom') return [$('#d1').value, $('#d2').value];
+  return [addD(h, -(Number(RANGO) - 1)), h];
+}
+async function carga() {
+  const [a, b] = rango(); $('#d1').value = a; $('#d2').value = b;
+  document.querySelectorAll('#chips button').forEach(x => x.classList.toggle('on', x.dataset.r === RANGO));
+  $('#kpis').innerHTML = '<div class="card muted">Cargando…</div>';
+  try {
+    const [d1, d2] = await Promise.all([rpc('vt_attr_datos', {clave: CLAVE, desde: a, hasta: b}), rpc('vt_attr_arbol', {clave: CLAVE, desde: a, hasta: b})]);
+    DATA = d1; ARBOL = d2; pinta();
+  }
+  catch (e) {
+    if (/clave/i.test(e.message)) { try { localStorage.removeItem('attr_clave'); } catch (x) {} return login('Clave incorrecta'); }
+    $('#kpis').innerHTML = '<div class="card err">Error: ' + esc(e.message) + '</div>';
+  }
+}
+function hace(iso) {
+  if (!iso) return 'nunca';
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  return m < 1 ? 'recién' : m < 60 ? 'hace ' + m + ' min' : 'hace ' + Math.round(m / 60) + ' h';
+}
+function cpa(g, n) { return n ? g / n : null; }
+function pinta() {
+  const d = DATA, m = d.meta, fx = Number(d.fx) || 940, t = d.total;
+  const st = d.status || {};
+  $('#sync').innerHTML = 'Pedidos actualizados ' + hace(st.ultimo_ok) + (st.error ? ' · <span class="err">' + esc(st.error) + '</span>' : '');
+  const cReal = cpa(m.gasto, m.reales); CPA_PROM = cReal; const cMeta = cpa(m.gasto, m.compras_meta), infl = m.reales ? m.compras_meta / m.reales : null;
+  const roasR = m.gasto ? (m.ingresos_reales / fx) / m.gasto : null;
+  const cAsis = cpa(m.gasto, m.reales + m.asistidas);
+  $('#kpis').innerHTML = [
+    ['Ventas de la tienda', fmtN(t.pedidos), fmtCLP(t.ingresos) + (t.early ? ' · ' + fmtN(t.early) + ' del Early' : ''), ''],
+    ['Ventas reales de Meta', fmtN(m.reales), pct(m.reales, t.pedidos) + ' de la tienda · Meta dice ' + fmtN(m.compras_meta) + ' (' + fmtX(infl) + ')', ''],
+    ['CPA real', fmtUSD(cReal), 'Meta dice ' + fmtUSD(cMeta) + ' · con asistidas ' + fmtUSD(cAsis), 'hero'],
+    ['ROAS real', roasR == null ? '—' : roasR.toLocaleString('es-CL', {maximumFractionDigits: 2}), fmtCLP(m.ingresos_reales) + ' de ventas con último clic en Meta', ''],
+    ['Gasto en Meta', fmtUSD(m.gasto), fmtN(m.asistidas) + ' asistidas · ' + pct(m.nuevos, m.reales) + ' clientes nuevos', '']
+  ].map(([l, v, s, c]) => `<div class="card kpi ${c}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
+
+  let can = (d.canales || []).slice();
+  const umbral = t.pedidos * 0.01, chicos = can.filter(c => c.pedidos < umbral && c.canal !== 'Meta (anuncios)');
+  if (chicos.length > 1) {
+    can = can.filter(c => !chicos.includes(c));
+    can.push({canal: 'Otros (' + chicos.length + ' canales)', pedidos: chicos.reduce((a, c) => a + c.pedidos, 0),
+      ingresos: chicos.reduce((a, c) => a + Number(c.ingresos), 0), entro_por_meta: chicos.reduce((a, c) => a + c.entro_por_meta, 0),
+      titulo: chicos.map(c => c.canal + ': ' + c.pedidos).join(' · ')});
+  }
+  const mx = Math.max(1, ...can.map(c => c.pedidos));
+  $('#canales').innerHTML = can.map(c => `<div class="canal ${c.canal === 'Meta (anuncios)' ? 'meta' : ''}">
+      <div class="nm" title="${esc(c.titulo || c.canal)}">${esc(c.canal)}</div>
+      <div><div class="b"><i style="width:${(c.pedidos / mx * 100).toFixed(1)}%"></i></div>
+        <div class="small">${fmtCLP(c.ingresos)}${c.entro_por_meta ? ' · ' + fmtN(c.entro_por_meta) + ' entró por Meta' : ''}</div></div>
+      <div class="n"><b>${fmtN(c.pedidos)}</b><div class="small">${pct(c.pedidos, t.pedidos)}</div></div></div>`).join('') || '<p class="muted">Sin ventas.</p>';
+
+  chart(d.dias || []);
+  tablaArbol(); tablaBatch();
+  $('#foot').innerHTML = `<b>Cómo se lee.</b> «Meta dice» = compras que Meta se atribuye (clic en 7 días o vista en 1 día), aunque la persona haya terminado comprando por Google, un correo o directo. «Reales» = la última visita antes de comprar vino de un anuncio (utm o fbclid). «Asistidas» = la primera visita fue por un anuncio, pero cerró por otro canal. Pesos a dólares: ${fx} CLP/USD. El gasto viene de la Growth Guide (se actualiza cada hora); los pedidos cada 15 minutos.`;
+}
+function chart(dias) {
+  if (!dias.length) { $('#chart').innerHTML = ''; return; }
+  const W = 640, H = 190, P = 22, n = dias.length, mx = Math.max(1, ...dias.map(x => Math.max(x.meta_dice, x.meta_real)));
+  const bw = (W - P) / n, g = Math.min(18, bw * 0.38);
+  let s = `<svg viewBox="0 0 ${W} ${H + 22}" width="100%" role="img" aria-label="Meta dice vs reales por día">`;
+  dias.forEach((x, i) => {
+    const cx = P + i * bw + bw / 2, h1 = x.meta_dice / mx * H, h2 = x.meta_real / mx * H;
+    s += `<rect x="${cx - g}" y="${H - h1}" width="${g}" height="${h1}" rx="2" fill="var(--meta-soft)"><title>${x.dia}: Meta dice ${x.meta_dice}</title></rect>`;
+    s += `<rect x="${cx}" y="${H - h2}" width="${g}" height="${h2}" rx="2" fill="var(--meta)"><title>${x.dia}: reales ${x.meta_real} · gasto ${fmtUSD(x.gasto)} · CPA real ${fmtUSD(cpa(x.gasto, x.meta_real))}</title></rect>`;
+    if (n <= 16 || i % Math.ceil(n / 12) === 0) s += `<text x="${cx}" y="${H + 14}" text-anchor="middle">${x.dia.slice(8, 10)}/${x.dia.slice(5, 7)}</text>`;
+  });
+  s += `<text x="0" y="10">${fmtN(mx)}</text><line x1="${P}" x2="${W}" y1="${H}" y2="${H}" stroke="var(--line)"/></svg>`;
+  $('#chart').innerHTML = s;
+}
+// color del CPA real contra el CPA real PROMEDIO de la cuenta en el rango
+let CPA_PROM = null;
+function tag(cReal) {
+  if (cReal == null || !CPA_PROM) return '';
+  const r = cReal / CPA_PROM;
+  return r <= 0.85 ? 'ok' : r >= 1.3 ? 'bad' : 'warn';
+}
+function cabecera(id, cols, key) {
+  return '<tr>' + cols.map(([k, l, cls]) => `<th class="${cls || ''}" data-k="${k}" data-t="${key}">${l}${SORT[key][0] === k ? (SORT[key][1] < 0 ? ' ↓' : ' ↑') : ''}</th>`).join('') + '</tr>';
+}
+function ordena(arr, key) {
+  const [k, dir] = SORT[key];
+  return arr.slice().sort((a, b) => { const x = a[k], y = b[k]; if (x == null) return 1; if (y == null) return -1;
+    return (typeof x === 'string' ? x.localeCompare(y) : x - y) * dir; });
+}
+function enriquece(x, fx) {
+  x.cpa_real = cpa(x.gasto, x.reales); x.cpa_meta = cpa(x.gasto, x.compras_meta);
+  x.infl = x.reales ? x.compras_meta / x.reales : null; x.roas = x.gasto ? (x.ingresos / fx) / x.gasto : null;
+  return x;
+}
+function nodo(id, nombre, nivel) { return {id, nombre, nivel, g: 0, m: 0, r: 0, i: 0, nu: 0, as: 0, hijos: new Map(), lanz: null, est: null}; }
+function suma(n, f) { n.g += f.g; n.m += f.m; n.r += f.r; n.i += Number(f.i); n.nu += f.nu; n.as += f.as; }
+function construyeArbol() {
+  const raiz = new Map();
+  (ARBOL && ARBOL.filas || []).forEach(f => {
+    const ck = f.c || '(sin campaña)', sk = f.s || '(adset sin identificar)', ak = f.a || '(anuncio sin identificar)';
+    if (!raiz.has(ck)) raiz.set(ck, nodo('c:' + ck, f.cn || ck, 0));
+    const c = raiz.get(ck);
+    if (!c.hijos.has(sk)) c.hijos.set(sk, nodo('s:' + sk, f.sn || sk, 1));
+    const s = c.hijos.get(sk);
+    if (!s.hijos.has(ak)) s.hijos.set(ak, nodo('a:' + ak, f.an || ak, 2));
+    const a = s.hijos.get(ak);
+    a.lanz = f.lanz; a.est = f.est;
+    [c, s, a].forEach(n => suma(n, f));
+    if (f.lanz && (!s.lanz || f.lanz < s.lanz)) s.lanz = f.lanz;
+  });
+  return raiz;
+}
+function filaArbol(n, fx, tieneHijos) {
+  const cR = cpa(n.g, n.r), cM = cpa(n.g, n.m), infl = n.r ? n.m / n.r : null, roas = n.g ? (n.i / fx) / n.g : null;
+  const abierto = ABIERTOS.has(n.id);
+  const lz = n.lanz ? n.lanz.slice(8, 10) + '/' + n.lanz.slice(5, 7) : '';
+  return `<tr class="lv${n.nivel} ${tieneHijos ? 'clic' : ''}" data-id="${esc(n.id)}">
+    <td class="tree"><span class="ind" style="width:${n.nivel * 18}px"></span><span class="tg">${tieneHijos ? (abierto ? '▾' : '▸') : ''}</span>${esc(n.nombre)}${n.est && n.est !== 'ACTIVE' ? ' <span class="est">' + esc(n.est.toLowerCase()) + '</span>' : ''}</td>
+    <td>${lz}</td><td>${fmtUSD(n.g)}</td><td>${fmtN(n.m)}</td><td><b>${fmtN(n.r)}</b></td><td>${fmtX(infl)}</td>
+    <td>${fmtUSD(cM)}</td><td><span class="tag ${tag(cR)}">${fmtUSD(cR)}</span></td><td>${fmtN(n.as)}</td>
+    <td>${n.r ? pct(n.nu, n.r) : '—'}</td><td>${fmtCLP(n.i)}</td><td>${roas == null ? '—' : roas.toFixed(2)}</td></tr>`;
+}
+function tablaArbol() {
+  const fx = Number(DATA.fx) || 940, q = ($('#buscarArbol').value || '').toLowerCase().trim();
+  const raiz = construyeArbol();
+  const orden = m => [...m.values()].sort((a, b) => b.g - a.g || b.r - a.r);
+  const coincide = n => !q || n.nombre.toLowerCase().includes(q) || [...n.hijos.values()].some(coincide);
+  let h = '<tr><th class="tl">Nombre</th><th>Lanzado</th><th>Gasto</th><th>Meta dice</th><th>Reales</th><th>Inflado</th><th>CPA Meta</th><th>CPA real</th><th>Asistidas</th><th>Nuevos</th><th>Ventas reales</th><th>ROAS real</th></tr>';
+  orden(raiz).filter(coincide).forEach(c => {
+    h += filaArbol(c, fx, c.hijos.size > 0);
+    if (ABIERTOS.has(c.id) || q) orden(c.hijos).filter(coincide).forEach(s => {
+      h += filaArbol(s, fx, s.hijos.size > 0);
+      if (ABIERTOS.has(s.id) || q) orden(s.hijos).filter(n => !q || coincide(n) || s.nombre.toLowerCase().includes(q) || c.nombre.toLowerCase().includes(q)).forEach(a => { h += filaArbol(a, fx, false); });
+    });
+  });
+  $('#tarbol').innerHTML = h;
+}
+function tablaBatch() {
+  const fx = Number(DATA.fx) || 940, q = ($('#buscar').value || '').toLowerCase().trim(), solo = $('#solonuevos').checked;
+  let rows = (DATA.batches || []).map(x => enriquece({...x}, fx)).filter(x => x.gasto > 0.5 || x.reales > 0);
+  if (solo) rows = rows.filter(x => x.lanzado && x.lanzado.slice(0, 10) >= DATA.desde);
+  if (q) rows = rows.filter(x => [x.nombre, x.campanas, x.concepto].join(' ').toLowerCase().includes(q));
+  rows = ordena(rows, 'batch');
+  const cols = [['batch_n', 'Batch', 'tl'], ['concepto', 'Ángulo', 'tl'], ['campanas', 'Campaña', 'tl'], ['lanzado', 'Lanzado'],
+    ['gasto', 'Gasto'], ['compras_meta', 'Meta dice'], ['reales', 'Reales'], ['cpa_real', 'CPA real'], ['cpa_meta', 'CPA Meta'],
+    ['infl', 'Inflado'], ['asistidas', 'Asistidas'], ['nuevos', 'Nuevos'], ['roas', 'ROAS real']];
+  $('#tbatch').innerHTML = cabecera('tbatch', cols, 'batch') + rows.map(x => `<tr>
+    <td class="tl"><b>${esc(x.nombre)}</b></td><td class="tl nm" title="${esc(x.concepto || '')}">${esc(x.concepto || '')}</td><td class="tl">${esc(x.campanas || '')}</td>
+    <td>${x.lanzado ? x.lanzado.slice(8, 10) + '/' + x.lanzado.slice(5, 7) : '—'}</td>
+    <td>${fmtUSD(x.gasto)}</td><td>${fmtN(x.compras_meta)}</td><td><b>${fmtN(x.reales)}</b></td>
+    <td><span class="tag ${tag(x.cpa_real)}">${fmtUSD(x.cpa_real)}</span></td><td>${fmtUSD(x.cpa_meta)}</td>
+    <td>${fmtX(x.infl)}</td><td>${fmtN(x.asistidas)}</td><td>${x.reales ? pct(x.nuevos, x.reales) : '—'}</td>
+    <td>${x.roas == null ? '—' : x.roas.toFixed(2)}</td></tr>`).join('') || '<tr><td class="tl muted">Sin batches en el rango.</td></tr>';
+}
+document.addEventListener('click', e => {
+  const th = e.target.closest('th[data-k]'); if (!th) return;
+  const key = th.dataset.t, k = th.dataset.k;
+  SORT[key] = [k, SORT[key][0] === k ? -SORT[key][1] : (['nombre', 'concepto', 'campanas'].includes(k) ? 1 : -1)];
+  tablaBatch();
+});
+$('#chips').addEventListener('click', e => {
+  const b = e.target.closest('button[data-r]'); if (!b) return;
+  RANGO = b.dataset.r; try { localStorage.setItem('attr_rango', RANGO); } catch (x) {} carga();
+});
+['#d1', '#d2'].forEach(s => $(s).addEventListener('change', () => { if ($('#d1').value && $('#d2').value) { RANGO = 'custom'; carga(); } }));
+$('#buscar').addEventListener('input', () => DATA && tablaBatch());
+$('#buscarArbol').addEventListener('input', () => DATA && tablaArbol());
+$('#tarbol').addEventListener('click', e => {
+  const tr = e.target.closest('tr.clic'); if (!tr) return;
+  const id = tr.dataset.id; ABIERTOS.has(id) ? ABIERTOS.delete(id) : ABIERTOS.add(id); tablaArbol();
+});
+$('#abrirTodo').addEventListener('click', () => { (ARBOL && ARBOL.filas || []).forEach(f => { ABIERTOS.add('c:' + (f.c || '(sin campaña)')); ABIERTOS.add('s:' + (f.s || '(adset sin identificar)')); }); tablaArbol(); });
+$('#cerrarTodo').addEventListener('click', () => { ABIERTOS.clear(); tablaArbol(); });
+$('#solonuevos').addEventListener('change', () => DATA && tablaBatch());
+$('#refrescar').addEventListener('click', async () => {
+  const b = $('#refrescar'); b.disabled = true; b.textContent = 'Actualizando…';
+  try { const r = await rpc('vt_attr_sincronizar', {clave: CLAVE});
+    if (r && r.ok === false) b.textContent = 'Espera 2 min'; else { await new Promise(r => setTimeout(r, 9000)); await carga(); b.textContent = 'Actualizar ahora'; } }
+  catch (e) { b.textContent = 'Error'; }
+  setTimeout(() => { b.disabled = false; b.textContent = 'Actualizar ahora'; }, 15000);
+});
+function login(msg) {
+  $('#app').hidden = true; $('#login').hidden = false; $('#lerr').textContent = msg || ''; $('#clave').focus();
+}
+async function entrar() {
+  CLAVE = $('#clave').value.trim(); if (!CLAVE) return;
+  try { localStorage.setItem('attr_clave', CLAVE); } catch (e) {}
+  $('#login').hidden = true; $('#app').hidden = false; carga();
+}
+$('#entrar').addEventListener('click', entrar);
+$('#clave').addEventListener('keydown', e => { if (e.key === 'Enter') entrar(); });
+if (CLAVE) { $('#app').hidden = false; carga(); } else login();
+setInterval(() => { if (CLAVE && !document.hidden) carga(); }, 5 * 60 * 1000);
+</script>
+</body>
+</html>

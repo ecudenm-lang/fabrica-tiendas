@@ -1,0 +1,1948 @@
+{
+ "piezas": {
+  "kaching-bundles__block": [
+   {
+    "cls": "kaching-bundles__block kaching-bundles__block--loaded",
+    "txt": "¡EL MAYOR AHORRO DEL AÑO!        COMPRA 1 + 1 GRAT",
+    "rect": [
+     15,
+     1072,
+     360,
+     618
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "360px",
+     "height": "618.156px",
+     "margin": "15px 0px 10px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "column",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__block--loaded": [
+   {
+    "cls": "kaching-bundles__block kaching-bundles__block--loaded",
+    "txt": "¡EL MAYOR AHORRO DEL AÑO!        COMPRA 1 + 1 GRAT",
+    "rect": [
+     15,
+     1072,
+     360,
+     618
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "360px",
+     "height": "618.156px",
+     "margin": "15px 0px 10px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "column",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__block-title": [
+   {
+    "cls": "kaching-bundles__block-title",
+    "txt": "¡EL MAYOR AHORRO DEL AÑO!",
+    "rect": [
+     15,
+     1072,
+     360,
+     20
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "360px",
+     "height": "19.5938px",
+     "margin": "0px 0px 10px",
+     "border": "0px none rgb(0, 0, 0)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 0, 0)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "14px",
+     "font-weight": "400",
+     "line-height": "19.6px",
+     "text-align": "center",
+     "gap": "8px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bars": [
+   {
+    "cls": "kaching-bundles__bars",
+    "txt": "COMPRA 1 + 1 GRATIS   ENVÍO GRATIS  $ 799  $ 2,278",
+    "rect": [
+     15,
+     1101,
+     360,
+     293
+    ],
+    "s": {
+     "display": "flex",
+     "position": "relative",
+     "width": "360px",
+     "height": "293px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "column",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar": [
+   {
+    "cls": "kaching-bundles__bar",
+    "txt": "COMPRA 1 + 1 GRATIS   ENVÍO GRATIS  $ 799  $ 2,278",
+    "rect": [
+     15,
+     1106,
+     360,
+     83
+    ],
+    "s": {
+     "display": "flex",
+     "position": "relative",
+     "width": "360px",
+     "height": "83px",
+     "margin": "5px 0px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar kaching-bundles__bar--selected",
+    "txt": "EL FAVORITO DE TODOS  COMPRA 2, LLEVA 1 GRATIS  Tr",
+    "rect": [
+     15,
+     1199,
+     360,
+     97
+    ],
+    "s": {
+     "display": "flex",
+     "position": "relative",
+     "width": "360px",
+     "height": "97px",
+     "margin": "5px 0px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-container": [
+   {
+    "cls": "kaching-bundles__bar-container",
+    "txt": "COMPRA 1 + 1 GRATIS   ENVÍO GRATIS  $ 799  $ 2,278",
+    "rect": [
+     15,
+     1106,
+     360,
+     83
+    ],
+    "s": {
+     "display": "flex",
+     "position": "relative",
+     "width": "360px",
+     "height": "83px",
+     "border": "0px none rgb(51, 51, 51)",
+     "border-radius": "9px",
+     "background-color": "rgb(255, 255, 255)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "column",
+     "justify-content": "center",
+     "box-shadow": "rgba(6, 72, 60, 0.3) 0px 0px 0px 1px inset",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-container",
+    "txt": "EL FAVORITO DE TODOS  COMPRA 2, LLEVA 1 GRATIS  Tr",
+    "rect": [
+     15,
+     1199,
+     360,
+     97
+    ],
+    "s": {
+     "display": "flex",
+     "position": "relative",
+     "width": "360px",
+     "height": "97px",
+     "border": "0px none rgb(51, 51, 51)",
+     "border-radius": "9px",
+     "background-color": "rgb(238, 245, 228)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "column",
+     "justify-content": "center",
+     "box-shadow": "rgb(6, 72, 60) 0px 0px 0px 2px inset",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-wrapper": [
+   {
+    "cls": "kaching-bundles__bar-wrapper",
+    "txt": "COMPRA 1 + 1 GRATIS   ENVÍO GRATIS  $ 799  $ 2,278",
+    "rect": [
+     15,
+     1106,
+     360,
+     83
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "360px",
+     "height": "83px",
+     "padding": "10px 20px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-wrapper",
+    "txt": "COMPRA 2, LLEVA 1 GRATIS  Tratamiento 3 Meses  $ 1",
+    "rect": [
+     15,
+     1199,
+     360,
+     97
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "360px",
+     "height": "97px",
+     "padding": "10px 20px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-main": [
+   {
+    "cls": "kaching-bundles__bar-main",
+    "txt": "COMPRA 1 + 1 GRATIS   ENVÍO GRATIS  $ 799  $ 2,278",
+    "rect": [
+     35,
+     1116,
+     320,
+     63
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "320px",
+     "height": "63px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "18px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-main",
+    "txt": "COMPRA 2, LLEVA 1 GRATIS  Tratamiento 3 Meses  $ 1",
+    "rect": [
+     35,
+     1216,
+     320,
+     63
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "320px",
+     "height": "63px",
+     "margin": "7px 0px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "18px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-image": [
+   {
+    "cls": "kaching-bundles__bar-image",
+    "txt": "",
+    "rect": [
+     35,
+     1116,
+     63,
+     63
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "63px",
+     "height": "63px",
+     "border": "0px none rgb(51, 51, 51)",
+     "border-radius": "4px",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "contain"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-image",
+    "txt": "",
+    "rect": [
+     35,
+     1216,
+     63,
+     63
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "63px",
+     "height": "63px",
+     "border": "0px none rgb(51, 51, 51)",
+     "border-radius": "4px",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "contain"
+    }
+   }
+  ],
+  "kaching-bundles__bar-content": [
+   {
+    "cls": "kaching-bundles__bar-content",
+    "txt": "COMPRA 1 + 1 GRATIS   ENVÍO GRATIS  $ 799  $ 2,278",
+    "rect": [
+     116,
+     1129,
+     239,
+     36
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "239px",
+     "height": "36.375px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "8px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "justify-content": "space-between",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-content",
+    "txt": "COMPRA 2, LLEVA 1 GRATIS  Tratamiento 3 Meses  $ 1",
+    "rect": [
+     116,
+     1229,
+     239,
+     36
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "239px",
+     "height": "36.375px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "8px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "justify-content": "space-between",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-content-left": [
+   {
+    "cls": "kaching-bundles__bar-content-left",
+    "txt": "COMPRA 1 + 1 GRATIS   ENVÍO GRATIS",
+    "rect": [
+     116,
+     1129,
+     190,
+     36
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "189.578px",
+     "height": "36.375px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "column",
+     "align-items": "flow-start",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-content-left",
+    "txt": "COMPRA 2, LLEVA 1 GRATIS  Tratamiento 3 Meses",
+    "rect": [
+     116,
+     1229,
+     190,
+     36
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "189.578px",
+     "height": "36.375px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "column",
+     "align-items": "flow-start",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-first-line": [
+   {
+    "cls": "kaching-bundles__bar-first-line",
+    "txt": "COMPRA 1 + 1 GRATIS",
+    "rect": [
+     116,
+     1129,
+     139,
+     18
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "139.344px",
+     "height": "18.1875px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "normal 8px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-first-line",
+    "txt": "COMPRA 2, LLEVA 1 GRATIS",
+    "rect": [
+     116,
+     1229,
+     171,
+     18
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "171.094px",
+     "height": "18.1875px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "normal 8px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-title": [
+   {
+    "cls": "kaching-bundles__bar-title",
+    "txt": "COMPRA 1 + 1 GRATIS",
+    "rect": [
+     116,
+     1129,
+     139,
+     18
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "139.344px",
+     "height": "18.1875px",
+     "border": "0px none rgb(0, 0, 0)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 0, 0)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "13px",
+     "font-weight": "700",
+     "line-height": "18.2px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-title",
+    "txt": "COMPRA 2, LLEVA 1 GRATIS",
+    "rect": [
+     116,
+     1229,
+     171,
+     18
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "171.094px",
+     "height": "18.1875px",
+     "border": "0px none rgb(0, 0, 0)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 0, 0)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "13px",
+     "font-weight": "700",
+     "line-height": "18.2px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-second-line": [
+   {
+    "cls": "kaching-bundles__bar-second-line",
+    "txt": "ENVÍO GRATIS",
+    "rect": [
+     116,
+     1148,
+     83,
+     18
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "82.5312px",
+     "height": "18.1875px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "normal 10px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-second-line",
+    "txt": "Tratamiento 3 Meses",
+    "rect": [
+     116,
+     1248,
+     119,
+     18
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "118.797px",
+     "height": "18.1875px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "normal 10px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-subtitle": [
+   {
+    "cls": "kaching-bundles__bar-subtitle",
+    "txt": "ENVÍO GRATIS",
+    "rect": [
+     116,
+     1148,
+     83,
+     18
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "82.5312px",
+     "height": "18.1875px",
+     "border": "0px none rgb(0, 0, 0)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 0, 0)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "13px",
+     "font-weight": "400",
+     "line-height": "18.2px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-subtitle",
+    "txt": "Tratamiento 3 Meses",
+    "rect": [
+     116,
+     1248,
+     119,
+     18
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "118.797px",
+     "height": "18.1875px",
+     "border": "0px none rgb(0, 0, 0)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 0, 0)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "13px",
+     "font-weight": "400",
+     "line-height": "18.2px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-pricing": [
+   {
+    "cls": "kaching-bundles__bar-pricing",
+    "txt": "$ 799  $ 2,278",
+    "rect": [
+     314,
+     1129,
+     41,
+     36
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "41.4219px",
+     "height": "36.375px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "column",
+     "align-items": "flow-end",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-pricing",
+    "txt": "$ 1,399  $ 3,417",
+    "rect": [
+     314,
+     1229,
+     41,
+     36
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "41.4219px",
+     "height": "36.375px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "column",
+     "align-items": "flow-end",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-price": [
+   {
+    "cls": "kaching-bundles__bar-price",
+    "txt": "$ 799",
+    "rect": [
+     323,
+     1129,
+     32,
+     18
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "31.5938px",
+     "height": "18.1875px",
+     "border": "0px none rgb(6, 72, 60)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(6, 72, 60)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "13px",
+     "font-weight": "400",
+     "line-height": "18.2px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-price",
+    "txt": "$ 1,399",
+    "rect": [
+     314,
+     1229,
+     41,
+     18
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "41.4219px",
+     "height": "18.1875px",
+     "border": "0px none rgb(6, 72, 60)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(6, 72, 60)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "13px",
+     "font-weight": "400",
+     "line-height": "18.2px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-full-price": [
+   {
+    "cls": "kaching-bundles__bar-full-price",
+    "txt": "$ 2,278",
+    "rect": [
+     314,
+     1148,
+     41,
+     18
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "41.4219px",
+     "height": "18.1875px",
+     "border": "0px none rgb(85, 85, 85)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(85, 85, 85)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "13px",
+     "font-weight": "400",
+     "line-height": "18.2px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "text-decoration": "line-through",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__bar-full-price",
+    "txt": "$ 3,417",
+    "rect": [
+     314,
+     1248,
+     41,
+     18
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "41.4219px",
+     "height": "18.1875px",
+     "border": "0px none rgb(85, 85, 85)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(85, 85, 85)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "13px",
+     "font-weight": "400",
+     "line-height": "18.2px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "text-decoration": "line-through",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar--selected": [
+   {
+    "cls": "kaching-bundles__bar kaching-bundles__bar--selected",
+    "txt": "EL FAVORITO DE TODOS  COMPRA 2, LLEVA 1 GRATIS  Tr",
+    "rect": [
+     15,
+     1199,
+     360,
+     97
+    ],
+    "s": {
+     "display": "flex",
+     "position": "relative",
+     "width": "360px",
+     "height": "97px",
+     "margin": "5px 0px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-most-popular": [
+   {
+    "cls": "kaching-bundles__bar-most-popular kaching-bundles__bar-most-popular--simple",
+    "txt": "EL FAVORITO DE TODOS",
+    "rect": [
+     206,
+     1191,
+     160,
+     24
+    ],
+    "s": {
+     "display": "block",
+     "position": "absolute",
+     "width": "160.109px",
+     "height": "24px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "top": "-8px",
+     "right": "9px",
+     "left": "190.891px",
+     "bottom": "81px",
+     "opacity": "1",
+     "z-index": "3",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-most-popular--simple": [
+   {
+    "cls": "kaching-bundles__bar-most-popular kaching-bundles__bar-most-popular--simple",
+    "txt": "EL FAVORITO DE TODOS",
+    "rect": [
+     206,
+     1191,
+     160,
+     24
+    ],
+    "s": {
+     "display": "block",
+     "position": "absolute",
+     "width": "160.109px",
+     "height": "24px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "top": "-8px",
+     "right": "9px",
+     "left": "190.891px",
+     "bottom": "81px",
+     "opacity": "1",
+     "z-index": "3",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__bar-most-popular__content": [
+   {
+    "cls": "kaching-bundles__bar-most-popular__content",
+    "txt": "EL FAVORITO DE TODOS",
+    "rect": [
+     214,
+     1191,
+     144,
+     24
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "144.109px",
+     "height": "24px",
+     "padding": "6px 8px",
+     "margin": "0px 8px",
+     "border": "0px none rgb(255, 255, 255)",
+     "border-radius": "0px 0px 5px 5px",
+     "background-color": "rgb(102, 114, 48)",
+     "color": "rgb(255, 255, 255)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "12px",
+     "font-weight": "400",
+     "line-height": "12px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts": [
+   {
+    "cls": "kaching-bundles__progressive-gifts",
+    "txt": "Desbloquea regalos con tu compra!   Envío Gratis G",
+    "rect": [
+     15,
+     1404,
+     360,
+     286
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "360px",
+     "height": "285.562px",
+     "margin": "10px 0px 0px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "14px",
+     "flex-direction": "column",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__header": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__header",
+    "txt": "Desbloquea regalos con tu compra!",
+    "rect": [
+     15,
+     1404,
+     360,
+     28
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "360px",
+     "height": "28px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "column",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__title": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__title",
+    "txt": "Desbloquea regalos con tu compra!",
+    "rect": [
+     15,
+     1404,
+     360,
+     28
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "360px",
+     "height": "28px",
+     "border": "0px none rgb(0, 0, 0)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 0, 0)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "20px",
+     "font-weight": "700",
+     "line-height": "28px",
+     "text-align": "center",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gifts": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gifts",
+    "txt": "Envío Gratis GRATIS   Recetario: 30 comidas para d",
+    "rect": [
+     15,
+     1446,
+     360,
+     244
+    ],
+    "s": {
+     "display": "grid",
+     "position": "static",
+     "width": "360px",
+     "height": "243.562px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "10px",
+     "grid-template-columns": "82.5px 82.5px 82.5px 82.5px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px",
+     "flex-direction": "row",
+     "justify-content": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gift": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift",
+    "txt": "Envío Gratis GRATIS",
+    "rect": [
+     15,
+     1446,
+     83,
+     244
+    ],
+    "s": {
+     "display": "flex",
+     "position": "relative",
+     "width": "82.5px",
+     "height": "243.562px",
+     "padding": "10px",
+     "border": "0px none rgb(51, 51, 51)",
+     "border-radius": "9px",
+     "background-color": "rgb(238, 245, 228)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "6px",
+     "flex-direction": "column",
+     "align-items": "center",
+     "box-shadow": "rgb(6, 72, 60) 0px 0px 0px 2px inset",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift",
+    "txt": "Recetario: 30 comidas para desinflar la panza GRAT",
+    "rect": [
+     108,
+     1446,
+     83,
+     244
+    ],
+    "s": {
+     "display": "flex",
+     "position": "relative",
+     "width": "82.5px",
+     "height": "243.562px",
+     "padding": "10px",
+     "border": "0px none rgb(51, 51, 51)",
+     "border-radius": "9px",
+     "background-color": "rgb(238, 245, 228)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "6px",
+     "flex-direction": "column",
+     "align-items": "center",
+     "box-shadow": "rgb(6, 72, 60) 0px 0px 0px 2px inset",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gift__content": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__content",
+    "txt": "Envío Gratis GRATIS",
+    "rect": [
+     25,
+     1456,
+     63,
+     145
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "62.5px",
+     "height": "145.188px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "6px",
+     "flex-direction": "column",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__content",
+    "txt": "Recetario: 30 comidas para desinflar la panza GRAT",
+    "rect": [
+     118,
+     1456,
+     63,
+     224
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "62.5px",
+     "height": "223.562px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "6px",
+     "flex-direction": "column",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gift__image-wrapper": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__image-wrapper",
+    "txt": "",
+    "rect": [
+     25,
+     1456,
+     63,
+     100
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "62.5px",
+     "height": "100px",
+     "border": "0px none rgb(102, 112, 133)",
+     "border-radius": "4.5px",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(102, 112, 133)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "align-items": "center",
+     "justify-content": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__image-wrapper",
+    "txt": "",
+    "rect": [
+     118,
+     1456,
+     63,
+     100
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "62.5px",
+     "height": "100px",
+     "border": "0px none rgb(102, 112, 133)",
+     "border-radius": "4.5px",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(102, 112, 133)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "align-items": "center",
+     "justify-content": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gift__image": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__image",
+    "txt": "",
+    "rect": [
+     25,
+     1475,
+     63,
+     63
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "62.5px",
+     "height": "62.5px",
+     "border": "0px none rgb(102, 112, 133)",
+     "border-radius": "4.5px",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(102, 112, 133)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "contain"
+    }
+   },
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__image",
+    "txt": "",
+    "rect": [
+     118,
+     1475,
+     63,
+     63
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "62.5px",
+     "height": "62.5px",
+     "border": "0px none rgb(102, 112, 133)",
+     "border-radius": "4.5px",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(102, 112, 133)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "contain"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gift__details": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__details",
+    "txt": "Envío Gratis GRATIS",
+    "rect": [
+     25,
+     1562,
+     63,
+     39
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "62.5px",
+     "height": "39.1875px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "4px",
+     "flex-direction": "column",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__details",
+    "txt": "Recetario: 30 comidas para desinflar la panza GRAT",
+    "rect": [
+     118,
+     1562,
+     63,
+     118
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "62.5px",
+     "height": "117.562px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "4px",
+     "flex-direction": "column",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gift__details__content": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__details__content",
+    "txt": "Envío Gratis GRATIS",
+    "rect": [
+     25,
+     1562,
+     63,
+     39
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "62.5px",
+     "height": "39.1875px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "8px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__details__content",
+    "txt": "Recetario: 30 comidas para desinflar la panza GRAT",
+    "rect": [
+     117,
+     1562,
+     63,
+     118
+    ],
+    "s": {
+     "display": "flex",
+     "position": "static",
+     "width": "62.75px",
+     "height": "117.562px",
+     "border": "0px none rgb(51, 51, 51)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "8px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gift__title": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__title",
+    "txt": "Envío Gratis",
+    "rect": [
+     25,
+     1562,
+     63,
+     39
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "62.5px",
+     "height": "39.1875px",
+     "border": "0px none rgb(0, 0, 0)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 0, 0)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "14px",
+     "font-weight": "500",
+     "line-height": "19.6px",
+     "text-align": "center",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__title",
+    "txt": "Recetario: 30 comidas para desinflar la panza",
+    "rect": [
+     117,
+     1562,
+     63,
+     118
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "62.75px",
+     "height": "117.562px",
+     "border": "0px none rgb(0, 0, 0)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 0, 0)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "14px",
+     "font-weight": "500",
+     "line-height": "19.6px",
+     "text-align": "center",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gift__label": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__label",
+    "txt": "GRATIS",
+    "rect": [
+     29,
+     1438,
+     54,
+     28
+    ],
+    "s": {
+     "display": "flex",
+     "position": "absolute",
+     "width": "54.1562px",
+     "height": "28px",
+     "padding": "8px",
+     "border": "0px none rgb(51, 51, 51)",
+     "border-radius": "9px",
+     "background-color": "rgb(102, 114, 48)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "16px",
+     "text-align": "start",
+     "gap": "5px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "top": "-8px",
+     "right": "-12.9062px",
+     "left": "41.25px",
+     "bottom": "223.562px",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__label",
+    "txt": "GRATIS",
+    "rect": [
+     122,
+     1438,
+     54,
+     28
+    ],
+    "s": {
+     "display": "flex",
+     "position": "absolute",
+     "width": "54.1562px",
+     "height": "28px",
+     "padding": "8px",
+     "border": "0px none rgb(51, 51, 51)",
+     "border-radius": "9px",
+     "background-color": "rgb(102, 114, 48)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "16px",
+     "text-align": "start",
+     "gap": "5px",
+     "flex-direction": "row",
+     "align-items": "center",
+     "top": "-8px",
+     "right": "-12.9062px",
+     "left": "41.25px",
+     "bottom": "223.562px",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gift__label__text": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__label__text",
+    "txt": "GRATIS",
+    "rect": [
+     37,
+     1446,
+     38,
+     12
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "38.1562px",
+     "height": "12px",
+     "border": "0px none rgb(255, 255, 255)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "12px",
+     "font-weight": "450",
+     "line-height": "12px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   },
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__label__text",
+    "txt": "GRATIS",
+    "rect": [
+     130,
+     1446,
+     38,
+     12
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "38.1562px",
+     "height": "12px",
+     "border": "0px none rgb(255, 255, 255)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "12px",
+     "font-weight": "450",
+     "line-height": "12px",
+     "text-align": "start",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "kaching-bundles__progressive-gifts__gift--locked": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift kaching-bundles__progressive-gifts__gift--locked",
+    "txt": "Bloqueado GRATIS",
+    "rect": [
+     293,
+     1446,
+     83,
+     244
+    ],
+    "s": {
+     "display": "flex",
+     "position": "relative",
+     "width": "82.5px",
+     "height": "243.562px",
+     "padding": "10px",
+     "border": "0px none rgb(51, 51, 51)",
+     "border-radius": "9px",
+     "background-color": "rgb(255, 255, 255)",
+     "color": "rgb(51, 51, 51)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "16px",
+     "font-weight": "400",
+     "line-height": "22.4px",
+     "text-align": "start",
+     "gap": "6px",
+     "flex-direction": "column",
+     "align-items": "center",
+     "box-shadow": "rgba(6, 72, 60, 0.3) 0px 0px 0px 1px inset",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ],
+  "[object": [],
+  "SVGAnimatedString]": [],
+  "kaching-bundles__progressive-gifts__gift__title--locked": [
+   {
+    "cls": "kaching-bundles__progressive-gifts__gift__title kaching-bundles__progressive-gifts__gift__title--locked",
+    "txt": "Bloqueado",
+    "rect": [
+     303,
+     1562,
+     63,
+     20
+    ],
+    "s": {
+     "display": "block",
+     "position": "static",
+     "width": "62.5px",
+     "height": "19.5938px",
+     "border": "0px none rgb(0, 0, 0)",
+     "background-color": "rgba(0, 0, 0, 0)",
+     "color": "rgb(0, 0, 0)",
+     "font-family": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "font-size": "14px",
+     "font-weight": "400",
+     "line-height": "19.6px",
+     "text-align": "center",
+     "flex-direction": "row",
+     "opacity": "1",
+     "object-fit": "fill"
+    }
+   }
+  ]
+ },
+ "pseudo": {
+  "before": {
+   "content": "none",
+   "bg": "rgba(0, 0, 0, 0)",
+   "w": "auto",
+   "h": "auto",
+   "pos": "static",
+   "top": "auto",
+   "left": "auto",
+   "right": "auto",
+   "border": "0px none rgb(51, 51, 51)",
+   "clip": "none",
+   "bt": "0px none rgb(51, 51, 51)",
+   "bl": "0px none rgb(51, 51, 51)",
+   "br": "0px none rgb(51, 51, 51)"
+  },
+  "after": {
+   "content": "none",
+   "bg": "rgba(0, 0, 0, 0)",
+   "w": "auto",
+   "h": "auto",
+   "pos": "static",
+   "top": "auto",
+   "left": "auto",
+   "right": "auto",
+   "border": "0px none rgb(51, 51, 51)",
+   "clip": "none",
+   "bt": "0px none rgb(51, 51, 51)",
+   "bl": "0px none rgb(51, 51, 51)",
+   "br": "0px none rgb(51, 51, 51)"
+  }
+ },
+ "porPack": {
+  "inicial": {
+   "precio": [
+    "shop-product-price-container => $ 759.00 $ 1,139.00 #block-price svg{ width: calc(12px * 0.9",
+    "shop-product-price-block on-sale => $ 759.00",
+    "shop-compare-price => $ 1,139.00"
+   ],
+   "qty": null,
+   "boton": [
+    "SÍ, QUIERO DESINFLAR MI PANZA"
+   ],
+   "regalos": [
+    "kaching-bundles__progressive-gifts__gift kaching-bundles__progressive-gifts__gif",
+    "kaching-bundles__progressive-gifts__gift__title kaching-bundles__progressive-gif"
+   ]
+  },
+  "pack1": {
+   "precio": [
+    "shop-product-price-container => $ 759.00 $ 1,139.00 #block-price svg{ width: calc(12px * 0.9",
+    "shop-product-price-block on-sale => $ 759.00",
+    "shop-compare-price => $ 1,139.00"
+   ],
+   "qty": null,
+   "boton": [
+    "SÍ, QUIERO DESINFLAR MI PANZA"
+   ],
+   "regalos": [
+    "kaching-bundles__progressive-gifts__gift kaching-bundles__progressive-gifts__gif",
+    "kaching-bundles__progressive-gifts__gift__title kaching-bundles__progressive-gif",
+    "kaching-bundles__progressive-gifts__gift kaching-bundles__progressive-gifts__gif",
+    "kaching-bundles__progressive-gifts__gift__title kaching-bundles__progressive-gif"
+   ]
+  },
+  "pack2": {
+   "precio": [
+    "shop-product-price-container => $ 759.00 $ 1,139.00 #block-price svg{ width: calc(12px * 0.9",
+    "shop-product-price-block on-sale => $ 759.00",
+    "shop-compare-price => $ 1,139.00"
+   ],
+   "qty": null,
+   "boton": [
+    "SÍ, QUIERO DESINFLAR MI PANZA"
+   ],
+   "regalos": [
+    "kaching-bundles__progressive-gifts__gift kaching-bundles__progressive-gifts__gif",
+    "kaching-bundles__progressive-gifts__gift__title kaching-bundles__progressive-gif"
+   ]
+  },
+  "pack3": {
+   "precio": [
+    "shop-product-price-container => $ 759.00 $ 1,139.00 #block-price svg{ width: calc(12px * 0.9",
+    "shop-product-price-block on-sale => $ 759.00",
+    "shop-compare-price => $ 1,139.00"
+   ],
+   "qty": null,
+   "boton": [
+    "SÍ, QUIERO DESINFLAR MI PANZA"
+   ],
+   "regalos": []
+  }
+ },
+ "forms": [
+  {
+   "id": {},
+   "cls": "form shipping-protection-form",
+   "campos": [
+    "id=12345678901234",
+    "add=submit"
+   ]
+  },
+  {
+   "id": {},
+   "cls": "form",
+   "campos": [
+    "properties[__kaching_bundles]={\"deal\":\"uyPZ\",\"pp\":12345678901234,\"main\":true,\"market\":12345678901,\"v\":\"091499db-198e-4908-8134-a9303db3daa1\",\"id\":\"tI0C\",\"bid\":\"85d48672-b34a-4086-a551-04125f98c83b\"}",
+    "quantity=5",
+    "form_type=product",
+    "utf8=✓",
+    "id=12345678901234",
+    "add=submit",
+    "product-id=12345678901234",
+    "section-id=template--28245962719453__main",
+    "shopify-additional-items[1][id]=12345678901234",
+    "shopify-additional-items[1][quantity]=1",
+    "shopify-additional-items[1][parent_id]=12345678901234",
+    "shopify-additional-items[1][properties]=[{\"key\":\"__kaching_bundles\",\"value\":\"{\\\"id\\\":\\\"tI0C\\\",\\\"deal\\\":\\\"uyPZ\\\",\\\"v\\\":\\\"091499db-198e-4908-8134-a9303db3daa1\\\",\\\"gift\\\":\\\"gK8n\\\"}\"}]",
+    "shopify-additional-items[2][id]=12345678901234",
+    "shopify-additional-items[2][quantity]=1",
+    "shopify-additional-items[2][parent_id]=12345678901234",
+    "shopify-additional-items[2][properties]=[{\"key\":\"__kaching_bundles\",\"value\":\"{\\\"id\\\":\\\"tI0C\\\",\\\"deal\\\":\\\"uyPZ\\\",\\\"v\\\":\\\"091499db-198e-4908-8134-a9303db3daa1\\\",\\\"gift\\\":\\\"aXLK\\\"}\"}]",
+    "shopify-additional-items[3][id]=12345678901234",
+    "shopify-additional-items[3][quantity]=1",
+    "shopify-additional-items[3][parent_id]=12345678901234",
+    "shopify-additional-items[3][properties]=[{\"key\":\"__kaching_bundles\",\"value\":\"{\\\"id\\\":\\\"tI0C\\\",\\\"deal\\\":\\\"uyPZ\\\",\\\"v\\\":\\\"091499db-198e-4908-8134-a9303db3daa1\\\",\\\"gift\\\":\\\"YXVX\\\"}\"}]"
+   ]
+  },
+  {
+   "id": {},
+   "cls": "form free-product-form",
+   "campos": [
+    "id=0",
+    "add=submit"
+   ]
+  }
+ ],
+ "fuenteBody": "system_ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+}

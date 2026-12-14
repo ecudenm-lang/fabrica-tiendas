@@ -1,0 +1,21 @@
+{
+  "slug": "{{SLUG}}",
+  "nombre": "{{NOMBRE}}",
+  "creado": "{{FECHA}}",
+  "actualizado": "{{FECHA}}",
+  "referencia": "{{REF}}",
+  "fase_actual": "0 · intake",
+  "fases": {
+    "1_tienda":      { "estado": "pendiente", "compuerta": "QA visual vs referencia + publicar tema" },
+    "2_marca":       { "estado": "pendiente", "compuerta": null },
+    "3_research":    { "estado": "pendiente", "compuerta": "elegir ángulos de la ola" },
+    "4_ola_videos":  { "estado": "pendiente", "compuerta": "3 puertas: guiones → keyframes+voces → videos" },
+    "5_lanzamiento": { "estado": "pendiente", "compuerta": null }
+  },
+  "_estados_validos": ["pendiente", "en_curso", "esperando_ok", "hecha", "bloqueada"],
+  "shopify": { "tienda": null, "creds": "~/shopify_data/{{SLUG}}/creds.json", "dominio": null, "tema_publicado": null },
+  "meta": { "bm": null, "cuenta": null, "pagina": null, "pixel": null, "campanas": {} },
+  "olas": {},
+  "pendientes": [],
+  "humano": []
+}

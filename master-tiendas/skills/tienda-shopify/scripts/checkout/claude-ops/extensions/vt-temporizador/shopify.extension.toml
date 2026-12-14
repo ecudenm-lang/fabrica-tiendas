@@ -1,0 +1,33 @@
+api_version = "2026-07"
+
+[[extensions]]
+name = "Marca2 · Temporizador de reserva"
+handle = "vt-temporizador"
+type = "ui_extension"
+uid = "aca2d4e4-3ecf-6a58-ad07-e4a78a0231abaac4238c"
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.block.render"
+
+[extensions.capabilities]
+api_access = true
+
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "minutos"
+type = "number_integer"
+name = "Minutos de reserva"
+description = "Cuántos minutos dura la cuenta regresiva (por defecto 10)."
+
+[[extensions.settings.fields]]
+key = "texto"
+type = "single_line_text_field"
+name = "Texto"
+description = "Va antes del reloj. Por defecto: «Tu pedido está reservado por»."
+
+[[extensions.settings.fields]]
+key = "texto_fin"
+type = "single_line_text_field"
+name = "Texto cuando termina"
+description = "Se muestra al llegar a 0. Por defecto: «Tu reserva de pedido ha terminado»."

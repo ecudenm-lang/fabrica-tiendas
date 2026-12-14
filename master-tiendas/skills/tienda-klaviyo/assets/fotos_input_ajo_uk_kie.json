@@ -1,0 +1,98 @@
+[
+ {
+  "n": "F01",
+  "aspect_ratio": "1:1",
+  "kf_prompt": "Product photograph of a cream coloured paper gift bag with twisted rope handles, standing upright on a pure white seamless studio background with a soft natural shadow beneath it. The words MARCA3 are printed on the front of the bag in an elegant deep burgundy serif logotype. Bright airy commercial photography, soft diffused studio daylight, clean uncluttered background, high key, sharp and polished, professional packaging photography. No other text anywhere in the image, no labels, no tags, no watermarks.",
+  "kf_ref_urls": null,
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F02",
+  "aspect_ratio": "1:1",
+  "kf_prompt": "Product photograph of a cream coloured rigid gift box with a sliding drawer and a small ribbon pull tab, photographed at a three quarter angle on a pure white seamless studio background with a soft shadow. The word MARCA3 is embossed on the lid in deep burgundy. Bright airy commercial photography, soft diffused studio daylight, high key, clean, sharp and polished, professional packaging photography. No other text anywhere in the image, no labels, no watermarks.",
+  "kf_ref_urls": null,
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F03",
+  "aspect_ratio": "16:9",
+  "kf_prompt": "A plain white delivery van driving along a British suburban street, photographed from the side with motion blur on the background, bright overcast daylight, green hedges and pale brick houses blurred behind it. The van panels are completely blank and clean. Bright airy commercial photography, crisp and optimistic, high key, professional advertising photography. No text, no logos, no lettering anywhere in the image.",
+  "kf_ref_urls": null,
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F04",
+  "aspect_ratio": "16:9",
+  "kf_prompt": "A cheerful British woman aged around 55 with curly grey hair, wearing a light denim shirt over a white top, sitting relaxed in a pale armchair holding a white mug in both hands, smiling warmly straight at the camera. Bright sunlit British living room behind her, softly out of focus, cream walls and a window with daylight. Bright airy commercial lifestyle photography, soft diffused daylight, shallow depth of field, high key, genuine relaxed smile, sharp and polished. She is on the left side of the frame leaving clear empty space on the right. No text anywhere in the image.",
+  "kf_ref_urls": null,
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F05",
+  "aspect_ratio": "1:1",
+  "kf_prompt": "A serene British woman aged around 58 with short grey hair, wearing a crisp white linen shirt, standing in a bright kitchen holding a white mug, looking out of the window with a soft contented smile. Pale cabinets, a plant, plenty of daylight. Bright airy commercial lifestyle photography, soft diffused daylight, shallow depth of field, high key, genuine relaxed expression, sharp and polished. No text anywhere in the image.",
+  "kf_ref_urls": null,
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F06",
+  "aspect_ratio": "1:1",
+  "kf_prompt": "A happy British couple in their early sixties sitting close together on a pale sofa in a warm tidy living room, his arm around her shoulders, both smiling straight at the camera. He wears a light blue shirt and glasses, she wears a soft cream blouse. A framed picture and a lamp behind them, softly out of focus. Bright airy commercial lifestyle photography, soft diffused daylight, high key, genuine warm smiles, sharp and polished. No text anywhere in the image.",
+  "kf_ref_urls": null,
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F07",
+  "aspect_ratio": "16:9",
+  "kf_prompt": "Four cheerful British people aged between 55 and 70, two men and two women, standing close together with arms around each other, all laughing genuinely, photographed outdoors against a clear bright sky. They wear relaxed clothes in cream, white and soft beige tones. Bright airy commercial lifestyle photography, soft natural daylight, high key, sharp and polished, optimistic. They are grouped on the left of the frame leaving clear empty space on the right. No text anywhere in the image.",
+  "kf_ref_urls": null,
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F08",
+  "aspect_ratio": "1:1",
+  "kf_prompt": "A warm smiling British woman aged around 52 with shoulder length dark hair, wearing a cream knitted jumper, holding the supplement pouch with both hands at chest height, facing the camera, on a smooth deep burgundy studio background. Bright airy commercial photography, soft diffused studio light, high key on the subject, genuine relaxed smile, sharp and polished. reproduce the pouch label EXACTLY as in the reference image, do not rewrite pouch text, do not invent any wording on the pouch. No other text anywhere in the image.",
+  "kf_ref_urls": ["https://ejemplo.com"],
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F09",
+  "aspect_ratio": "16:9",
+  "kf_prompt": "Two identical supplement pouches standing upright, the front one sharp and the one behind it softly out of focus, on a smooth cream to warm white gradient studio background with a gentle shadow. Bright airy commercial product photography, soft diffused studio light, high key, sharp and polished. The pouches sit on the right side of the frame leaving clear empty space on the left. reproduce the pouch label EXACTLY as in the reference image, do not rewrite pouch text, do not invent any wording on the pouch. No other text anywhere in the image.",
+  "kf_ref_urls": ["https://ejemplo.com"],
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F10",
+  "aspect_ratio": "16:9",
+  "kf_prompt": "The supplement pouch standing upright on a pale oak table, with two whole garlic bulbs and a small sprig of fresh flat leaf parsley arranged beside it as a simple still life, soft window daylight from the left, clean bright kitchen wall out of focus behind. Bright airy commercial product photography, soft diffused daylight, high key, sharp and polished. The pouch is on the right of the frame leaving clear empty space on the left. reproduce the pouch label EXACTLY as in the reference image, do not rewrite pouch text, do not invent any wording on the pouch. No other text anywhere in the image.",
+  "kf_ref_urls": ["https://ejemplo.com"],
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F11",
+  "aspect_ratio": "16:9",
+  "kf_prompt": "The supplement pouch standing upright on a pale table beside a cup of English tea in a white porcelain cup and saucer, soft morning daylight, clean bright background softly out of focus. Bright airy commercial product photography, soft diffused daylight, high key, sharp and polished, calm and inviting. The pouch and cup sit on the right of the frame leaving clear empty space on the left. reproduce the pouch label EXACTLY as in the reference image, do not rewrite pouch text, do not invent any wording on the pouch. No other text anywhere in the image.",
+  "kf_ref_urls": ["https://ejemplo.com"],
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "F12",
+  "aspect_ratio": "1:1",
+  "kf_prompt": "A sleek white private jet flying above a soft sea of clouds, photographed from the side in gentle golden daylight, the fuselage completely clean and unmarked. Bright airy commercial photography, soft warm light, high key, aspirational, sharp and polished. No text, no logos, no lettering anywhere in the image.",
+  "kf_ref_urls": null,
+  "anim_prompt": "",
+  "duration": "5"
+ }
+]

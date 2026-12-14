@@ -1,0 +1,76 @@
+api_version = "2026-07"
+
+[[extensions]]
+name = "Marca2 · ¿Por qué Marca2? + reseñas"
+handle = "vt-confianza"
+type = "ui_extension"
+uid = "6142f7bb-7462-84bf-d2bc-266acb097043142dc15e"
+
+[[extensions.targeting]]
+module = "./src/Checkout.tsx"
+target = "purchase.checkout.block.render"
+
+[extensions.capabilities]
+api_access = true
+
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "titulo"
+type = "single_line_text_field"
+name = "Título"
+description = "Por defecto: «¿Por qué elegir Marca2?»."
+
+[[extensions.settings.fields]]
+key = "razon1"
+type = "single_line_text_field"
+name = "Razón 1 (Título | subtítulo)"
+description = "Ej.: Resultados en semanas | Menos hinchazón y más liviandad"
+
+[[extensions.settings.fields]]
+key = "razon2"
+type = "single_line_text_field"
+name = "Razón 2 (Título | subtítulo)"
+description = ""
+
+[[extensions.settings.fields]]
+key = "razon3"
+type = "single_line_text_field"
+name = "Razón 3 (Título | subtítulo)"
+description = ""
+
+[[extensions.settings.fields]]
+key = "icono1"
+type = "single_line_text_field"
+name = "Ícono razón 1 (URL)"
+description = "Por defecto: gota verde. Pega la URL de una imagen de Archivos."
+
+[[extensions.settings.fields]]
+key = "icono2"
+type = "single_line_text_field"
+name = "Ícono razón 2 (URL)"
+description = "Por defecto: hoja verde."
+
+[[extensions.settings.fields]]
+key = "icono3"
+type = "single_line_text_field"
+name = "Ícono razón 3 (URL)"
+description = "Por defecto: caja de envío verde."
+
+[[extensions.settings.fields]]
+key = "calificacion"
+type = "single_line_text_field"
+name = "Texto junto a las estrellas"
+description = "Por defecto: «Excelente»."
+
+[[extensions.settings.fields]]
+key = "resenas"
+type = "multi_line_text_field"
+name = "Reseñas (una por línea: Título | Texto | Nombre)"
+description = "Si queda vacío se muestran 3 reseñas de ejemplo."
+
+[[extensions.settings.fields]]
+key = "pie"
+type = "single_line_text_field"
+name = "Texto bajo las reseñas"
+description = "Por defecto: «Mostrando nuestras reseñas de 4 y 5 estrellas»."
+

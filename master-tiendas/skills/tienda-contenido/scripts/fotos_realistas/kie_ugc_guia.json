@@ -1,0 +1,62 @@
+[
+ {
+  "n": "G4_abuela_sillon",
+  "kf_prompt": "Blurry iPhone photo of a 76-year-old British grandmother sitting in her armchair holding up the Marca3 'Odourless Aged Garlic Extract' pouch shown in the reference image. Reproduce the pouch label EXACTLY, do not rewrite pouch text toward the camera with both hands, the photo is slightly out of focus, harsh ceiling light from above, tilted framing, deep natural wrinkles on her face and hands, silver hair, no makeup, simple home dress, she's looking directly at the camera with a neutral but kind expression, a crochet blanket on her lap, family photos blurred on the wall behind her, looks like her grandchild took the photo quickly, low quality smartphone snapshot, not professional, not staged.",
+  "kf_ref_urls": [
+   "https://cdn.shopify.com/s/files/TIENDA/archivo.png"
+  ],
+  "aspect_ratio": "3:4",
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "G5_lee_etiqueta",
+  "kf_prompt": "Extreme close-up blurry iPhone photo of a 71-year-old British man wearing reading glasses holding the Marca3 'Odourless Aged Garlic Extract' pouch shown in the reference image. Reproduce the pouch label EXACTLY, do not rewrite pouch text up to his face trying to read the label, the pouch and his face are partially out of focus because the phone couldn't focus properly, his glasses reflect the harsh ceiling light, natural skin texture with deep wrinkles and white hair, slight motion blur, awkward close framing, looks like his wife took the photo while he was reading the ingredients, low quality smartphone snapshot, not professional, not staged.",
+  "kf_ref_urls": [
+   "https://cdn.shopify.com/s/files/TIENDA/archivo.png"
+  ],
+  "aspect_ratio": "3:4",
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "G6_flash_cocina",
+  "kf_prompt": "Blurry iPhone photo with flash of a 52-year-old British woman standing in her kitchen holding the Marca3 'Odourless Aged Garlic Extract' pouch shown in the reference image. Reproduce the pouch label EXACTLY, do not rewrite pouch text in one hand, the flash creates a harsh white spot on the pouch even though the kitchen has natural light, slightly out of focus, tilted framing, natural skin texture with subtle expression lines, light makeup, hair neatly pulled back, casual but clean home blouse, normal organized kitchen visible behind her, she's smiling naturally at the camera, looks like her husband took the photo quickly without checking it, low quality smartphone snapshot, not professional, not styled, not staged.",
+  "kf_ref_urls": [
+   "https://cdn.shopify.com/s/files/TIENDA/archivo.png"
+  ],
+  "aspect_ratio": "3:4",
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "G7_selfie_sofa",
+  "kf_prompt": "Blurry iPhone selfie of a 58-year-old British man sitting on his living room couch holding the Marca3 'Odourless Aged Garlic Extract' pouch shown in the reference image. Reproduce the pouch label EXACTLY, do not rewrite pouch text, the phone is held too low and off to one side so the framing is crooked and his head is cut at the top, slightly out of focus, natural skin texture with expression lines, well-groomed gray hair, neatly trimmed gray stubble, clean casual t-shirt, relaxed smile, normal tidy living room with a TV remote next to him, harsh ceiling light, looks like he doesn't know how to position the phone properly for a selfie, low quality smartphone snapshot, not professional, not styled.",
+  "kf_ref_urls": [
+   "https://cdn.shopify.com/s/files/TIENDA/archivo.png"
+  ],
+  "aspect_ratio": "3:4",
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "G8_pareja_flash",
+  "kf_prompt": "Blurry iPhone photo with flash of a British couple in their late 50s sitting together on their living room couch, both holding the Marca3 'Odourless Aged Garlic Extract' pouch shown in the reference image. Reproduce the pouch label EXACTLY, do not rewrite pouch text between them, the flash creates a harsh white reflection on the pouch and on both their glasses, slightly out of focus, tilted framing, both have natural skin texture with subtle expression lines, the woman has dyed hair neatly styled, the man has well-groomed gray hair, both wearing clean casual home clothes, both smiling naturally, normal tidy living room with a couple of family photos on the wall, looks like their adult son took the photo, low quality smartphone snapshot, not professional, not styled, not staged.",
+  "kf_ref_urls": [
+   "https://cdn.shopify.com/s/files/TIENDA/archivo.png"
+  ],
+  "aspect_ratio": "3:4",
+  "anim_prompt": "",
+  "duration": "5"
+ },
+ {
+  "n": "G9_mujer_mesa",
+  "kf_prompt": "Blurry iPhone photo of a 61-year-old British woman sitting at her kitchen table holding the Marca3 'Odourless Aged Garlic Extract' pouch shown in the reference image. Reproduce the pouch label EXACTLY, do not rewrite pouch text toward the camera, the photo is slightly out of focus and the phone focused on the mug of tea in front of her instead, tilted framing, natural skin texture with subtle expression lines, minimal makeup, hair neatly styled with natural grays showing, clean casual jumper, she's smiling naturally at the camera, a folded newspaper and reading glasses on the table, harsh overhead kitchen light, looks like a quick photo someone took for a family WhatsApp chat, low quality smartphone snapshot, not professional, not styled, not staged.",
+  "kf_ref_urls": [
+   "https://cdn.shopify.com/s/files/TIENDA/archivo.png"
+  ],
+  "aspect_ratio": "3:4",
+  "anim_prompt": "",
+  "duration": "5"
+ }
+]

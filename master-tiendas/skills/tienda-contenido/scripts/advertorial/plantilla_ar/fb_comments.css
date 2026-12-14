@@ -1,0 +1,120 @@
+/* comentarios estilo Facebook, copiados de /pages/adv-pared (18-oct) */
+.fb-comments {
+  margin: 32px 0 24px;
+  padding: 0;
+}
+.fb-comments__header {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0a0a0a;
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+  padding: 0 4px;
+}
+.fb-comments__container {
+  background: #ffffff;
+  border: 1px solid #e4e6eb;
+  border-radius: 12px;
+  padding: 18px 14px;
+}
+.fb-comment {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.fb-comment:last-child { margin-bottom: 0; }
+.fb-comment--reply {
+  margin-left: 38px;
+  position: relative;
+}
+.fb-comment--reply::before {
+  content: '';
+  position: absolute;
+  left: -22px;
+  top: -8px;
+  width: 16px;
+  height: 24px;
+  border-left: 2px solid #e4e6eb;
+  border-bottom: 2px solid #e4e6eb;
+  border-bottom-left-radius: 8px;
+}
+.fb-comment__avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  object-fit: cover;
+  background: #e4e6eb;
+}
+.fb-comment__body { flex: 1; min-width: 0; }
+.fb-comment__bubble {
+  background: #f0f2f5;
+  border-radius: 18px;
+  padding: 10px 14px;
+  display: inline-block;
+  max-width: 100%;
+}
+.fb-comment__name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #050505;
+  display: block;
+  margin-bottom: 2px;
+  line-height: 1.2;
+}
+.fb-comment__text {
+  font-size: 14px;
+  font-weight: 400;
+  color: #050505;
+  line-height: 1.4;
+  margin: 0;
+  word-wrap: break-word;
+}
+.fb-comment__meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 14px 0;
+  font-size: 12px;
+  color: #65676b;
+  font-weight: 600;
+}
+.fb-comment__meta span { cursor: default; }
+.fb-comment__meta .fb-meta-action { color: #65676b; }
+.fb-comment__meta .fb-meta-likes {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2px 6px;
+  border: 1px solid #e4e6eb;
+  font-size: 11px;
+}
+.fb-comment__meta .fb-meta-likes::before { content: '👍'; font-size: 11px; }
+@media (min-width: 750px) {
+  .fb-comments__header { font-size: 26px; margin-bottom: 22px; }
+}
+@media (min-width: 750px) {
+  .fb-comments__container { padding: 24px 22px; }
+}
+@media (min-width: 750px) {
+  .fb-comment--reply { margin-left: 48px; }
+  .fb-comment--reply::before { left: -28px; width: 20px; }
+}
+@media (min-width: 750px) {
+  .fb-comment__avatar { width: 40px; height: 40px; }
+}
+@media (min-width: 750px) {
+  .fb-comment__name { font-size: 14px; }
+}
+@media (min-width: 750px) {
+  .fb-comment__text { font-size: 15px; }
+}
+@media (min-width: 750px) {
+  .fb-comment__meta { font-size: 13px; }
+}
+/* 18-oct: que «15 min · Me gusta» no se parta en las respuestas anidadas */
+.fb-comment__meta span { white-space: nowrap; }
+@media (max-width: 749px) { .fb-comment__meta { gap: 9px; padding: 4px 8px 0; } }

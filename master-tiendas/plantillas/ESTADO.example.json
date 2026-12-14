@@ -1,0 +1,18 @@
+{
+  "slug": "ejemplo-mx",
+  "creado": "2026-11-17",
+  "fase_actual": 0,
+  "fases": {
+    "0_intake":     { "estado": "en_curso",  "pasos": [], "compuerta": null },
+    "1_research":   { "estado": "pendiente", "pasos": [], "compuerta": "spine" },
+    "2_tienda":     { "estado": "pendiente", "pasos": [], "compuerta": null },
+    "3_contenido":  { "estado": "pendiente", "pasos": [], "compuerta": "pdp_y_advertorial" },
+    "4_klaviyo":    { "estado": "pendiente", "pasos": [], "compuerta": "flows_a_live" },
+    "5_medicion":   { "estado": "pendiente", "pasos": [], "compuerta": null },
+    "6_creativos":  { "estado": "pendiente", "pasos": [], "compuerta": "piezas_y_lanzamiento" },
+    "7_operacion":  { "estado": "pendiente", "pasos": [], "compuerta": null }
+  },
+  "_estados_validos": ["pendiente", "en_curso", "esperando_ok", "hecha", "bloqueada"],
+  "_ejemplo_paso": { "fecha": "2026-11-17T10:00", "que": "tema clonado", "ids": { "tema_id": "123" }, "script": "scripts/shopify/clona_tema.py", "verificado_en_vivo": true },
+  "checklist_humano_pendiente": []
+}

@@ -1,0 +1,409 @@
+{
+ "data": {
+  "type": "flow",
+  "id": "KLV030",
+  "attributes": {
+   "name": "Post Purchase CL (ES) - Marca4",
+   "status": "live",
+   "archived": false,
+   "created": "2026-09-05T14:16:10+00:00",
+   "updated": "2026-09-09T16:36:17+00:00",
+   "trigger_type": "Metric",
+   "definition": {
+    "triggers": [
+     {
+      "type": "metric",
+      "id": "KLV051",
+      "trigger_filter": null
+     }
+    ],
+    "profile_filter": null,
+    "actions": [
+     {
+      "id": "116529295",
+      "type": "time-delay",
+      "data": {
+       "unit": "minutes",
+       "value": 5,
+       "secondary_value": null,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529296"
+      }
+     },
+     {
+      "id": "116529296",
+      "type": "conditional-split",
+      "data": {
+       "profile_filter": {
+        "condition_groups": [
+         {
+          "conditions": [
+           {
+            "type": "profile-metric",
+            "metric_id": "KLV051",
+            "measurement": "count",
+            "measurement_filter": {
+             "type": "numeric",
+             "operator": "equals",
+             "value": 1
+            },
+            "timeframe_filter": {
+             "type": "date",
+             "operator": "alltime"
+            },
+            "metric_filters": null
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "links": {
+       "next_if_true": "116529297",
+       "next_if_false": "116529298"
+      }
+     },
+     {
+      "id": "116529297",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "Gracias por tu compra, {{ first_name }} — ya lo estamos preparando 💚",
+        "preview_text": "Elegiste cuidar tu vista de verdad",
+        "template_id": "KLV001",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "New Customer: Gracias por tu Compra",
+        "id": "KLV042"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529299"
+      }
+     },
+     {
+      "id": "116529298",
+      "type": "conditional-split",
+      "data": {
+       "profile_filter": {
+        "condition_groups": [
+         {
+          "conditions": [
+           {
+            "type": "profile-metric",
+            "metric_id": "KLV051",
+            "measurement": "count",
+            "measurement_filter": {
+             "type": "numeric",
+             "operator": "equals",
+             "value": 2
+            },
+            "timeframe_filter": {
+             "type": "date",
+             "operator": "alltime"
+            },
+            "metric_filters": null
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "links": {
+       "next_if_true": "116529300",
+       "next_if_false": "116529301"
+      }
+     },
+     {
+      "id": "116529299",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 3,
+       "secondary_value": null,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529302"
+      }
+     },
+     {
+      "id": "116529300",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "{{ first_name }}, volviste 💚",
+        "preview_text": "No sabes lo que significa para nosotros",
+        "template_id": "KLV040",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Repeat Customer: Gracias por tu Compra 2",
+        "id": "KLV012"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529303"
+      }
+     },
+     {
+      "id": "116529301",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "{{ first_name|default:'Hey' }}, ahora eres VIP 💚",
+        "preview_text": "10% permanente con el código VIP10",
+        "template_id": "KLV026",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Loyal Customer: Cross-Sell + Descuento",
+        "id": "KLV008"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529304"
+      }
+     },
+     {
+      "id": "116529302",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "¡{{ first_name }}, tu pedido está en camino! 🚚",
+        "preview_text": "Llega en 3 a 7 días hábiles · 5 cosas sobre tu Marca4",
+        "template_id": "KLV067",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "New Customer: Confirmación Envío",
+        "id": "KLV054"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529305"
+      }
+     },
+     {
+      "id": "116529303",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 3,
+       "secondary_value": null,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529306"
+      }
+     },
+     {
+      "id": "116529304",
+      "type": "time-delay",
+      "data": {
+       "unit": "hours",
+       "value": 33,
+       "secondary_value": 0,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529307"
+      }
+     },
+     {
+      "id": "116529305",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 25,
+       "secondary_value": null,
+       "timezone": "America/Santiago",
+       "delay_until_time": "11:00:00"
+      },
+      "links": {
+       "next": "116529308"
+      }
+     },
+     {
+      "id": "116529306",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "¡{{ first_name }}, tu pedido está en camino! 🚚",
+        "preview_text": "Llega en 3 a 7 días hábiles · 5 cosas sobre tu Marca4",
+        "template_id": "KLV038",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Repeat Customer: Confirmación Envío 2",
+        "id": "KLV024"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529309"
+      }
+     },
+     {
+      "id": "116529307",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "¡{{ first_name }}, tu pedido está en camino! 🚚",
+        "preview_text": "Llega en 3 a 7 días hábiles · 5 cosas sobre tu Marca4",
+        "template_id": "KLV021",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Customer: Confirmación Envío 3",
+        "id": "KLV073"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": null
+      }
+     },
+     {
+      "id": "116529308",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "¿Ya viste tu regalo, {{ first_name }}? 💚",
+        "preview_text": "Gracias por confiar · aquí tu 5% OFF",
+        "template_id": "KLV053",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "New Customer: Incentivo de Compra",
+        "id": "KLV065"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": null
+      }
+     },
+     {
+      "id": "116529309",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 25,
+       "secondary_value": null,
+       "timezone": "America/Santiago",
+       "delay_until_time": "11:00:00"
+      },
+      "links": {
+       "next": "116529310"
+      }
+     },
+     {
+      "id": "116529310",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "{{ first_name|default:'Oye' }}, ¡ganaste algo! 🎁✨",
+        "preview_text": "¡Ganaste! Mira tu premio 🎁",
+        "template_id": "KLV055",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Repeat Customer: Cross Sell + Descuento",
+        "id": "KLV020"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": null
+      }
+     }
+    ],
+    "entry_action_id": "116529295"
+   }
+  },
+  "relationships": {
+   "flow-actions": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/KLV030/relationships/flow-actions/",
+     "related": "https://a.klaviyo.com/api/flows/KLV030/flow-actions/"
+    }
+   },
+   "tags": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/KLV030/relationships/tags/",
+     "related": "https://a.klaviyo.com/api/flows/KLV030/tags/"
+    }
+   }
+  },
+  "links": {
+   "self": "https://a.klaviyo.com/api/flows/KLV030/"
+  }
+ },
+ "links": {
+  "self": "https://a.klaviyo.com/api/flows/KLV030/?additional-fields[flow]=definition"
+ }
+}

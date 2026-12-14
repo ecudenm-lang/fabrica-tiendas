@@ -1,0 +1,63 @@
+{%- comment -%}
+  CM 2026-10 · Agrega dos elementos a las barras fijas de compra (sticky-atc y sticky-atc-pdp21), sin tocar nada más:
+  - [data-cm-sx-rating]: prueba social arriba del nombre. Copia la calificación y el n.º de reseñas del buy box
+    de la ficha («Calificación 4.7 … +858 Reseñas»). Si la ficha no la muestra, queda el texto por defecto.
+  - [data-cm-sx-cu]: badge C/U igual al .badge-sale-pdp del buy box. Copia el C/U de la opción elegida en Kaching
+    (cambia al elegir otra opción o al activar la suscripción). Sin opciones de Kaching, no aparece.
+  Se renderiza una vez, al final de cada barra.
+{%- endcomment -%}
+<style>
+  .cm-sx-rating { display: flex; align-items: center; gap: 6px; font-family: Inter, sans-serif; font-size: 12px; line-height: 1.2; color: #1a1a1a; white-space: nowrap; overflow: hidden; }
+  .cm-sx-stars { display: inline-flex; gap: 1px; color: #12382c; flex-shrink: 0; }
+  .cm-sx-stars svg { display: block; }
+  .cm-sx-cu { display: inline-block; background: #ffe0e0; color: #f00; font-family: Inter, sans-serif; font-size: 10px; font-weight: 600; line-height: 14px; padding: 2px 4px; border-radius: 2px; box-shadow: 0 4px 4px rgba(0,0,0,.25); white-space: nowrap; }
+  .cm-sx-cu[hidden] { display: none; }
+</style>
+<script>
+  (function () {
+    if (window.__cmStickyExtras) return;
+    window.__cmStickyExtras = true;
+
+    function rating() {
+      var outs = document.querySelectorAll('[data-cm-sx-rating-text]');
+      var main = document.querySelector('[id^="shopify-section-"][id$="__main"]');
+      if (!outs.length || !main) return;
+      var el = Array.prototype.find.call(main.querySelectorAll('*'), function (e) {
+        return e.children.length < 6 && /Calificaci[oó]n/i.test(e.textContent) && /Rese[ñn]as/i.test(e.textContent);
+      });
+      if (!el) return;
+      var t = el.textContent.replace(/\s+/g, ' ');
+      var r = t.match(/Calificaci[oó]n\s*([\d.,]+)/i), n = t.match(/(\+?\s*[\d.,]+)\s*Rese[ñn]as/i);
+      if (!r || !n) return;
+      var txt = 'Excelente ' + r[1] + ' | ' + n[1].replace(/\s+/g, '') + ' Reseñas';
+      outs.forEach(function (o) { if (o.textContent !== txt) o.textContent = txt; });
+    }
+
+    var kb = null, queued = false, tries = 0;
+    function cu() {
+      queued = false;
+      var t = '';
+      var bars = kb ? kb.querySelectorAll('.kaching-bundles__bar--selected') : [];
+      for (var i = 0; i < bars.length && !t; i++) {
+        if (bars[i].closest('.kaching-bundles__subscriptions-wrapper')) continue;
+        var b = bars[i].querySelector('.badge-sale-pdp');
+        if (b && /C\/U/.test(b.textContent)) t = b.textContent.trim();
+      }
+      document.querySelectorAll('[data-cm-sx-cu]').forEach(function (o) {
+        if (o.textContent !== t) o.textContent = t;
+        o.hidden = !t;
+      });
+    }
+    function queue() { if (!queued) { queued = true; requestAnimationFrame(cu); } }
+    function waitKaching() {
+      kb = document.querySelector('kaching-bundle');
+      if (kb && kb.querySelector('.kaching-bundles__bar')) {
+        new MutationObserver(queue).observe(kb, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['class'] });
+        cu();
+      } else if (++tries < 60) { setTimeout(waitKaching, 250); }
+    }
+
+    function start() { rating(); waitKaching(); }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  })();
+</script>

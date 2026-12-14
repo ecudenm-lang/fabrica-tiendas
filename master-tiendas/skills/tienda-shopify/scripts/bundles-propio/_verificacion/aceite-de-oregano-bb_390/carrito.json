@@ -1,0 +1,221 @@
+[
+ {
+  "pack": "COMPRA 1 + 1 GRATIS",
+  "mostrado": "$ 799",
+  "regalos_ui": [
+   "Envío Gratis",
+   "Recetario: 30 comidas para desinflar la panza"
+  ],
+  "campos": [
+   "form_type=product",
+   "utf8=✓",
+   "id=12345678901234",
+   "product-id=12345678901234",
+   "section-id=template--28849885053149__main",
+   "quantity=2",
+   "properties[__bb]={\"o\":\"oregano-bb\",\"v\":\"1\",\"p\":\"2\"}",
+   "bb-regalo[1][id]=12345678901234",
+   "bb-regalo[1][quantity]=1",
+   "bb-regalo[1][parent_id]=12345678901234",
+   "bb-regalo[1][properties]=[{\"key\":\"__bb\",\"value\":\"{\\\"o\\\":\\\"oregano-bb\\\",\\\"regalo\\\":\\\"envio\\\"}\"}]",
+   "bb-regalo[2][id]=12345678901234",
+   "bb-regalo[2][quantity]=1",
+   "bb-regalo[2][parent_id]=12345678901234",
+   "bb-regalo[2][properties]=[{\"key\":\"__bb\",\"value\":\"{\\\"o\\\":\\\"oregano-bb\\\",\\\"regalo\\\":\\\"recetario\\\"}\"}]"
+  ],
+  "total": 799,
+  "original": 1518,
+  "descuentos": [
+   "COMPRA 1 + 1 GRATIS −719"
+  ],
+  "lineas": [
+   {
+    "t": "Marca1® Aceite de Orégano + Comino Negro / 2 frascos",
+    "q": 2,
+    "precio": 799,
+    "padre": null,
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"v\":\"1\",\"p\":\"2\"}"
+    }
+   },
+   {
+    "t": "Envío Gratis",
+    "q": 1,
+    "precio": 0,
+    "padre": "68837352",
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"regalo\":\"envio\"}"
+    }
+   },
+   {
+    "t": "Recetario: 30 comidas para desinflar la panza",
+    "q": 1,
+    "precio": 0,
+    "padre": "68837352",
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"regalo\":\"recetario\"}"
+    }
+   }
+  ]
+ },
+ {
+  "pack": "COMPRA 2, LLEVA 1 GRATIS",
+  "mostrado": "$ 1,399",
+  "regalos_ui": [
+   "Envío Gratis",
+   "Recetario: 30 comidas para desinflar la panza",
+   "Pastillero Semanal Marca1"
+  ],
+  "campos": [
+   "form_type=product",
+   "utf8=✓",
+   "id=12345678901234",
+   "product-id=12345678901234",
+   "section-id=template--28849885053149__main",
+   "quantity=3",
+   "properties[__bb]={\"o\":\"oregano-bb\",\"v\":\"1\",\"p\":\"3\"}",
+   "bb-regalo[1][id]=12345678901234",
+   "bb-regalo[1][quantity]=1",
+   "bb-regalo[1][parent_id]=12345678901234",
+   "bb-regalo[1][properties]=[{\"key\":\"__bb\",\"value\":\"{\\\"o\\\":\\\"oregano-bb\\\",\\\"regalo\\\":\\\"envio\\\"}\"}]",
+   "bb-regalo[2][id]=12345678901234",
+   "bb-regalo[2][quantity]=1",
+   "bb-regalo[2][parent_id]=12345678901234",
+   "bb-regalo[2][properties]=[{\"key\":\"__bb\",\"value\":\"{\\\"o\\\":\\\"oregano-bb\\\",\\\"regalo\\\":\\\"recetario\\\"}\"}]",
+   "bb-regalo[3][id]=12345678901234",
+   "bb-regalo[3][quantity]=1",
+   "bb-regalo[3][parent_id]=12345678901234",
+   "bb-regalo[3][properties]=[{\"key\":\"__bb\",\"value\":\"{\\\"o\\\":\\\"oregano-bb\\\",\\\"regalo\\\":\\\"pastillero\\\"}\"}]"
+  ],
+  "total": 1399,
+  "original": 2277,
+  "descuentos": [
+   "COMPRA 2, LLEVA 1 GRATIS −878"
+  ],
+  "lineas": [
+   {
+    "t": "Marca1® Aceite de Orégano + Comino Negro / 3 frascos",
+    "q": 3,
+    "precio": 1399,
+    "padre": null,
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"v\":\"1\",\"p\":\"3\"}"
+    }
+   },
+   {
+    "t": "Envío Gratis",
+    "q": 1,
+    "precio": 0,
+    "padre": "68837352",
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"regalo\":\"envio\"}"
+    }
+   },
+   {
+    "t": "Recetario: 30 comidas para desinflar la panza",
+    "q": 1,
+    "precio": 0,
+    "padre": "68837352",
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"regalo\":\"recetario\"}"
+    }
+   },
+   {
+    "t": "Pastillero Semanal Marca1",
+    "q": 1,
+    "precio": 0,
+    "padre": "68837352",
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"regalo\":\"pastillero\"}"
+    }
+   }
+  ]
+ },
+ {
+  "pack": "COMPRA 3, LLEVA 2 GRATIS",
+  "mostrado": "$ 1,937",
+  "regalos_ui": [
+   "Envío Gratis",
+   "Recetario: 30 comidas para desinflar la panza",
+   "Pastillero Semanal Marca1",
+   "$350 GIFTCARD"
+  ],
+  "campos": [
+   "form_type=product",
+   "utf8=✓",
+   "id=12345678901234",
+   "product-id=12345678901234",
+   "section-id=template--28849885053149__main",
+   "quantity=5",
+   "properties[__bb]={\"o\":\"oregano-bb\",\"v\":\"1\",\"p\":\"5\"}",
+   "bb-regalo[1][id]=12345678901234",
+   "bb-regalo[1][quantity]=1",
+   "bb-regalo[1][parent_id]=12345678901234",
+   "bb-regalo[1][properties]=[{\"key\":\"__bb\",\"value\":\"{\\\"o\\\":\\\"oregano-bb\\\",\\\"regalo\\\":\\\"envio\\\"}\"}]",
+   "bb-regalo[2][id]=12345678901234",
+   "bb-regalo[2][quantity]=1",
+   "bb-regalo[2][parent_id]=12345678901234",
+   "bb-regalo[2][properties]=[{\"key\":\"__bb\",\"value\":\"{\\\"o\\\":\\\"oregano-bb\\\",\\\"regalo\\\":\\\"recetario\\\"}\"}]",
+   "bb-regalo[3][id]=12345678901234",
+   "bb-regalo[3][quantity]=1",
+   "bb-regalo[3][parent_id]=12345678901234",
+   "bb-regalo[3][properties]=[{\"key\":\"__bb\",\"value\":\"{\\\"o\\\":\\\"oregano-bb\\\",\\\"regalo\\\":\\\"pastillero\\\"}\"}]",
+   "bb-regalo[4][id]=12345678901234",
+   "bb-regalo[4][quantity]=1",
+   "bb-regalo[4][parent_id]=12345678901234",
+   "bb-regalo[4][properties]=[{\"key\":\"__bb\",\"value\":\"{\\\"o\\\":\\\"oregano-bb\\\",\\\"regalo\\\":\\\"giftcard\\\"}\"}]"
+  ],
+  "total": 1937,
+  "original": 3795,
+  "descuentos": [
+   "COMPRA 3, LLEVA 2 GRATIS −1858"
+  ],
+  "lineas": [
+   {
+    "t": "Marca1® Aceite de Orégano + Comino Negro / 5 frascos",
+    "q": 5,
+    "precio": 1937,
+    "padre": null,
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"v\":\"1\",\"p\":\"5\"}"
+    }
+   },
+   {
+    "t": "Envío Gratis",
+    "q": 1,
+    "precio": 0,
+    "padre": "68837352",
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"regalo\":\"envio\"}"
+    }
+   },
+   {
+    "t": "Recetario: 30 comidas para desinflar la panza",
+    "q": 1,
+    "precio": 0,
+    "padre": "68837352",
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"regalo\":\"recetario\"}"
+    }
+   },
+   {
+    "t": "Pastillero Semanal Marca1",
+    "q": 1,
+    "precio": 0,
+    "padre": "68837352",
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"regalo\":\"pastillero\"}"
+    }
+   },
+   {
+    "t": "$20 GIFTCARD",
+    "q": 1,
+    "precio": 0,
+    "padre": "68837352",
+    "props": {
+     "__bb": "{\"o\":\"oregano-bb\",\"regalo\":\"giftcard\"}"
+    }
+   }
+  ]
+ }
+]

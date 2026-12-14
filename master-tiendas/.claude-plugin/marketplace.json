@@ -1,0 +1,14 @@
+{
+  "name": "agencia",
+  "owner": {
+    "name": "Agencia"
+  },
+  "plugins": [
+    {
+      "name": "master-tiendas",
+      "source": "./",
+      "description": "Tienda DTC de 0 a 100 con Claude (Shopify, Klaviyo, research, creativos, Meta)."
+    }
+  ],
+  "description": "Herramientas internas de Agencia para tiendas DTC."
+}

@@ -1,0 +1,135 @@
+{
+  "_esquema": "master-tiendas v0.1 · contrato de datos de UNA marca. null = todavía no existe (va al checklist humano). Ningún script puede tener estos datos escritos a mano.",
+  "marca": {
+    "nombre": "Ejemplo",
+    "slug": "ejemplo-mx",
+    "pais": "MX",
+    "idioma": "es-MX",
+    "moneda": "MXN",
+    "zona_horaria": "America/Mexico_City",
+    "dominio": null
+  },
+  "producto": {
+    "nombre": "",
+    "tipo": "suplemento",
+    "formato": "cápsulas / gotas / softgel",
+    "ingrediente_o_mecanismo": "",
+    "para_quien": "",
+    "envase_ref": "assets/envase_limpio.png",
+    "texto_envase": "",
+    "cogs_por_pack": {
+      "1": null,
+      "2": null,
+      "3": null
+    },
+    "moneda_cogs": "USD"
+  },
+  "oferta": {
+    "app_bundles": "kaching",
+    "packs": [
+      {
+        "nombre": "COMPRA 1 + 1 GRATIS",
+        "unidades": 2,
+        "precio": null,
+        "preseleccionado": false
+      },
+      {
+        "nombre": "COMPRA 2 LLEVA 1",
+        "unidades": 3,
+        "precio": null,
+        "preseleccionado": true
+      }
+    ],
+    "garantia_dias": 60,
+    "codigo_descuento": null
+  },
+  "identidad": {
+    "paleta": {
+      "principal": null,
+      "hover": null,
+      "acento": null
+    },
+    "logo": "assets/logo.png",
+    "tipografias": []
+  },
+  "voz": {
+    "tono": "agresivo, beneficio primero, sin hedging",
+    "prohibidos": [
+      "apoya",
+      "pensado para",
+      "tu ritmo puede variar"
+    ]
+  },
+  "shopify": {
+    "tienda": null,
+    "creds": "~/shopify_data/<slug>/creds.json",
+    "tema_madre": {
+      "tienda": null,
+      "theme_id": null
+    },
+    "tema_id": null,
+    "producto_id": null,
+    "handle": null,
+    "codigos": {}
+  },
+  "destinos": {
+    "pdp": null,
+    "advertoriales": [],
+    "listicle": null
+  },
+  "utm": {
+    "plantilla": "utm_source=meta&utm_medium=paid&utm_campaign={destino}&utm_content={batch}-{anuncio}"
+  },
+  "klaviyo": {
+    "cuenta": null,
+    "remitente": null,
+    "lista_principal": null,
+    "flows": {},
+    "metricas": {},
+    "codigos": {},
+    "flows_base": "skills/tienda-klaviyo/assets/export_marca4_cl"
+  },
+  "meta": {
+    "bm": null,
+    "cuenta": null,
+    "pixel": null,
+    "pagina_pdp": null,
+    "pagina_advertorial": null,
+    "instagram": null,
+    "campanas": {
+      "one_cbo": null,
+      "zombie": null,
+      "rt": null
+    },
+    "hora_arranque": "06:00",
+    "prefijo_anuncio": "XX"
+  },
+  "clickup": {
+    "lista": null,
+    "numero_libre": 1
+  },
+  "hub": {
+    "supabase": null,
+    "producto_hub": null
+  },
+  "finanzas": {
+    "comision_pagos": null,
+    "roas_equilibrio": null
+  },
+  "research": {
+    "competidores": [],
+    "fuentes": [
+      "reddit",
+      "tiktok",
+      "mercadolibre",
+      "ads_competencia",
+      "ciencia"
+    ],
+    "marcador_pais": null,
+    "comunidades": [],
+    "tema": null,
+    "marketplace": null,
+    "mercado_inteligencia": null,
+    "motor": null
+  }
+}

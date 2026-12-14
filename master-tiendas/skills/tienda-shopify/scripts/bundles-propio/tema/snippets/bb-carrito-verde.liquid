@@ -1,0 +1,66 @@
+{%- comment -%}
+  Carrito lateral en VERDE solo en las páginas donde se renderiza (las plantillas del orégano). El carrito es global y
+  usa los rojos del ajo (#7d282b banner, #9f3f3f etiquetas, #ef4a65 precios/ahorra, botón con degradado y borde rojo).
+  1) CSS: variables y piezas conocidas del carrito.  2) Respaldo JS: cada vez que el carrito se vuelve a pintar, todo lo
+  que dentro de él siga en uno de esos rojos pasa a su verde. El ajo y las demás páginas no cargan esto.
+{%- endcomment -%}
+<style>
+  cart-drawer, #CartDrawer, .cart-drawer {
+    --cart-drawer-accent-color: rgb(44, 139, 104);
+    --cart-drawer-item-saving-color: rgb(44, 139, 104);
+    --cart-drawer-active-icon-color: rgb(44, 139, 104);
+    --cart-drawer-fs-icon-default-color: rgb(44, 139, 104);
+    --cart-drawer-checkout-button-background: rgb(44, 139, 104);
+    --global-button-border-color: rgb(29, 94, 70);
+    --button-gradient-start: rgb(44, 139, 104);
+    --button-gradient-end: rgb(29, 94, 70);
+    --button-gradient-hover-start: rgb(29, 94, 70);
+    --button-gradient-hover-end: rgb(29, 94, 70);
+  }
+  #CartDrawer .social-proof-bar { background-color: rgb(29, 94, 70) !important; }
+  #CartDrawer .cartitem-free-product-label { background-color: rgb(44, 139, 104) !important; }
+  #CartDrawer .cart-item__final-price, #CartDrawer .gb-price-drawer-saving { color: rgb(44, 139, 104) !important; }
+  #CartDrawer .gb-shipping-protection-button input:checked + .slider { background-color: rgb(44, 139, 104) !important; }
+  #CartDrawer .cart__checkout-button, #CartDrawer .drawer__inner-empty .button {
+    background-image: linear-gradient(rgb(44, 139, 104), rgb(29, 94, 70)) !important; border-color: rgb(29, 94, 70) !important;
+  }
+  #CartDrawer .cart__checkout-button:hover, #CartDrawer .cart__checkout-button:focus {
+    background-image: linear-gradient(rgb(29, 94, 70), rgb(29, 94, 70)) !important;
+  }
+</style>
+<script>
+(function () {
+  if (window.__bbVerde) return; window.__bbVerde = true;
+  // rojo del ajo -> verde del orégano
+  var MAPA = { '125,40,43': '29,94,70', '159,63,63': '44,139,104', '239,74,101': '44,139,104', '211,47,47': '44,139,104' };  // el botón (degradado) lo cubre el CSS
+  var PROPS = ['color', 'background-color', 'border-top-color', 'border-right-color', 'border-bottom-color', 'border-left-color', 'fill', 'stroke'];
+  function cambia(valor) {
+    var hubo = false;
+    var nuevo = valor.replace(/rgba?\((\d+),\s*(\d+),\s*(\d+)(,\s*[\d.]+)?\)/g, function (m, r, g, b, a) {
+      var v = MAPA[r + ',' + g + ',' + b]; if (!v) return m; hubo = true;
+      return a ? 'rgba(' + v + a + ')' : 'rgb(' + v + ')';
+    });
+    return hubo ? nuevo : null;
+  }
+  function barre() {
+    var raiz = document.querySelector('cart-drawer') || document.getElementById('CartDrawer');
+    if (!raiz) return;
+    var todos = [raiz].concat([].slice.call(raiz.querySelectorAll('*')));
+    todos.forEach(function (el) {
+      var cs = getComputedStyle(el);
+      PROPS.forEach(function (p) { var n = cambia(cs.getPropertyValue(p)); if (n) el.style.setProperty(p, n, 'important'); });
+      var bi = cs.getPropertyValue('background-image');
+      if (bi && bi !== 'none' && bi.indexOf('gradient') !== -1) { var n2 = cambia(bi); if (n2) el.style.setProperty('background-image', n2, 'important'); }
+    });
+  }
+  var cola = null;
+  function pide() { if (cola) return; cola = setTimeout(function () { cola = null; barre(); }, 60); }
+  function engancha() {
+    var raiz = document.querySelector('cart-drawer') || document.getElementById('CartDrawer');
+    if (!raiz) return;
+    new MutationObserver(pide).observe(raiz, { childList: true, subtree: true });
+    barre();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', engancha); else engancha();
+})();
+</script>

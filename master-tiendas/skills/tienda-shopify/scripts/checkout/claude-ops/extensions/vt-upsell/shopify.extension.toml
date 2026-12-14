@@ -1,0 +1,46 @@
+api_version = "2026-07"
+
+[[extensions]]
+name = "Marca2 · Upsell «Completa tu pedido»"
+handle = "vt-upsell"
+type = "ui_extension"
+uid = "6c6f2f98-f171-22ef-236c-4600884473a1c044838e"
+
+[[extensions.targeting]]
+module = "./src/Checkout.tsx"
+target = "purchase.checkout.block.render"
+
+[extensions.capabilities]
+api_access = true
+
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "variante"
+type = "variant_reference"
+name = "Producto a ofrecer"
+description = "La variante que se agrega al carrito."
+
+[[extensions.settings.fields]]
+key = "titulo"
+type = "single_line_text_field"
+name = "Título de la sección"
+description = "Por defecto: «Completa tu pedido»."
+
+[[extensions.settings.fields]]
+key = "nombre"
+type = "single_line_text_field"
+name = "Nombre a mostrar"
+description = "Si queda vacío se usa el nombre del producto."
+
+[[extensions.settings.fields]]
+key = "beneficios"
+type = "multi_line_text_field"
+name = "Beneficios (uno por línea)"
+description = "Hasta 4 líneas con check."
+
+[[extensions.settings.fields]]
+key = "boton"
+type = "single_line_text_field"
+name = "Texto del botón"
+description = "Por defecto: «Agregar»."
+

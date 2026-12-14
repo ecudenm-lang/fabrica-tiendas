@@ -1,0 +1,395 @@
+{
+ "data": {
+  "type": "flow",
+  "id": "KLV056",
+  "attributes": {
+   "name": "Welcome CL (ES) - Marca4",
+   "status": "live",
+   "archived": false,
+   "created": "2026-09-05T14:15:59+00:00",
+   "updated": "2026-09-09T16:36:11+00:00",
+   "trigger_type": "Added to List",
+   "definition": {
+    "triggers": [
+     {
+      "type": "list",
+      "id": "KLV023"
+     }
+    ],
+    "profile_filter": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-metric",
+         "metric_id": "KLV051",
+         "measurement": "count",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "equals",
+          "value": 0
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "alltime"
+         },
+         "metric_filters": null
+        }
+       ]
+      }
+     ]
+    },
+    "actions": [
+     {
+      "id": "116529263",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "¡Aquí está tu regalo de bienvenida! 🎁",
+        "preview_text": "Tu 10% para volver a ver nítido · código MARCACLUB10",
+        "template_id": "KLV049",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Email 1: Entrega del Cupón",
+        "id": "Ucayw9"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529265"
+      }
+     },
+     {
+      "id": "116529265",
+      "type": "time-delay",
+      "data": {
+       "unit": "hours",
+       "value": 12,
+       "secondary_value": 0,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529266"
+      }
+     },
+     {
+      "id": "116529266",
+      "type": "conditional-split",
+      "data": {
+       "profile_filter": {
+        "condition_groups": [
+         {
+          "conditions": [
+           {
+            "type": "profile-metric",
+            "metric_id": "KLV009",
+            "measurement": "count",
+            "measurement_filter": {
+             "type": "numeric",
+             "operator": "equals",
+             "value": 0
+            },
+            "timeframe_filter": {
+             "type": "date",
+             "operator": "flow-start"
+            },
+            "metric_filters": [
+             {
+              "property": "Subject",
+              "filter": {
+               "type": "string",
+               "operator": "equals",
+               "value": "¡Aquí tienes tu descuento!🎁"
+              }
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      },
+      "links": {
+       "next_if_true": "116529267",
+       "next_if_false": "116529268"
+      }
+     },
+     {
+      "id": "116529267",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "Te damos la bienvenida 👋",
+        "preview_text": "Por qué más de 10.000 personas ya confían en Marca4",
+        "template_id": "KLV052",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Email 3: Bienvenido a Marca3 Club",
+        "id": "KLV035"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529269"
+      }
+     },
+     {
+      "id": "116529268",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 1,
+       "secondary_value": null,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529270"
+      }
+     },
+     {
+      "id": "116529269",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 1,
+       "secondary_value": null,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529271"
+      }
+     },
+     {
+      "id": "116529270",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "¿Esto es lo que andabas buscando? 👀",
+        "preview_text": "Sin cirugía, sin gotas y sin pastillas",
+        "template_id": "KLV015",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Email 2: Resend del Cupón",
+        "id": "KLV006"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529267"
+      }
+     },
+     {
+      "id": "116529271",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "¿Sabes qué? Así somos 💚",
+        "preview_text": "Queremos contarte por qué existe Marca4",
+        "template_id": "KLV018",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Email 4: Nuestra Historia",
+        "id": "KLV071"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529273"
+      }
+     },
+     {
+      "id": "116529273",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 1,
+       "secondary_value": null,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529274"
+      }
+     },
+     {
+      "id": "116529274",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "¡Te lo teníamos que presentar! 💚",
+        "preview_text": "Lo que más están eligiendo quienes cuidan su vista",
+        "template_id": "Tuwfy8",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Email 5: Nuestros Bestsellers",
+        "id": "KLV062"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529275"
+      }
+     },
+     {
+      "id": "116529275",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 1,
+       "secondary_value": null,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529276"
+      }
+     },
+     {
+      "id": "116529276",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "No lo decimos nosotros, lo dicen ellos ⭐",
+        "preview_text": "Excelente: 4,8 sobre más de 10.000 opiniones",
+        "template_id": "KLV060",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Email 6: Social Proof",
+        "id": "KLV050"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529277"
+      }
+     },
+     {
+      "id": "116529277",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 2,
+       "secondary_value": null,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529278"
+      }
+     },
+     {
+      "id": "116529278",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "Tu 10% vence mañana ⏰",
+        "preview_text": "Envío gratis a todo Chile · Garantía de 90 días",
+        "template_id": "KLV036",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Email 7: Recordatorio Cupón",
+        "id": "KLV014"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529279"
+      }
+     },
+     {
+      "id": "116529279",
+      "type": "update-profile",
+      "data": {
+       "profile_operations": [
+        {
+         "operator": "create",
+         "property_type": "boolean",
+         "property_key": "properties['Completed Welcome Series']",
+         "property_value": true
+        }
+       ],
+       "status": "live"
+      },
+      "links": {
+       "next": null
+      }
+     }
+    ],
+    "entry_action_id": "116529263"
+   }
+  },
+  "relationships": {
+   "flow-actions": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/KLV056/relationships/flow-actions/",
+     "related": "https://a.klaviyo.com/api/flows/KLV056/flow-actions/"
+    }
+   },
+   "tags": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/KLV056/relationships/tags/",
+     "related": "https://a.klaviyo.com/api/flows/KLV056/tags/"
+    }
+   }
+  },
+  "links": {
+   "self": "https://a.klaviyo.com/api/flows/KLV056/"
+  }
+ },
+ "links": {
+  "self": "https://a.klaviyo.com/api/flows/KLV056/?additional-fields[flow]=definition"
+ }
+}

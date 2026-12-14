@@ -1,0 +1,38 @@
+{
+  "_nota": "Plan de scripts/meta/lanza_imagenes.py. Copiar al folder del batch con el nombre que lea el lanzador (hoy `_PLAN_EST_NOV.json`; cambiar la constante PLAN si se renombra). Aquí va la HISTORIA del lanzamiento: qué pidió el usuario, de qué tarjeta sale, por qué esa CBO, página y destino. Se escribe a mano o desde el bundle.",
+  "_cbo": {
+    "PRINCIPAL": "<id campaña One-CBO principal · marca.json → meta.campanas.one_cbo>",
+    "HOMBRES": "<id CBO hombres, si la marca separa por género>",
+    "RT": "<id CBO RT / Most Aware · marca.json → meta.campanas.rt>"
+  },
+  "_landings": {
+    "PDP": "https://<dominio>/products/<handle>",
+    "ADV": "https://<dominio>/pages/<advertorial>"
+  },
+  "_clickup": {
+    "240": "<task_id de la tarjeta madre del BATCH #240>"
+  },
+  "adsets": [
+    {
+      "clave": "B240",
+      "batch": 240,
+      "cbo": "RT",
+      "landing": "PDP",
+      "pagina": "MARCA2",
+      "generos": [2],
+      "adset": "DD/MM - Batch#240 - Solution → Most Aware | <ángulo en palabras del cliente>",
+      "bodies": [
+        "<texto principal 1: el del hook, beneficio primero>",
+        "<texto principal 2: mecanismo + oferta + garantía>"
+      ],
+      "titles": [
+        "<título 1>",
+        "<título 2: la oferta>"
+      ],
+      "ads": [
+        { "nombre": "Img1 - Solution → Most Aware", "img": "piezas/Batch#240 - E1 <nombre archivo>.jpg" },
+        { "nombre": "Img2 - Solution → Most Aware", "img": "piezas/Batch#240 - E2 <nombre archivo>.jpg" }
+      ]
+    }
+  ]
+}

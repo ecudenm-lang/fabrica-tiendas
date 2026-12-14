@@ -1,0 +1,39 @@
+api_version = "2026-07"
+uid = "2b346635-5e0f-ab8f-a175-0bf05484bf2c4ac2c5aa"
+
+[[extensions]]
+name = "Marca2 · Temporizador Cyber"
+handle = "vt-temporizador-cyber"
+type = "ui_extension"
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.block.render"
+
+[extensions.capabilities]
+api_access = true
+
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "texto_hoy"
+type = "single_line_text_field"
+name = "Texto"
+description = "Va antes del reloj. Por defecto: «Esta oferta termina en». El reloj cuenta hasta las 23:59 de HOY (Chile) y se reinicia solo cada medianoche."
+
+[[extensions.settings.fields]]
+key = "subtexto_hoy"
+type = "single_line_text_field"
+name = "Texto bajo el reloj"
+description = "Por defecto: «Precio especial válido solo por hoy». Un espacio = sin texto."
+
+[[extensions.settings.fields]]
+key = "termina_fija"
+type = "single_line_text_field"
+name = "Termina en fecha fija (opcional)"
+description = "Vacío = cuenta hasta las 23:59 de cada día. Si se llena (formato 2026-10-12T23:59:59-03:00), cuenta hasta esa hora y al llegar a 0 el bloque se oculta: úsalo el último día del Cyber."
+
+[[extensions.settings.fields]]
+key = "icono"
+type = "single_line_text_field"
+name = "Logo (URL)"
+description = "Por defecto: la bolsa de Cyber Marca2."

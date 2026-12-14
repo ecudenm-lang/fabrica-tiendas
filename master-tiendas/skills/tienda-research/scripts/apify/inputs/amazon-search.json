@@ -1,0 +1,9 @@
+{
+  "categoryOrProductUrls": [
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" }
+  ],
+  "maxItemsPerStartUrl": 8, "maxSearchPagesPerStartUrl": 1,
+  "countryCode": "GB", "scrapeProductDetails": false
+}

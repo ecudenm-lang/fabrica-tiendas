@@ -1,0 +1,32 @@
+{
+ "id": "oregano-bb",
+ "version": 1,
+ "origen": "calco del deal de Kaching del orégano (aceite-de-oregano), leído el 03-dic-2026",
+ "titulo": "¡EL MAYOR AHORRO DEL AÑO!",
+ "precio_unit": 759,
+ "compare_unit": 1139,
+ "packs": [
+  {"clave": "2", "titulo": "COMPRA 1 + 1 GRATIS", "subtitulo": " ENVÍO GRATIS", "cantidad": 2, "precio": 799, "insignia": "",
+   "imagen": "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+   "opcion": "2 frascos", "variante_id": null},
+  {"clave": "3", "titulo": "COMPRA 2, LLEVA 1 GRATIS", "subtitulo": "Tratamiento 3 Meses", "cantidad": 3, "precio": 1399, "insignia": "EL FAVORITO DE TODOS", "preseleccionado": true,
+   "imagen": "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+   "opcion": "3 frascos", "variante_id": null},
+  {"clave": "5", "titulo": "COMPRA 3, LLEVA 2 GRATIS", "subtitulo": "Tratamiento 5 Meses", "cantidad": 5, "precio": 1937, "insignia": "",
+   "imagen": "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+   "opcion": "5 frascos", "variante_id": null}
+ ],
+ "regalos_titulo": "Desbloquea regalos con tu compra!",
+ "regalos": [
+  {"clave": "envio", "titulo": "Envío Gratis", "desde": 1, "variante_id": 12345678901234, "precio_real": 0,
+   "imagen": "https://cdn.shopify.com/s/files/TIENDA/archivo.webp"},
+  {"clave": "recetario", "titulo": "Recetario: 30 comidas para desinflar la panza", "desde": 1, "variante_id": 12345678901234, "precio_real": 186,
+   "imagen": "https://ejemplo.com"},
+  {"clave": "pastillero", "titulo": "Pastillero Semanal Marca1", "desde": 2, "variante_id": 12345678901234, "precio_real": 0,
+   "imagen": "https://cdn.shopify.com/s/files/TIENDA/archivo.png"},
+  {"clave": "giftcard", "titulo": "$350 GIFTCARD", "desde": 3, "variante_id": 12345678901234, "precio_real": 379,
+   "imagen": null, "imagen_media": "gid://shopify/MediaImage/1234567890"}
+ ],
+ "etiqueta_regalo": "GRATIS",
+ "texto_bloqueado": "Bloqueado"
+}

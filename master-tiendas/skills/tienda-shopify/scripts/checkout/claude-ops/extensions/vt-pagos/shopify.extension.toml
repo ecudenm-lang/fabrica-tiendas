@@ -1,0 +1,22 @@
+api_version = "2026-07"
+
+[[extensions]]
+name = "Marca2 · Logos de pago"
+handle = "vt-pagos"
+type = "ui_extension"
+uid = "4dcba7c0-5956-0df8-6e0e-088d589ff5c24278c7d0"
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.block.render"
+
+[extensions.capabilities]
+api_access = true
+
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "texto"
+type = "single_line_text_field"
+name = "Texto bajo los logos"
+description = "Por defecto: «Pago 100% seguro y encriptado»."
+

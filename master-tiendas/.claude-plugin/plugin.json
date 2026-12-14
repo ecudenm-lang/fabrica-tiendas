@@ -1,0 +1,8 @@
+{
+  "name": "master-tiendas",
+  "version": "0.1.0",
+  "description": "Sistema de Agencia para llevar una tienda DTC de 0 a 100 con Claude: intake de marca, research a spine, clonado del tema madre en Shopify, contenido (PDP, galería, advertoriales), flows de Klaviyo, medición, creativos (estáticos y videos), lanzamiento en Meta y operación diaria. Extrapolable: todo lo de la marca vive en tiendas/<marca>/marca.json.",
+  "author": {
+    "name": "Agencia"
+  }
+}

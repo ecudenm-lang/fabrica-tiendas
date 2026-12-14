@@ -1,0 +1,138 @@
+{
+  "_comment": "Marca3 — instancia del white-label (/d/white-label-dashboard, NO tocar). Los TODO son huecos reales: ver FALTA.md. build.py RECHAZA este config mientras queden TODO.",
+  "marca": {
+    "slug": "marca3",
+    "nombre": "Marca3",
+    "pais": "MX",
+    "moneda": "USD",
+    "locale": "es-MX",
+    "clave_dashboard": "__PW__",
+    "meta_diaria": 1000,
+    "roas_objetivo": 2.0,
+    "editor_default": "Equipo"
+  },
+  "_nota_productos": "OJO: Marca3 es UN producto (canela Ceilán 12:1 + MCT) en 5 mercados. El white-label modela 'producto', no 'mercado'. Acá se usa productos[] como MERCADO — funciona (el match es por nombre de campaña) pero bep_roas pasa a ser el BEP de ese mercado, que es lo correcto porque el margen cambia por moneda/envío. Ver FALTA.md §2.",
+  "productos": [
+    {
+      "key": "AjoUK",
+      "label": "Ajo UK (presión)",
+      "bep_roas": null,
+      "_nota_bep": "TODO: correr calc_bep.py con AOV/costos del ajo UK. Mientras, la vista usa el default 1.42.",
+      "match": [
+        "bz uk",
+        "garlic",
+        "ajo uk"
+      ],
+      "campaign_id": "123456789012345678",
+      "landing_prospeccion": "/en-uk/pages/adv-uk-garlic-*"
+    },
+    {
+      "key": "CanelaUK",
+      "label": "Canela UK (azúcar)",
+      "bep_roas": null,
+      "_nota_bep": "TODO: calc_bep.py para UK (GBP).",
+      "match": [
+        "marca3 uk",
+        "canela uk",
+        "megan keller"
+      ],
+      "campaign_id": null,
+      "landing_prospeccion": "/en-uk/pages/lp-uk-*"
+    },
+    {
+      "key": "CanelaCL",
+      "label": "Canela CL (test/imitación)",
+      "bep_roas": null,
+      "match": [
+        "canela chile",
+        "imit marca3"
+      ],
+      "campaign_id": null,
+      "landing_prospeccion": null
+    },
+    {
+      "key": "Spain",
+      "label": "España",
+      "bep_roas": 1.44,
+      "match": [
+        "canela spain"
+      ],
+      "campaign_id": "123456789012345678",
+      "landing_prospeccion": "/pages/adxes"
+    },
+    {
+      "key": "Mexico",
+      "label": "México",
+      "bep_roas": 1.37,
+      "match": [
+        "canela mexico",
+        "canela mex",
+        "marca3 mx",
+        "natives mx"
+      ],
+      "campaign_id": "123456789012345678",
+      "landing_prospeccion": "/pages/adxes-mx"
+    },
+    {
+      "key": "UsaLatino",
+      "label": "USA Latino",
+      "bep_roas": 1.46,
+      "match": [
+        "canela usa"
+      ],
+      "campaign_id": "123456789012345678",
+      "landing_prospeccion": "/pages/adxes-mx"
+    }
+  ],
+  "meta": {
+    "ad_account_id": "act_<ID_CUENTA>",
+    "page_id": "1234567890123456",
+    "_nota_page": "1234567890123456 = página ES/MX. USA Latino usa 1234567890123456 ('Latinos contra la diabetes'). El config del white-label soporta UNA page_id — ver FALTA.md §2.",
+    "pixel_id": "1234567890123456",
+    "limite_ads_pagina": 250,
+    "graph_version": "v20.0",
+    "_nota_token": "Token de USUARIO, app 1021034887201555. VENCE 2026-09-15 — cuando haya acceso al BM de campana1, migrar a System User (permanente) reemplazando el contenido del archivo. Scopes: ads_management, ads_read, business_management, pages_show_list, pages_read_engagement.",
+    "token_file": "./secrets/meta-marca3-token.txt",
+    "appsecret_file": "./secrets/meta-marca3-appsecret.txt",
+    "appid_file": "./secrets/meta-marca3-appid.txt"
+  },
+  "supabase": {
+    "project_id": "bodibguonbtagsvfkhxs",
+    "url": "https://PROYECTO.supabase.co",
+    "anon_key": "__SUPABASE_ANON_KEY__",
+    "prefijo_tablas": "bz",
+    "_nota": "Proyecto propio 'marca3' en la cuenta nueva (org ecudenm-lang). Prefijo bz_."
+  },
+  "netlify": {
+    "token_file": "TODO-~/.netlify-marca3-token.txt",
+    "site_file": "TODO-~/.netlify-marca3-site.txt"
+  },
+  "growth_guide": {
+    "_comment": "EL RELOJ MANDA. Un ad que no gastó también es Losing.",
+    "roas_winning": 2.0,
+    "_nota_roas_winning": "CONFIRMADO por el usuario (16-jul). Está ~39% arriba del BEP más alto (1.46 USA), o sea que Winning = rentable de verdad, no equilibrio. Hoy ninguna CAMPAÑA llega a 2.0 (mejor: Spain 1.80/30d) pero ads sueltos sí (U1_42 ES 2.32, B7_01 2.42): el promedio esconde a los ganadores, que es justo lo que el hit rate viene a mostrar.",
+    "dias_ramp": 3,
+    "dias_veredicto": 7,
+    "min_impresiones_tasa": 1000,
+    "cadencia_semanal_por_producto": 15,
+    "regla_horas_sin_gasto": 72
+  },
+  "research": {
+    "_comment": "OJO: el research de Marca3 NO está en Drive, está LOCAL en D:\\apify\\marca3 (dossier + 11.211 confesiones) y en D:\\CarpetaAnterior (mapa creativos, plan batalla, comparación dossier). El parser del white-label asume Drive. Ver FALTA.md §3.",
+    "drive_folders": {},
+    "fuentes_locales": [
+      "D:\\apify\\marca3\\DOSSIER MAESTRO — Marca3 (Investigación Integral).md",
+      "D:\\CarpetaAnterior\\COMPARACION_DOSSIER_vs_EJECUTADO_MARCA3.md",
+      "D:\\CarpetaAnterior\\MAPA_CREATIVOS_MARCA3.md",
+      "D:\\CarpetaAnterior\\PLAN_BATALLA_MARCA3.md"
+    ],
+    "docs_esperados": []
+  },
+  "reglas_compliance": [
+    "Nunca prometer curar / revertir / eliminar la diabetes.",
+    "Usar 'ayuda a nutrir / apoyar / proteger'.",
+    "NO usar a la metformina como villano en MX (es mito + ilegal). Ver COMPARACION_DOSSIER.",
+    "No prometer '3x MCT' (no está sostenido por el dossier)."
+  ],
+  "_bep": "Los bep_roas salen de calc_bep.py (ejecutable). AOV y pouches/pedido de Shopify (100 pedidos, 05->15 jul); costo de la tabla del proveedor (envío incluido); fee 5.90% EFECTIVO medido sobre 82 cargos reales, no el de lista."
+}

@@ -1,0 +1,13 @@
+{
+  "_comment": "Meta Ad Library GB — nicho ajo envejecido / presion. Cierra banco de hooks + confirma angulos vivos.",
+  "startUrls": [
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" }
+  ],
+  "resultsLimit": 160,
+  "activeStatus": "",
+  "isDetailsPerAd": true
+}

@@ -1,0 +1,30 @@
+{
+ "shadow": false,
+ "links": [
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.js",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.js",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.js",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.css"
+ ],
+ "rect": {
+  "x": 652.5,
+  "y": 626.953125,
+  "w": 580,
+  "h": 559.375
+ },
+ "fuentes": [
+  "Poppins 400",
+  "Poppins 500",
+  "Poppins 600",
+  "Poppins 700",
+  "Montserrat 400",
+  "Montserrat 500",
+  "Montserrat 600",
+  "Montserrat 700",
+  "Montserrat 800",
+  "Poppins 400",
+  "Poppins 500",
+  "Poppins 600",
+  "Poppins 700"
+ ]
+}

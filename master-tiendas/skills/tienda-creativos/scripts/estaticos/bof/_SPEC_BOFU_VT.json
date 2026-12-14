@@ -1,0 +1,284 @@
+{
+ "_fecha": "2026-10-07",
+ "_motor": "Higgsfield gpt_image_2_5 · variant flare · quality high · resolution 2k · aspect 4:5",
+ "_referencias": "imagen 1 = anuncio ganador de ADC12 (layout, jerarquía, estilo); imagen 2 = hoja de referencia de la bolsa Marca1 (D:\\apify\\marca1\\bofu\\ref_bolsa\\REF_hoja_bolsa.png)",
+ "_oferta": "Kaching MX vivo: COMPRA 1 LLEVA 1 GRATIS $699 (antes $1.398) + envío gratis · COMPRA 2 LLEVA 1 $1.399 · COMPRA 3 LLEVA 2 $1.937 · garantía 60 días",
+ "_tono": "español de México, de USTED (como los ganadores de Marca1)",
+ "bolsa": "a stand-up zip pouch (doypack): glossy white at the top fading to a deep maroon/burgundy at the bottom, with pale pink line drawings of garlic bulbs in the background. Front text, reproduced EXACTLY: the logo \"Marca1\" in dark maroon with a small maroon garlic-bulb icon after the word; big bold dark-maroon headline \"Odorless Aged\" / \"Garlic Extract\" on two lines; a maroon pill-shaped badge \"7500mg Equivalent\"; three handwritten-style callouts with curly arrows: \"Natural Daily Immune Support\", \"24-Month Aged Fermentation Process\", \"Cardiovascular Health Support\"; a photo of white garlic bulbs, garlic cloves, golden softgel capsules and parsley; a white rounded strip with four icons \"Gluten Free\", \"GMO Free\", \"LAB Tested\", \"High Potency\"; at the bottom in white \"Dietary Supplement • 30 SOFTGELS\"",
+ "batches": [
+  {
+   "batch": "A",
+   "nombre": "Cierre en carta",
+   "piezas": [
+    {
+     "id": "A1_extendemos_medianoche",
+     "ref": "W02",
+     "layout": "Same as image 1: a plain solid black square-ish background with ONLY centered white text, like a short letter from the brand. No product, no photo. At the top two big emojis: a broken heart and a crying face. Then a bold white headline, then three short paragraphs in regular white, then the signature.",
+     "textos": [
+      "💔😢",
+      "Extendemos el 1+1 GRATIS pero SÓLO HASTA ESTA MEDIANOCHE",
+      "Marca1 se está agotando más rápido de lo que pensamos. Miles de personas en México ya toman su cápsula de ajo envejecido cada mañana, junto a su pastilla de siempre.",
+      "La mayoría ve el cambio en su tensiómetro entre la semana 3 y la 8. Si lleva tiempo pensándolo, esta es su señal.",
+      "No diga que no le avisamos.",
+      "— Equipo Marca1"
+     ]
+    },
+    {
+     "id": "A2_se_acaba_el_1mas1",
+     "ref": "W08",
+     "layout": "Same as image 1 but in Marca1 colors: dark moody background in deep maroon/burgundy with soft garlic leaves and a few garlic bulbs in the shadows instead of the green plants. Big elegant white serif headline at the top, a small hourglass and a red heart emoji, a block of white body text, a wide maroon-red band with white capital letters, a tiny line under it, and at the bottom center the Marca1 pouch from image 2 standing on a dark surface with a few golden softgels next to it.",
+     "textos": [
+      "SE ACABA EL 1+1…",
+      "⏳❤️",
+      "Liquidación de lote: Marca1 Ajo Envejecido 24 meses a mitad de precio. Compre 1 y llévese 2, con envío gratis a todo México. Termina esta medianoche.",
+      "Después vuelve el precio normal. Con cariño, el equipo Marca1 ❤️",
+      "LIQUIDACIÓN · COMPRA 1, LLEVA 1 GRATIS",
+      "Envío gratis a todo México · 60 días de garantía"
+     ]
+    },
+    {
+     "id": "A3_le_pedimos_perdon",
+     "ref": "W12",
+     "layout": "Same as image 1: black background, huge bold italic white headline at the top left with a broken heart emoji, a red ribbon/flag in the top right corner with white capitals, several paragraphs of small white body text in a letter tone, a small signature line, and a red rounded button at the bottom with white text and an arrow. No product.",
+     "textos": [
+      "LE PEDIMOS PERDÓN…💔",
+      "QUEDAN POCOS DÍAS...",
+      "No le avisamos de los \"efectos secundarios\" de Marca1. Que el tensiómetro marque números que ya no le asustan. Que su doctor, en la próxima consulta, le pregunte qué cambió. Que su esposa deje de recordarle la sal en cada comida.",
+      "Cuando sus arterias recuperan su flexibilidad, la presión deja de ser la preocupación de todos los días. Y sin olor a ajo, sin reflujo.",
+      "Justo ahora puede empezar sin riesgo: 60 días de garantía. Si no le convence, le devolvemos su dinero. Porque usted ya lo sabe: la pastilla controla el número, no la causa.",
+      "Toque abajo antes de que se acabe el 1+1.",
+      "Marca1 · México",
+      "QUIERO MI 1+1 ANTES DE QUE SE ACABE →"
+     ]
+    }
+   ]
+  },
+  {
+   "batch": "B",
+   "nombre": "Bodega / sobreproducción",
+   "piezas": [
+    {
+     "id": "B1_envejecimos_demasiado",
+     "ref": "V08",
+     "layout": "Same as image 1: realistic photo inside a warehouse full of stacked cardboard boxes, some open boxes full of Marca1 pouches; in the foreground a real older hand (a Mexican man about 60) holding ONE Marca1 pouch from image 2 toward the camera. On top: a black headline area with white bold text and an emoji, a thin white-outlined box with white capitals, and a white pill with green bold text and an arrow.",
+     "textos": [
+      "Envejecimos demasiado ajo Marca1 😭",
+      "AYÚDENOS A VACIAR NUESTRA BODEGA",
+      "COMPRE 1, LLEVE 2 →"
+     ]
+    },
+    {
+     "id": "B2_remate_bodega",
+     "ref": "W06",
+     "layout": "Same as image 1: realistic warehouse photo with cardboard boxes printed with the Marca1 logo; one Marca1 pouch from image 2 standing big in the center foreground on a box. Top left: a white rounded label with siren emojis and bold black text, under it a smaller white label. Right side: a big red rounded sign with huge white condensed capitals and a smaller red tag below. Bottom: a thin dark strip with small white text.",
+     "textos": [
+      "🚨 BODEGA MARCA1 🚨",
+      "Vaciando la bodega antes de fin de mes",
+      "REMATE",
+      "COMPRA 1, LLEVA 1 GRATIS",
+      "Stock limitado",
+      "Ajo envejecido 24 meses · Envío GRATIS · 60 días de garantía"
+     ]
+    },
+    {
+     "id": "B3_advertencia_48h",
+     "ref": "W09",
+     "layout": "Same as image 1: a red banner at the top with white capitals and warning emojis, a yellow banner below with black bold capitals; realistic warehouse aisle with shelves full of Marca1 pouches; two Marca1 pouches from image 2 big and sharp in the center foreground; bottom: left a black area with white condensed capitals on two lines, right a red block with huge white text.",
+     "textos": [
+      "⚠️ADVERTENCIA⚠️",
+      "¡SÓLO QUEDAN 48 HORAS!",
+      "STOCK CASI AGOTADO",
+      "COMPRE AHORA",
+      "1+1 GRATIS"
+     ]
+    }
+   ]
+  },
+  {
+   "batch": "C",
+   "nombre": "Nota escrita a mano",
+   "piezas": [
+    {
+     "id": "C1_nota_refri",
+     "ref": "W07",
+     "layout": "Same style as image 1: a casual smartphone photo, slightly imperfect, in a Mexican home kitchen. A sheet of white paper is taped on a white refrigerator door with a handwritten message in black marker (real handwriting, a bit messy). Below it a real older hand (a Mexican woman about 60) holds TWO Marca1 pouches from image 2 fanned out, both labels visible. Top: a wide blue-violet band like image 1 but in deep maroon, with white bold capitals and white stars.",
+     "textos": [
+      "★ LIQUIDACIÓN DE BODEGA · 1+1 GRATIS ★",
+      "handwritten on the paper, three lines: \"1+1 GRATIS\" / \"¡liquidación de bodega!\" / \"sólo hasta el domingo\""
+     ]
+    },
+    {
+     "id": "C2_nota_piso",
+     "ref": "W13",
+     "layout": "Same as image 1: top-down casual smartphone photo of two Marca1 pouches from image 2 lying on a light wooden floor, slightly crooked, and next to them a white card with a handwritten message in red and black marker (real messy handwriting, slightly rotated). Natural daylight, one soft shadow. No other text.",
+     "textos": [
+      "handwritten on the card: big red \"1+1\" with a small \"GRATIS\" next to it, then in black \"LIQUIDACIÓN DE BODEGA\" and underneath in red \"Sólo hasta el domingo\""
+     ]
+    },
+    {
+     "id": "C3_postit_tensiometro",
+     "ref": "W18",
+     "layout": "Same idea as image 1 but on a Mexican kitchen table instead of grass: casual top-down smartphone photo of three Marca1 pouches from image 2 lying on a wooden table next to a digital wrist blood-pressure monitor whose screen clearly shows 126 / 81, a glass of water and a few golden softgels. A yellow sticky note is stuck on one pouch with a handwritten message in black pen. At the bottom a mint/teal rounded button with dark bold text like image 1, but maroon with white text.",
+     "textos": [
+      "handwritten on the sticky note: \"Para la presión.\" / \"Compra 1\" / \"Recibe 2\" / \"Envío Gratis\" / \"$699\"",
+      "button: PROTEGER MI CORAZÓN"
+     ]
+    }
+   ]
+  },
+  {
+   "batch": "D",
+   "nombre": "Precio y packs",
+   "piezas": [
+    {
+     "id": "D1_350_cada_bolsa",
+     "ref": "W01",
+     "layout": "Same as image 1: clean white background, small Marca1 logo at the top, then black bold capitals, a smaller line, and a HUGE maroon price; TWO Marca1 pouches from image 2 in the center, one slightly behind the other; under them big maroon bold text, a small bold line, a tiny line, and a black rounded button with white text.",
+     "textos": [
+      "Marca1",
+      "2 BOLSAS",
+      "A SÓLO",
+      "$350 C/U",
+      "¡EL 1+1 TERMINA HOY!",
+      "Compra 1, lleva 2 · $699",
+      "2 meses de tratamiento · envío gratis",
+      "QUIERO MI 1+1 →"
+     ]
+    },
+    {
+     "id": "D2_precio_escondido",
+     "ref": "W15",
+     "layout": "Same as image 1: cream background, big dark-maroon bold headline on two lines, three stacked rounded cards: the first white card with two small Marca1 pouches on the left and the text and big price on the right; the second card with three pouches and the price area hidden behind a blurred bar with a white padlock icon; the third card in maroon with five pouches and a blurred bar with a padlock. Under them a dark maroon rounded button with white text, and the small Marca1 logo at the bottom.",
+     "textos": [
+      "Su precio de bodega",
+      "está escondido",
+      "Compra 1, recibe 2",
+      "$699",
+      "Compra 2, recibe 3",
+      "Compra 3, recibe 5",
+      "Toque para ver el suyo",
+      "Marca1"
+     ]
+    },
+    {
+     "id": "D3_menos_que_su_cafe",
+     "ref": "V01",
+     "layout": "Same as image 1: warm beige background, centered headline with one word in bold italic, a two-column comparison: left a paper cup of hot coffee with steam, right two Marca1 pouches from image 2; under each column a small label, a big price (left in red, right in maroon/green) and a small line; then a wide maroon band with white text, a small brand line, a small line of details, and a rounded button.",
+     "textos": [
+      "Su ajo envejecido",
+      "cuesta menos",
+      "que su café diario.",
+      "SU CAFÉ DIARIO",
+      "$45 al día x 30 días =",
+      "$1.350",
+      "AL MES · EN CAFÉ",
+      "MARCA1 1+1",
+      "2 bolsas = 2 meses",
+      "$350",
+      "AL MES · ENVÍO GRATIS",
+      "Se ahorra $1.000 al mes. Y su tensiómetro lo nota.",
+      "Marca1 · Extracto de ajo envejecido 24 meses",
+      "Compra 1, lleva 2 por $699 · Envío gratis · Garantía 60 días",
+      "QUIERO MI 1+1 →"
+     ]
+    }
+   ]
+  },
+  {
+   "batch": "E",
+   "nombre": "Despedida / humor",
+   "piezas": [
+    {
+     "id": "E1_decirle_adios",
+     "ref": "W05",
+     "layout": "Same as image 1: bright blue sky with white clouds; huge bold dark navy condensed headline at the top with broken-heart emojis on both sides of the second line, a smaller line under it, two lines of dark text, then a white box with blue bold text; at the bottom center the Marca1 pouch from image 2 floating with big white angel wings behind it, heavenly light.",
+     "textos": [
+      "ES HORA DE",
+      "💔 DECIRLE ADIÓS 💔",
+      "A los números rojos en el tensiómetro.",
+      "Nuestro remate de bodega superó todo lo esperado. Más de 12.400 personas en México ya toman su ajo envejecido Marca1.",
+      "Quedan las últimas bolsas del 1+1. Cuando se agoten, se acaba."
+     ]
+    },
+    {
+     "id": "E2_oh_no_pretexto",
+     "ref": "W19",
+     "layout": "Same as image 1: cream background; a two-line bold headline at the top (dark text, the second half in bold italic maroon); under it three equal photo panels with labels on top, realistic photos of the SAME Mexican man about 62 (grey mustache, polo shirt) at a family carne asada in a backyard, each panel showing him looking at a digital wrist blood-pressure monitor whose screen is clearly readable: panel 1 shows 158 / 96 and he looks worried; panel 2 shows 139 / 88 and he looks surprised; panel 3 shows 126 / 81 and he laughs while his wife hands him the grill tongs. Bottom: on the left two Marca1 pouches from image 2 and golden softgels; on the right a maroon tag with white text, a struck-through old price, a huge maroon price, a maroon ribbon with white text, and two small dark lines.",
+     "textos": [
+      "Oh no, mi presión ya no me",
+      "da PRETEXTO para no hacer la carne asada…",
+      "SEMANA 0",
+      "SEMANA 4",
+      "SEMANA 8",
+      "OFERTA ESPECIAL 1+1",
+      "$1.398",
+      "$699",
+      "LA MEJOR OFERTA DEL AÑO",
+      "COMPRE 1, RECIBA 2",
+      "ENVÍO GRATIS"
+     ]
+    }
+   ]
+  },
+  {
+   "batch": "F",
+   "nombre": "Oferta simple y excusas de precio",
+   "piezas": [
+    {
+     "id": "F1_hoy_1mas1",
+     "ref": "X000",
+     "ref_path": "D:\\apify\\marca1\\bofu\\ref_adc12\\img_excusa\\000_solo_hoy_120239788881130019.jpg",
+     "layout": "Same as image 1: light mint/aqua gradient background with a few green leaves in the corners; two Marca1 pouches from image 2 big on the left, tilted and overlapping; on the right a small black brand word at the top, a tilted red box with huge white bold word, a HUGE dark-maroon bold number, a dark-maroon rounded pill with white text, and two lines of dark text at the bottom right.",
+     "textos": [
+      "Marca1",
+      "HOY",
+      "1+1",
+      "en AJO MARCA1",
+      "+12.400 mexicanos",
+      "ya lo toman para su presión"
+     ]
+    },
+    {
+     "id": "F2_decimos_adios_costo",
+     "ref": "X023",
+     "ref_path": "D:\\apify\\marca1\\bofu\\ref_adc12\\img_excusa\\023_nos_despedimos_sube_el_precio_120251013628770019.jpg",
+     "layout": "Same as image 1: smooth grey gradient background; at the top a huge bold white headline on two lines with a broken-heart emoji; one Marca1 pouch from image 2 floating tilted in the middle with a few golden softgels; under it a paragraph of small white text, two bold white lines, and a white rounded button with black bold text and an arrow.",
+     "textos": [
+      "DECIMOS",
+      "adiós💔",
+      "El ajo japonés que envejecemos 24 meses subió de precio y se nos hace cada vez más difícil mantener Marca1 al precio de hoy. Si lleva tiempo pensando en probarlo para su presión, su colesterol o esa pesadez en el pecho al subir escaleras, este es el momento.",
+      "Compre 1, llévese 2 GRATIS",
+      "Sólo esta semana. No espere más.",
+      "QUIERO MI 1+1 →"
+     ]
+    },
+    {
+     "id": "F3_mala_noticia",
+     "ref": "X062",
+     "ref_path": "D:\\apify\\marca1\\bofu\\ref_adc12\\img_excusa\\062_la_oferta_se_retira_antes_120243482335790019.jpg",
+     "layout": "Same as image 1: dramatic dark background, one Marca1 pouch from image 2 big on the left in low-key studio light; right side: a bold red headline, two lines of bold white capitals, three short paragraphs of small white text, a bold white offer line with the price under it, and a white rounded button with black text.",
+     "textos": [
+      "MALA NOTICIA",
+      "LA OFERTA SE",
+      "TERMINA PRONTO",
+      "Nuestra oferta Compre 1 Reciba 2 de Marca1 se está retirando antes de lo planeado. El lote está bajo y esta es probablemente su última oportunidad de conseguirla a este precio.",
+      "¿Por qué se agota? Porque el ajo envejecido 24 meses no se fabrica de un día para otro: cada lote tarda dos años.",
+      "Cuando aparezca el letrero de Agotado, tendrá que esperar meses. Tome su oferta ahora.",
+      "COMPRE 1 RECIBA 2",
+      "$699",
+      "Tomar mi oferta"
+     ]
+    },
+    {
+     "id": "F4_tianguis_marchante",
+     "ref": "X199",
+     "ref_path": "D:\\apify\\marca1\\bofu\\ref_adc12\\img_excusa\\199_casera_feria_120253597778300019.jpg",
+     "layout": "Same as image 1 but at a Mexican tianguis (street market) with colorful striped canopies, fruit and vegetable stalls blurred behind: a fluorescent yellow handwritten cardboard sign on a wooden stick with red and dark-blue marker letters (real hand lettering); below it a wooden crate full of Marca1 pouches from image 2 standing in rows, with fresh garlic bulbs and parsley around them. Daylight, realistic photo.",
+     "textos": [
+      "handwritten on the sign: red \"¡Pásele, marchante!\" / dark blue \"Compre 1, lleve 2\" / big dark blue \"$699\" / small red \"¡sólo esta semana!\""
+     ]
+    }
+   ]
+  }
+ ]
+}

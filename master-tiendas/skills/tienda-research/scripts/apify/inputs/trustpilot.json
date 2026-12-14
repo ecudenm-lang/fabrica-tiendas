@@ -1,0 +1,14 @@
+{
+  "_comment": "Trustpilot UK — reviews de marcas de ajo/presion (Elvarim, Primus, Kyolic) + busquedas. VoC pura UK, 1-2 estrellas = objeciones.",
+  "startUrls": [
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" }
+  ],
+  "maxCrawlPages": 25,
+  "crawlerType": "playwright:firefox",
+  "saveMarkdown": true,
+  "proxyConfiguration": { "useApifyProxy": true }
+}

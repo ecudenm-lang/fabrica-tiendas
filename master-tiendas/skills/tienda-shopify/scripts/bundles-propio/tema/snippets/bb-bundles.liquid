@@ -1,0 +1,213 @@
+{%- comment -%}
+  Agencia Bundles: calco del bloque de Kaching (packs + regalos progresivos).
+  Lee la oferta del metafield product.metafields.bbundles.oferta (JSON). Sin metafield no pinta nada.
+  Al elegir un pack escribe en el formulario de compra: id = variante del pack, quantity = cantidad,
+  propiedad oculta __bb y los regalos (bb-regalo[n]); al enviar, el fetch se reenvía a /cart/add.js con los regalos como LÍNEAS HIJAS (parent_id), igual que Kaching.
+  El precio del pack y el $0 de los regalos los ponen descuentos automáticos nativos (scripts\_monta_oregano_bb.py).
+{%- endcomment -%}
+{%- assign o = product.metafields.bbundles.oferta.value -%}
+{%- if o and o.packs -%}
+{%- assign bbk_id = 'bbk-' | append: product.id -%}
+<div class="bbk" id="{{ bbk_id }}" data-bbk data-producto="{{ product.id }}" data-oferta="{{ o.id }}" data-version="{{ o.version }}">
+  <div class="bbk__titulo">{{ o.titulo }}</div>
+  <div class="bbk__bars" role="radiogroup">
+    {%- for b in o.packs -%}
+      {%- assign total = b.precio | times: 100 -%}
+      {%- assign tachado = o.compare_unit | times: b.cantidad | times: 100 -%}
+      <label class="bbk__bar{% if b.preseleccionado %} is-sel{% endif %}{% if b.insignia != blank %} has-badge{% endif %}"
+        data-i="{{ forloop.index }}" data-clave="{{ b.clave }}" data-variante="{{ b.variante_id }}" data-cantidad="{{ b.cantidad }}">
+        <input type="radio" name="{{ bbk_id }}" value="{{ forloop.index }}"{% if b.preseleccionado %} checked{% endif %}>
+        {%- if b.insignia != blank -%}
+          <span class="bbk__badge"><span class="bbk__badge-in">{{ b.insignia }}</span></span>
+        {%- endif -%}
+        <span class="bbk__wrap">
+          <span class="bbk__main">
+            {%- if b.imagen != blank -%}<img class="bbk__img" src="{{ b.imagen }}" alt="" width="63" height="63">{%- endif -%}
+            <span class="bbk__content">
+              <span class="bbk__left">
+                <span class="bbk__t">{{ b.titulo }}</span>
+                {%- if b.subtitulo != blank -%}<span class="bbk__s">{{ b.subtitulo | strip }}</span>{%- endif -%}
+              </span>
+              <span class="bbk__pricing">
+                <span class="bbk__p">{{ total | money_without_trailing_zeros }}</span>
+                {%- if tachado > total -%}<s class="bbk__fp">{{ tachado | money_without_trailing_zeros }}</s>{%- endif -%}
+              </span>
+            </span>
+          </span>
+        </span>
+      </label>
+    {%- endfor -%}
+  </div>
+  {%- if o.regalos and o.regalos.size > 0 -%}
+    <div class="bbk__gifts">
+      <div class="bbk__gifts-t">{{ o.regalos_titulo }}</div>
+      <div class="bbk__gifts-g" style="grid-template-columns: repeat({{ o.regalos.size }}, minmax(0, 1fr));">
+        {%- for g in o.regalos -%}
+          <div class="bbk__gift" data-desde="{{ g.desde }}" data-variante="{{ g.variante_id }}" data-clave="{{ g.clave }}">
+            <div class="bbk__gift-in">
+              <div class="bbk__gift-imgw">
+                {%- if g.imagen != blank -%}<img class="bbk__gift-img" src="{{ g.imagen }}" alt="" width="63" height="63">{%- endif -%}
+                <svg class="bbk__lock" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M44.584 21H42.834V14C42.834 6.279 36.555 0 28.834 0C21.113 0 14.834 6.279 14.834 14V21H13.084C10.1907 21 7.83398 23.3543 7.83398 26.25V50.75C7.83398 53.6457 10.1907 56 13.084 56H44.584C47.4773 56 49.834 53.6457 49.834 50.75V26.25C49.834 23.3543 47.4773 21 44.584 21ZM19.5007 14C19.5007 8.85267 23.6867 4.66667 28.834 4.66667C33.9813 4.66667 38.1673 8.85267 38.1673 14V21H19.5007V14ZM31.1673 39.018V44.3333C31.1673 45.6213 30.1243 46.6667 28.834 46.6667C27.5436 46.6667 26.5007 45.6213 26.5007 44.3333V39.018C25.1123 38.2083 24.1673 36.7197 24.1673 35C24.1673 32.4263 26.2603 30.3333 28.834 30.3333C31.4076 30.3333 33.5007 32.4263 33.5007 35C33.5007 36.7197 32.5557 38.2083 31.1673 39.018Z" fill="currentColor" transform="translate(21.5, 22)"/></svg>
+              </div>
+              <div class="bbk__gift-tt">{{ g.titulo }}</div>
+              <div class="bbk__gift-tl">{{ o.texto_bloqueado }}</div>
+              <div class="bbk__gift-lb"><span>{{ o.etiqueta_regalo }}</span></div>
+            </div>
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+</div>
+<style>
+  .bbk{display:flex;flex-direction:column;margin:15px 0 10px;color:#333;font-size:16px;line-height:1.4;
+    --bbk-r:9px;--bbk-sel-bg:rgb(238,245,228);--bbk-bd:rgba(6,72,60,.3);--bbk-bd-sel:rgb(6,72,60);--bbk-price:rgb(6,72,60);
+    --bbk-full:rgb(85,85,85);--bbk-lbl-bg:rgb(102,114,48);--bbk-lbl:#fff}
+  .bbk *{box-sizing:border-box}
+  .bbk__titulo{display:flex;align-items:center;gap:8px;margin:0 0 10px;text-align:center;color:#000;font-size:14px;font-weight:400;line-height:1.4}
+  .bbk__titulo:before,.bbk__titulo:after{content:"";flex-grow:1;height:2px;background:var(--bbk-bd)}
+  .bbk__bars{display:flex;flex-direction:column;position:relative}
+  .bbk__bar{display:flex;position:relative;margin:5px 0;cursor:pointer;flex-direction:column;justify-content:center;
+    border-radius:var(--bbk-r);background:#fff;box-shadow:inset 0 0 0 1px var(--bbk-bd);transition:background-color .15s,box-shadow .15s}
+  .bbk__bar.is-sel{background:var(--bbk-sel-bg);box-shadow:inset 0 0 0 2px var(--bbk-bd-sel)}
+  .bbk__bar input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+  .bbk__wrap{display:block;padding:10px 20px}
+  .bbk__main{display:flex;align-items:center;gap:18px}
+  .bbk__bar.has-badge .bbk__main{margin:7px 0}
+  .bbk__img{display:block;width:63px;height:63px;object-fit:contain;border-radius:4px;flex:0 0 63px}
+  .bbk__content{display:flex;flex:1;min-width:0;align-items:center;justify-content:space-between;gap:8px}
+  .bbk__left{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+  .bbk .bbk__t{display:block;color:#000;font-size:13px;font-weight:700 !important;line-height:1.4}
+  .bbk__s{display:block;color:#000;font-size:13px;font-weight:400;line-height:1.4}
+  .bbk__pricing{display:flex;flex-direction:column;align-items:flex-end;white-space:nowrap}
+  .bbk__p{display:block;color:var(--bbk-price);font-size:13px;font-weight:400;line-height:1.4}
+  .bbk__fp{display:block;color:var(--bbk-full);font-size:13px;font-weight:400;line-height:1.4;text-decoration:line-through}
+  .bbk__badge{position:absolute;z-index:3;top:-8px;right:var(--bbk-r);display:block}
+  .bbk__badge-in{display:block;margin:0 8px;padding:6px 8px;border-radius:0 0 5px 5px;background:var(--bbk-lbl-bg);color:#fff;font-size:12px;font-weight:400;line-height:1}
+  .bbk__badge:before,.bbk__badge:after{content:"";position:absolute;top:0;width:0;height:0;border-bottom:8px solid var(--bbk-lbl-bg);filter:brightness(.7)}
+  .bbk__badge:before{left:0;border-left:8px solid transparent}
+  .bbk__badge:after{right:0;border-right:8px solid transparent}
+  .bbk__gifts{display:flex;flex-direction:column;gap:14px;margin-top:10px}
+  .bbk .bbk__gifts-t{text-align:center;color:#000;font-size:20px;font-weight:700 !important;line-height:1.4}
+  .bbk__gifts-g{display:grid;gap:10px;justify-content:center}
+  .bbk__gift{display:flex;position:relative;flex-direction:column;align-items:center;gap:6px;padding:10px;border-radius:var(--bbk-r);
+    background:var(--bbk-sel-bg);box-shadow:inset 0 0 0 2px var(--bbk-bd-sel)}
+  .bbk__gift-in{display:flex;flex-direction:column;gap:6px;width:100%}
+  .bbk__gift-imgw{display:flex;align-items:center;justify-content:center;height:100px;color:rgb(102,112,133)}
+  .bbk__gift-img{display:block;width:100%;height:100%;object-fit:contain;border-radius:4.5px}
+  .bbk__lock{display:none;width:auto;height:100%}
+  .bbk .bbk__gift-tt{text-align:center;color:#000;font-size:14px;font-weight:500 !important;line-height:1.4}
+  .bbk__gift-tl{display:none;text-align:center;color:#000;font-size:14px;font-weight:400;line-height:1.4}
+  .bbk__gift-lb{position:absolute;top:-8px;left:50%;transform:translateX(-50%);display:flex;align-items:center;padding:8px;border-radius:var(--bbk-r);background:var(--bbk-lbl-bg)}
+  .bbk__gift-lb span{color:var(--bbk-lbl);font-size:12px;font-weight:450;line-height:1}
+  .bbk__gift.is-lock{background:#fff;box-shadow:inset 0 0 0 1px var(--bbk-bd)}
+  .bbk__gift.is-lock .bbk__gift-img,.bbk .bbk__gift.is-lock .bbk__gift-tt{display:none}
+  .bbk__gift.is-lock .bbk__lock,.bbk__gift.is-lock .bbk__gift-tl{display:block}
+  .bbk__gift:not(.is-lock) .bbk__gift-img,.bbk__gift:not(.is-lock) .bbk__gift-tt{animation:bbk-unlock .6s ease-out}
+  @keyframes bbk-unlock{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08);opacity:1}100%{transform:scale(1)}}
+</style>
+<script>
+(function () {
+  var raiz = document.getElementById('{{ bbk_id }}');
+  if (!raiz || raiz.dataset.listo) return;
+  raiz.dataset.listo = '1';
+  var producto = raiz.dataset.producto;
+  var variantes = {{ product.variants | map: 'id' | json }};
+  var bars = [].slice.call(raiz.querySelectorAll('.bbk__bar'));
+  var gifts = [].slice.call(raiz.querySelectorAll('.bbk__gift'));
+
+  function formularios() {
+    return [].slice.call(document.querySelectorAll('form[action*="/cart/add"]')).filter(function (f) {
+      if (f.classList.contains('shipping-protection-form')) return false;
+      var pid = f.querySelector('input[name="product-id"]');
+      if (pid) return String(pid.value) === String(producto);
+      var id = f.querySelector('[name="id"]');
+      return id && variantes.indexOf(Number(id.value)) !== -1;
+    });
+  }
+  function oculto(f, nombre, valor) {
+    var i = document.createElement('input');
+    i.type = 'hidden'; i.name = nombre; i.value = valor; i.setAttribute('data-bbk', '1');
+    f.appendChild(i);
+  }
+  function actual() {
+    var b = raiz.querySelector('.bbk__bar.is-sel') || bars[0];
+    return b;
+  }
+  function aplica() {
+    var b = actual(); if (!b) return;
+    var idx = Number(b.dataset.i), variante = b.dataset.variante, cantidad = b.dataset.cantidad;
+    var desbloqueados = gifts.filter(function (g) { return idx >= Number(g.dataset.desde); });
+    gifts.forEach(function (g) { g.classList.toggle('is-lock', desbloqueados.indexOf(g) === -1); });
+    var marca = JSON.stringify({ o: raiz.dataset.oferta, v: raiz.dataset.version, p: b.dataset.clave });
+    formularios().forEach(function (f) {
+      [].slice.call(f.querySelectorAll('[data-bbk], input[type="hidden"][name="quantity"], input[name^="shopify-additional-items"], input[name^="bb-regalo"], input[name="properties[__kaching_bundles]"]'))
+        .forEach(function (x) { x.parentNode.removeChild(x); });
+      var id = f.querySelector('[name="id"]');
+      if (id) { id.value = variante; id.disabled = false; } else oculto(f, 'id', variante);
+      oculto(f, 'quantity', cantidad);
+      oculto(f, 'properties[__bb]', marca);
+      desbloqueados.forEach(function (g, n) {
+        var k = 'bb-regalo[' + (n + 1) + ']';
+        oculto(f, k + '[id]', g.dataset.variante);
+        oculto(f, k + '[quantity]', '1');
+        oculto(f, k + '[parent_id]', variante);
+        oculto(f, k + '[properties]', JSON.stringify([{ key: '__bb', value: JSON.stringify({ o: raiz.dataset.oferta, regalo: g.dataset.clave }) }]));
+      });
+    });
+  }
+  bars.forEach(function (b) {
+    b.addEventListener('click', function () {
+      bars.forEach(function (x) { x.classList.toggle('is-sel', x === b); });
+      var r = b.querySelector('input'); if (r) r.checked = true;
+      aplica();
+    });
+  });
+  document.addEventListener('submit', function (e) { if (formularios().indexOf(e.target) !== -1) aplica(); }, true);
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('button[name="add"], [type="submit"]');
+    if (t && t.form && formularios().indexOf(t.form) !== -1) aplica();
+  }, true);
+  // El tema manda el formulario por fetch('/cart/add', FormData). Si trae nuestra marca, se reenvía a /cart/add.js
+  // como JSON con items: la línea del pack + los regalos como líneas HIJAS (parent_id), igual que hace Kaching.
+  if (!window.__bbkFetch) {
+    window.__bbkFetch = true;
+    var fetchOriginal = window.fetch;
+    window.fetch = function (entrada, init) {
+      try {
+        var url = typeof entrada === 'string' ? entrada : (entrada && entrada.url) || '';
+        var cuerpo = init && init.body;
+        if (/\/cart\/add(\.js)?(\?|$)/.test(url) && typeof FormData !== 'undefined' && cuerpo instanceof FormData && cuerpo.get('properties[__bb]')) {
+          var principal = { id: Number(cuerpo.get('id')), quantity: Number(cuerpo.get('quantity')) || 1, properties: {} };
+          var extra = {};
+          cuerpo.forEach(function (v, k) {
+            var m = k.match(/^properties\[(.+)\]$/);
+            if (m) principal.properties[m[1]] = v;
+            var r = k.match(/^bb-regalo\[(\d+)\]\[(id|quantity|parent_id|properties)\]$/);
+            if (r) (extra[r[1]] = extra[r[1]] || {})[r[2]] = v;
+          });
+          var items = [principal];
+          Object.keys(extra).sort(function (a, b) { return a - b; }).forEach(function (n) {
+            var e = extra[n], it = { id: Number(e.id), quantity: Number(e.quantity) || 1, parent_id: Number(e.parent_id) };
+            if (e.properties) { try { var p = {}; JSON.parse(e.properties).forEach(function (x) { p[x.key] = x.value; }); it.properties = p; } catch (_) {} }
+            items.push(it);
+          });
+          var json = { items: items };
+          if (cuerpo.get('sections')) { json.sections = cuerpo.get('sections'); json.sections_url = cuerpo.get('sections_url') || location.pathname; }
+          return fetchOriginal.call(this, (window.Shopify && Shopify.routes && Shopify.routes.root || '/') + 'cart/add.js', {
+            method: 'POST', credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
+            body: JSON.stringify(json)
+          });
+        }
+      } catch (err) { console.error('[bbk]', err); }
+      return fetchOriginal.apply(this, arguments);
+    };
+  }
+  if (!raiz.querySelector('.bbk__bar.is-sel') && bars[0]) bars[0].classList.add('is-sel');
+  aplica();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', aplica);
+  window.addEventListener('load', aplica);
+})();
+</script>
+{%- endif -%}

@@ -1,0 +1,146 @@
+{% comment %}
+  Test 2 Intelligems — variante del widget Kaching Bundles (solo este producto).
+  INERTE por defecto. Se activa cuando la variante de Intelligems ejecuta:
+    window.__applyBundleV2 && window.__applyBundleV2();
+  (o setea window.__igNewBundle = true, o clase ig-bundle-v2 en <html>).
+  QA manual: agregar ?ig_bundle=v2 a la URL del producto.
+
+  Cambios que aplica sobre el DOM de Kaching (sin CSS propio, reutiliza clases de la app):
+  - Quita el badge rojo "Ahorra X% OFF" y lo reutiliza como precio por unidad "$XX,XXX C/U"
+    (dinamico: precio mostrado / unidades del titulo "COMPRE N, RECIBA M"; se recalcula
+    solo si activan la suscripcion -10% porque observa los cambios de precio).
+  - Precio tachado: reescribe a unidades x precio unitario base (product.price) SOLO en los
+    bundles que ya traen compare de Kaching (no se inyectan compares nuevos).
+  - Ribbon verde: se oculta en el bundle 1, se agrega "MÁS POPULAR" (bundle 2)
+    y "MAYOR AHORRO" (bundle 3) reutilizando el markup/estilos del ribbon de Kaching.
+{% endcomment %}
+<script>
+(function () {
+  if (window.__kbV2Loaded) return;
+  window.__kbV2Loaded = true;
+
+  var BASE_UNIT = {{ product.price | divided_by: 100.0 }};
+  var RIBBONS = { 1: 'MÁS POPULAR', 2: 'MAYOR AHORRO' };
+  var started = false;
+  var observer = null;
+
+  function fmt(n) {
+    return '$' + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+
+  function num(t) {
+    var d = (t || '').replace(/[^\d]/g, '');
+    return d ? parseInt(d, 10) : 0;
+  }
+
+  function dealBars() {
+    var kb = document.querySelector('kaching-bundle');
+    if (!kb) return [];
+    return Array.prototype.filter.call(
+      kb.querySelectorAll('.kaching-bundles__bar[data-deal-bar-id]'),
+      function (b) { return !b.closest('.kaching-bundles__subscriptions-wrapper'); }
+    );
+  }
+
+  function apply() {
+    var bars = dealBars();
+    if (!bars.length) return;
+    var visibleIdx = 0;
+
+    bars.forEach(function (bar) {
+      var titleEl = bar.querySelector('.kaching-bundles__bar-title');
+      var priceEl = bar.querySelector('.kaching-bundles__bar-price');
+      if (!titleEl || !priceEl) return;
+      var m = (titleEl.textContent || '').match(/RECIBA\s+(\d+)/i);
+      if (!m) return;
+      var units = parseInt(m[1], 10);
+      var price = num(priceEl.textContent);
+      if (!units || !price) return;
+
+      // Badge rojo -> precio por unidad, movido debajo del subtitulo
+      var badge = bar.querySelector('.badge-sale-pdp');
+      if (badge) {
+        var perUnit = fmt(price / units) + ' C/U';
+        if (badge.textContent !== perUnit) badge.textContent = perUnit;
+        var left = bar.querySelector('.kaching-bundles__bar-content-left');
+        if (left && badge.parentElement !== left) {
+          badge.style.marginLeft = '0';
+          badge.style.marginTop = '6px';
+          badge.style.display = 'inline-block';
+          badge.style.width = 'fit-content';
+          left.appendChild(badge);
+        }
+      }
+
+      // Precio tachado = unidades x precio unitario base (fijo, no baja con la suscripcion).
+      // Solo se actualiza el texto de compares que Kaching ya renderizo — nunca crear uno
+      // propio: al suscribirse Kaching agrega el suyo al bundle 1 y quedaba duplicado.
+      var compareTxt = fmt(units * BASE_UNIT);
+      var compareEl = bar.querySelector('.kaching-bundles__bar-full-price');
+      if (compareEl && compareEl.textContent !== compareTxt) compareEl.textContent = compareTxt;
+
+      // Ribbons: solo sobre los bundles visibles
+      var isVisible = !!bar.offsetParent;
+      if (isVisible) {
+        var ribbon = bar.querySelector('.kaching-bundles__bar-most-popular');
+        var wanted = RIBBONS[visibleIdx];
+        if (visibleIdx === 0 && ribbon && !ribbon.hasAttribute('data-kb-v2')) {
+          ribbon.style.display = 'none';
+        } else if (wanted) {
+          if (!ribbon) {
+            var container = bar.querySelector('.kaching-bundles__bar-container');
+            if (container) {
+              ribbon = document.createElement('div');
+              ribbon.className = 'kaching-bundles__bar-most-popular kaching-bundles__bar-most-popular--simple';
+              ribbon.style.setProperty('--badge-text-size', '12px');
+              ribbon.setAttribute('data-kb-v2', '1');
+              ribbon.innerHTML = '<div class="kaching-bundles__bar-most-popular__content"></div>';
+              container.insertBefore(ribbon, container.firstChild);
+            }
+          }
+          if (ribbon) {
+            var content = ribbon.querySelector('.kaching-bundles__bar-most-popular__content');
+            if (content && content.textContent !== wanted) content.textContent = wanted;
+          }
+        }
+        visibleIdx++;
+      }
+    });
+  }
+
+  function safeApply() {
+    if (observer) observer.disconnect();
+    try { apply(); } catch (e) { /* nunca romper la pagina */ }
+    if (observer) {
+      observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+    }
+  }
+
+  function start() {
+    if (started) return;
+    started = true;
+    observer = new MutationObserver(safeApply);
+    observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+    safeApply();
+  }
+
+  window.__applyBundleV2 = start;
+
+  function flagOn() {
+    return window.__igNewBundle === true ||
+      document.documentElement.classList.contains('ig-bundle-v2') ||
+      /[?&]ig_bundle=v2/.test(location.search);
+  }
+
+  if (flagOn()) {
+    start();
+  } else {
+    // Intelligems puede setear el flag despues de que cargue este script
+    var tries = 0;
+    var poll = setInterval(function () {
+      if (flagOn()) { clearInterval(poll); start(); }
+      else if (++tries > 40) { clearInterval(poll); }
+    }, 250);
+  }
+})();
+</script>

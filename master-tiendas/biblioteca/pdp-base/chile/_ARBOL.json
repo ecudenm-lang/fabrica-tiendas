@@ -1,0 +1,497 @@
+{
+ "tienda": "cl",
+ "shop": "tienda.myshopify.com",
+ "tema_id": 123456789012,
+ "tema_nombre": "Marca2 evergreen + sticky C/U (preview)",
+ "plantilla": "templates/product.marca2-pdp-2-1.json",
+ "archivos": {
+  "templates/product.marca2-pdp-2-1.json": {
+   "pide": [
+    "sections/sticky-add-to-cart.liquid",
+    "sections/pdp21-marquee.liquid",
+    "sections/shop-product-details.liquid",
+    "sections/scrolling-features-bar.liquid",
+    "sections/pdp21-liviandad.liquid",
+    "sections/pdp21-imagen-pack.liquid",
+    "sections/pdp21-testimonios.liquid",
+    "sections/pdp21-confianza.liquid",
+    "sections/pdp21-ingredientes.liquid",
+    "sections/pdp21-separador.liquid",
+    "sections/pdp21-flujo-lento.liquid",
+    "sections/pdp21-timeline.liquid",
+    "sections/pdp21-porcentajes.liquid",
+    "sections/pdp21-razones.liquid",
+    "sections/pdp21-comparativa.liquid",
+    "sections/pdp21-garantia.liquid",
+    "sections/pdp21-cierre-testimonios.liquid",
+    "sections/custom-liquid.liquid",
+    "sections/apps.liquid",
+    "sections/custom-liquid.liquid",
+    "snippets/kaching-bundle-v2.liquid",
+    "snippets/kaching-bundle-v2.liquid",
+    "snippets/reviews-slider-pdp21.liquid",
+    "snippets/sticky-atc-pdp21.liquid"
+   ],
+   "bytes": 57077
+  },
+  "sections/sticky-add-to-cart.liquid": {
+   "pide": [
+    "assets/sticky-add-to-cart.css",
+    "assets/sticky-add-to-cart.js"
+   ],
+   "bytes": 43824
+  },
+  "sections/pdp21-marquee.liquid": {
+   "pide": [],
+   "bytes": 8253
+  },
+  "sections/shop-product-details.liquid": {
+   "pide": [
+    "snippets/product-gallary.liquid",
+    "snippets/product-info.liquid",
+    "assets/shop-product-details.css",
+    "assets/variant-selector.css",
+    "assets/product-details.js",
+    "assets/product-info.js",
+    "assets/variant-selector.js",
+    "assets/product-form.js",
+    "assets/shop-product-details.js",
+    "assets/product-gallery.js"
+   ],
+   "bytes": 325272
+  },
+  "sections/scrolling-features-bar.liquid": {
+   "pide": [
+    "assets/scrolling-features-bar.css",
+    "assets/scrolling-features-bar.js"
+   ],
+   "bytes": 10025
+  },
+  "sections/pdp21-liviandad.liquid": {
+   "pide": [],
+   "bytes": 9282
+  },
+  "sections/pdp21-imagen-pack.liquid": {
+   "pide": [],
+   "bytes": 5536
+  },
+  "sections/pdp21-testimonios.liquid": {
+   "pide": [],
+   "bytes": 40185
+  },
+  "sections/pdp21-confianza.liquid": {
+   "pide": [],
+   "bytes": 23228
+  },
+  "sections/pdp21-ingredientes.liquid": {
+   "pide": [],
+   "bytes": 12669
+  },
+  "sections/pdp21-separador.liquid": {
+   "pide": [],
+   "bytes": 743
+  },
+  "sections/pdp21-flujo-lento.liquid": {
+   "pide": [],
+   "bytes": 9045
+  },
+  "sections/pdp21-timeline.liquid": {
+   "pide": [],
+   "bytes": 22745
+  },
+  "sections/pdp21-porcentajes.liquid": {
+   "pide": [],
+   "bytes": 10071
+  },
+  "sections/pdp21-razones.liquid": {
+   "pide": [],
+   "bytes": 10955
+  },
+  "sections/pdp21-comparativa.liquid": {
+   "pide": [],
+   "bytes": 18535
+  },
+  "sections/pdp21-garantia.liquid": {
+   "pide": [],
+   "bytes": 4555
+  },
+  "sections/pdp21-cierre-testimonios.liquid": {
+   "pide": [],
+   "bytes": 18698
+  },
+  "sections/custom-liquid.liquid": {
+   "pide": [],
+   "bytes": 1511
+  },
+  "sections/apps.liquid": {
+   "pide": [],
+   "bytes": 666
+  },
+  "snippets/kaching-bundle-v2.liquid": {
+   "pide": [],
+   "bytes": 6114
+  },
+  "snippets/reviews-slider-pdp21.liquid": {
+   "pide": [],
+   "bytes": 21381
+  },
+  "snippets/sticky-atc-pdp21.liquid": {
+   "pide": [
+    "snippets/sticky-atc-bar.liquid",
+    "snippets/cm-sticky-extras.liquid"
+   ],
+   "bytes": 13386
+  },
+  "assets/sticky-add-to-cart.css": {
+   "pide": [],
+   "bytes": 7412
+  },
+  "assets/sticky-add-to-cart.js": {
+   "pide": [],
+   "bytes": 4294
+  },
+  "snippets/product-gallary.liquid": {
+   "pide": [],
+   "bytes": 20728
+  },
+  "snippets/product-info.liquid": {
+   "pide": [
+    "snippets/trustpilot-rating-block.liquid",
+    "snippets/award-badge.liquid",
+    "snippets/custom-money-back.liquid",
+    "snippets/benefits-grid.liquid",
+    "snippets/emoji-benefits-list.liquid",
+    "snippets/guarantee-badges.liquid",
+    "snippets/buy-buttons.liquid",
+    "snippets/free-shipping-notice.liquid",
+    "snippets/limited-inventory-alert.liquid",
+    "snippets/simple-variant-picker.liquid",
+    "snippets/video-carousel.liquid",
+    "snippets/video-carousel-standalone.liquid",
+    "snippets/product-faq.liquid",
+    "snippets/unique-rating-component.liquid",
+    "snippets/quantity-bundle-block.liquid",
+    "snippets/divider.liquid",
+    "snippets/modern-quantity-selector.liquid",
+    "snippets/viewer-notice.liquid",
+    "snippets/product-upsell-block.liquid",
+    "snippets/payment-icons.liquid",
+    "snippets/image-rating.liquid",
+    "snippets/quantity-break.liquid",
+    "snippets/premium-attachment-kit.liquid",
+    "snippets/size-chart-block.liquid",
+    "snippets/customer-review-card.liquid",
+    "snippets/facebook-review.liquid",
+    "snippets/product-bullet-list.liquid",
+    "snippets/guarantee-badges.liquid",
+    "snippets/money-back-guarantee-badge.liquid",
+    "snippets/product-labels.liquid",
+    "snippets/facebook-comment-block.liquid",
+    "snippets/instagram-comment-block.liquid",
+    "snippets/tiktok-comment-block.liquid",
+    "snippets/variant-selector.liquid",
+    "snippets/selling-out-fast.liquid",
+    "snippets/simple-variant-picker.liquid",
+    "snippets/simple-variant-picker.liquid",
+    "snippets/simple-variant-picker.liquid"
+   ],
+   "bytes": 123389
+  },
+  "assets/shop-product-details.css": {
+   "pide": [],
+   "bytes": 39353
+  },
+  "assets/variant-selector.css": {
+   "pide": [],
+   "bytes": 7651
+  },
+  "assets/product-info.js": {
+   "pide": [],
+   "bytes": 17776
+  },
+  "assets/variant-selector.js": {
+   "pide": [],
+   "bytes": 3824
+  },
+  "assets/product-form.js": {
+   "pide": [],
+   "bytes": 5974
+  },
+  "assets/shop-product-details.js": {
+   "pide": [],
+   "bytes": 4143
+  },
+  "assets/product-gallery.js": {
+   "pide": [],
+   "bytes": 7172
+  },
+  "assets/scrolling-features-bar.css": {
+   "pide": [],
+   "bytes": 1866
+  },
+  "assets/scrolling-features-bar.js": {
+   "pide": [],
+   "bytes": 2278
+  },
+  "snippets/cm-sticky-extras.liquid": {
+   "pide": [],
+   "bytes": 3463
+  },
+  "snippets/trustpilot-rating-block.liquid": {
+   "pide": [],
+   "bytes": 8980
+  },
+  "snippets/award-badge.liquid": {
+   "pide": [],
+   "bytes": 4744
+  },
+  "snippets/custom-money-back.liquid": {
+   "pide": [],
+   "bytes": 6709
+  },
+  "snippets/benefits-grid.liquid": {
+   "pide": [],
+   "bytes": 14035
+  },
+  "snippets/emoji-benefits-list.liquid": {
+   "pide": [],
+   "bytes": 4776
+  },
+  "snippets/guarantee-badges.liquid": {
+   "pide": [],
+   "bytes": 6352
+  },
+  "snippets/buy-buttons.liquid": {
+   "pide": [
+    "snippets/buy-buttons.liquid",
+    "snippets/buy-buttons.liquid",
+    "snippets/gift-card-recipient-form.liquid",
+    "snippets/gift-card-recipient-form.liquid",
+    "assets/component-pickup-availability.css",
+    "assets/pickup-availability.js"
+   ],
+   "bytes": 18229
+  },
+  "snippets/free-shipping-notice.liquid": {
+   "pide": [],
+   "bytes": 7891
+  },
+  "snippets/limited-inventory-alert.liquid": {
+   "pide": [],
+   "bytes": 2397
+  },
+  "snippets/simple-variant-picker.liquid": {
+   "pide": [
+    "snippets/size-chart-block.liquid"
+   ],
+   "bytes": 74050
+  },
+  "snippets/video-carousel-standalone.liquid": {
+   "pide": [
+    "assets/video-carousel.js"
+   ],
+   "bytes": 20502
+  },
+  "snippets/product-faq.liquid": {
+   "pide": [],
+   "bytes": 8172
+  },
+  "snippets/unique-rating-component.liquid": {
+   "pide": [],
+   "bytes": 0
+  },
+  "snippets/quantity-bundle-block.liquid": {
+   "pide": [],
+   "bytes": 13133
+  },
+  "snippets/divider.liquid": {
+   "pide": [],
+   "bytes": 1416
+  },
+  "snippets/modern-quantity-selector.liquid": {
+   "pide": [
+    "snippets/modern-quantity-selector.liquid"
+   ],
+   "bytes": 10978
+  },
+  "snippets/viewer-notice.liquid": {
+   "pide": [],
+   "bytes": 5024
+  },
+  "snippets/product-upsell-block.liquid": {
+   "pide": [],
+   "bytes": 31373
+  },
+  "snippets/payment-icons.liquid": {
+   "pide": [],
+   "bytes": 33915
+  },
+  "snippets/image-rating.liquid": {
+   "pide": [],
+   "bytes": 11775
+  },
+  "snippets/quantity-break.liquid": {
+   "pide": [
+    "snippets/quantity-break_style.liquid"
+   ],
+   "bytes": 78823
+  },
+  "snippets/premium-attachment-kit.liquid": {
+   "pide": [
+    "assets/premium-attachment-kit.css"
+   ],
+   "bytes": 13024
+  },
+  "snippets/size-chart-block.liquid": {
+   "pide": [],
+   "bytes": 22576
+  },
+  "snippets/customer-review-card.liquid": {
+   "pide": [],
+   "bytes": 13170
+  },
+  "snippets/facebook-review.liquid": {
+   "pide": [
+    "snippets/facebook-review.liquid"
+   ],
+   "bytes": 9021
+  },
+  "snippets/product-bullet-list.liquid": {
+   "pide": [],
+   "bytes": 16601
+  },
+  "snippets/money-back-guarantee-badge.liquid": {
+   "pide": [],
+   "bytes": 6820
+  },
+  "snippets/product-labels.liquid": {
+   "pide": [],
+   "bytes": 19239
+  },
+  "snippets/facebook-comment-block.liquid": {
+   "pide": [],
+   "bytes": 12881
+  },
+  "snippets/instagram-comment-block.liquid": {
+   "pide": [],
+   "bytes": 5728
+  },
+  "snippets/tiktok-comment-block.liquid": {
+   "pide": [],
+   "bytes": 7116
+  },
+  "snippets/variant-selector.liquid": {
+   "pide": [],
+   "bytes": 16930
+  },
+  "snippets/selling-out-fast.liquid": {
+   "pide": [],
+   "bytes": 19024
+  },
+  "snippets/gift-card-recipient-form.liquid": {
+   "pide": [
+    "snippets/gift-card-recipient-form.liquid",
+    "assets/recipient-form.js"
+   ],
+   "bytes": 7996
+  },
+  "assets/component-pickup-availability.css": {
+   "pide": [],
+   "bytes": 2742
+  },
+  "assets/pickup-availability.js": {
+   "pide": [],
+   "bytes": 3097
+  },
+  "assets/video-carousel.js": {
+   "pide": [],
+   "bytes": 18020
+  },
+  "snippets/quantity-break_style.liquid": {
+   "pide": [],
+   "bytes": 26064
+  },
+  "assets/premium-attachment-kit.css": {
+   "pide": [],
+   "bytes": 3495
+  },
+  "assets/recipient-form.js": {
+   "pide": [],
+   "bytes": 4969
+  }
+ },
+ "apps": [
+  {
+   "archivo": "templates/product.marca2-pdp-2-1.json",
+   "seccion": "main",
+   "bloque": "kaching_bundles_app_block_cC3Pgw",
+   "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
+   "disabled": false
+  },
+  {
+   "archivo": "templates/product.marca2-pdp-2-1.json",
+   "seccion": "17659683410b05a680",
+   "bloque": "judge_me_reviews_review_widget_fVGBJU",
+   "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+   "disabled": false
+  }
+ ],
+ "imagenes_shopify": [],
+ "imagenes_cdn": [
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.webp",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.webp",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.svg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.webp",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.webp",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.webp",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.png",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.jpg",
+  "https://cdn.shopify.com/s/files/TIENDA/archivo.png"
+ ],
+ "assets_binarios": {},
+ "faltan": [
+  "assets/product-details.js",
+  "snippets/sticky-atc-bar.liquid",
+  "snippets/video-carousel.liquid"
+ ],
+ "grupos_globales": [],
+ "secciones_desactivadas": [
+  "sticky_add_to_cart_t3Rgf9:sticky-add-to-cart",
+  "scrolling_features_bar_etU6Rt:scrolling-features-bar",
+  "pdp21_confianza:pdp21-confianza",
+  "pdp21_cierre_testimonios:pdp21-cierre-testimonios"
+ ]
+}

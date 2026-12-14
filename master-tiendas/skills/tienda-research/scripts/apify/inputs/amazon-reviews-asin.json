@@ -1,0 +1,5 @@
+{
+  "asins": ["__ASIN_luteina_ES__","__ASIN_zeaxantina_vista_ES__"],
+  "domainCode": "es", "maxReviews": 200, "sortBy": "recent",
+  "proxy": { "useApifyProxy": true }
+}

@@ -1,0 +1,151 @@
+{
+ "data": {
+  "type": "flow",
+  "id": "KLV072",
+  "attributes": {
+   "name": "Winback CL (ES) - Marca4",
+   "status": "live",
+   "archived": false,
+   "created": "2026-09-05T14:16:14+00:00",
+   "updated": "2026-09-09T16:36:18+00:00",
+   "trigger_type": "Metric",
+   "definition": {
+    "triggers": [
+     {
+      "type": "metric",
+      "id": "KLV051",
+      "trigger_filter": null
+     }
+    ],
+    "profile_filter": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-metric",
+         "metric_id": "KLV051",
+         "measurement": "count",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "equals",
+          "value": 0
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "flow-start"
+         },
+         "metric_filters": null
+        }
+       ]
+      }
+     ]
+    },
+    "actions": [
+     {
+      "id": "116529311",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 75,
+       "secondary_value": null,
+       "timezone": "US/Eastern",
+       "delay_until_time": "12:00:00"
+      },
+      "links": {
+       "next": "116529312"
+      }
+     },
+     {
+      "id": "116529312",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "Ya ha pasado un tiempo {{ first_name }}...",
+        "preview_text": "Tu vista no debería quedar en pausa",
+        "template_id": "KLV048",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Winback: Email 1",
+        "id": "KLV039"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529313"
+      }
+     },
+     {
+      "id": "116529313",
+      "type": "time-delay",
+      "data": {
+       "unit": "days",
+       "value": 15,
+       "secondary_value": null,
+       "timezone": "US/Eastern",
+       "delay_until_time": "09:00:00"
+      },
+      "links": {
+       "next": "116529314"
+      }
+     },
+     {
+      "id": "116529314",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "{{ first_name }}, te extrañamos 💚",
+        "preview_text": "90 días para decidir · envío gratis a todo Chile",
+        "template_id": "KLV034",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Winback: Email 2",
+        "id": "KLV007"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": null
+      }
+     }
+    ],
+    "entry_action_id": "116529311"
+   }
+  },
+  "relationships": {
+   "flow-actions": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/KLV072/relationships/flow-actions/",
+     "related": "https://a.klaviyo.com/api/flows/KLV072/flow-actions/"
+    }
+   },
+   "tags": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/KLV072/relationships/tags/",
+     "related": "https://a.klaviyo.com/api/flows/KLV072/tags/"
+    }
+   }
+  },
+  "links": {
+   "self": "https://a.klaviyo.com/api/flows/KLV072/"
+  }
+ },
+ "links": {
+  "self": "https://a.klaviyo.com/api/flows/KLV072/?additional-fields[flow]=definition"
+ }
+}

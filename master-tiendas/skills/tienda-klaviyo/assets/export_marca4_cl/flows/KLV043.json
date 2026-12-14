@@ -1,0 +1,145 @@
+{
+ "data": {
+  "type": "flow",
+  "id": "KLV043",
+  "attributes": {
+   "name": "Browse Abandonment CL (ES) - Marca4",
+   "status": "live",
+   "archived": false,
+   "created": "2026-09-05T14:16:07+00:00",
+   "updated": "2026-09-09T16:36:15+00:00",
+   "trigger_type": "Metric",
+   "definition": {
+    "triggers": [
+     {
+      "type": "metric",
+      "id": "KLV041",
+      "trigger_filter": null
+     }
+    ],
+    "profile_filter": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-metric",
+         "metric_id": "KLV070",
+         "measurement": "count",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "equals",
+          "value": 0
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "flow-start"
+         },
+         "metric_filters": null
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-metric",
+         "metric_id": "KLV051",
+         "measurement": "count",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "equals",
+          "value": 0
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "flow-start"
+         },
+         "metric_filters": null
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "type": "profile-not-in-flow",
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "in-the-last",
+          "unit": "day",
+          "quantity": 30
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "actions": [
+     {
+      "id": "116529293",
+      "type": "time-delay",
+      "data": {
+       "unit": "hours",
+       "value": 2,
+       "secondary_value": 0,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529294"
+      }
+     },
+     {
+      "id": "116529294",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "{{ first_name }}, ¿viste algo que te gustó? 👀",
+        "preview_text": "Sigue aquí esperándote",
+        "template_id": "KLV058",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Browse Abandonment: Email #1",
+        "id": "KLV003"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": null
+      }
+     }
+    ],
+    "entry_action_id": "116529293",
+    "reentry_criteria": {
+     "duration": 30,
+     "unit": "day"
+    }
+   }
+  },
+  "relationships": {
+   "flow-actions": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/KLV043/relationships/flow-actions/",
+     "related": "https://a.klaviyo.com/api/flows/KLV043/flow-actions/"
+    }
+   },
+   "tags": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/KLV043/relationships/tags/",
+     "related": "https://a.klaviyo.com/api/flows/KLV043/tags/"
+    }
+   }
+  },
+  "links": {
+   "self": "https://a.klaviyo.com/api/flows/KLV043/"
+  }
+ },
+ "links": {
+  "self": "https://a.klaviyo.com/api/flows/KLV043/?additional-fields[flow]=definition"
+ }
+}

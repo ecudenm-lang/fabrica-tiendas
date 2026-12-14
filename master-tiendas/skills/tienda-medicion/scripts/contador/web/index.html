@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gasto publicitario</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#fff; --ink:#15181d; --muted:#667085; --line:#e4e7ec; --soft:#f2f4f7;
+  --accent:#1f5eff; --accent-ink:#fff; --bad:#b42318; --bad-bg:#fef3f2; --ok:#067647;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1115; --panel:#171a21; --ink:#e7e9ee; --muted:#98a2b3; --line:#2a2f3a; --soft:#1e222b;
+    --accent:#5b8cff; --accent-ink:#0f1115; --bad:#fda29b; --bad-bg:#3a1512; --ok:#75e0a7;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1115; --panel:#171a21; --ink:#e7e9ee; --muted:#98a2b3; --line:#2a2f3a; --soft:#1e222b;
+  --accent:#5b8cff; --accent-ink:#0f1115; --bad:#fda29b; --bad-bg:#3a1512; --ok:#75e0a7;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,tienda-xx,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:20px;margin:0}
+h2{font-size:15px;margin:0 0 12px}
+.muted{color:var(--muted)}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.controls label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
+input,select,button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+button{cursor:pointer}
+button:disabled{opacity:.6;cursor:progress}
+button.pri{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips button{padding:5px 10px;font-size:13px}
+.chips button.on{background:var(--soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.sp{flex:1}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi .l{font-size:12px;color:var(--muted)}
+.kpi .v{font-size:22px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
+.tbl{overflow:auto;border:1px solid var(--line);border-radius:10px;max-height:560px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{position:sticky;top:0;background:var(--soft);font-size:12px;font-weight:600;color:var(--muted);z-index:1}
+td.n,th.n{text-align:right}
+tfoot td{font-weight:700;background:var(--soft);position:sticky;bottom:0}
+tr.sub td{background:var(--soft);font-weight:600}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:5px;background:var(--soft);color:var(--muted);margin-left:6px}
+.err{background:var(--bad-bg);color:var(--bad);border-radius:10px;padding:10px 14px;margin-bottom:16px}
+.login{max-width:360px;margin:12vh auto}
+.login form{display:flex;flex-direction:column;gap:10px}
+.hide{display:none!important}
+.note{font-size:12px;color:var(--muted);margin-top:8px}
+@media (max-width:640px){ .kpi .v{font-size:19px} .top{align-items:flex-start} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div id="vLogin" class="login panel">
+    <h1>Gasto publicitario</h1>
+    <p class="muted">Meta Ads · por tienda</p>
+    <form id="fLogin">
+      <input id="clave" type="password" placeholder="Contraseña" autocomplete="current-password" required>
+      <button class="pri" type="submit">Entrar</button>
+      <div id="loginErr" class="muted"></div>
+    </form>
+  </div>
+
+  <div id="vApp" class="hide">
+    <div class="top">
+      <div>
+        <h1>Gasto publicitario Meta</h1>
+        <div class="muted" id="estado">—</div>
+      </div>
+      <div class="chips">
+        <button id="bSync">Actualizar ahora</button>
+        <button id="bXlsx" class="pri">Descargar Excel</button>
+        <button id="bCsv">CSV diario</button>
+        <button id="bSalir">Salir</button>
+      </div>
+    </div>
+    <div id="errSync" class="err hide"></div>
+
+    <div class="panel">
+      <div class="controls">
+        <div class="chips" id="presets">
+          <button data-p="mes">Este mes</button>
+          <button data-p="mesant">Mes anterior</button>
+          <button data-p="30">Últimos 30 días</button>
+          <button data-p="anio">Este año</button>
+          <button data-p="todo">Todo</button>
+        </div>
+        <span class="sp"></span>
+        <label>Desde<input type="date" id="desde"></label>
+        <label>Hasta<input type="date" id="hasta"></label>
+        <label>Tienda<select id="fTienda"><option value="">Todas</option></select></label>
+      </div>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="panel">
+      <h2>Resumen por tienda</h2>
+      <div class="tbl"><table id="tTienda"></table></div>
+    </div>
+
+    <div class="panel">
+      <h2>Gasto por mes</h2>
+      <div class="tbl"><table id="tMes"></table></div>
+    </div>
+
+    <div class="panel">
+      <h2>Gasto por día</h2>
+      <div class="tbl"><table id="tDia"></table></div>
+      <div class="note">Cada día está en la zona horaria de su cuenta publicitaria. Compras y ventas son las que atribuye Meta (no las de la tienda). Montos sin impuestos, en la moneda de cada cuenta.</div>
+      <div class="note hide" id="nTramos"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const SB = 'https://PROYECTO.supabase.co/rest/v1/rpc/conta_datos';
+const SB_SYNC = 'https://PROYECTO.supabase.co/rest/v1/rpc/conta_refrescar';
+const KEY = '__SUPABASE_ANON_KEY__';
+const $ = (id) => document.getElementById(id);
+const store = {
+  get(k){ try { return localStorage.getItem(k); } catch { return null; } },
+  set(k,v){ try { localStorage.setItem(k,v); } catch {} },
+  del(k){ try { localStorage.removeItem(k); } catch {} },
+};
+let CLAVE = store.get('conta_clave');
+let D = null;          // última respuesta
+let PRIMER = null;     // primer día con datos
+
+const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const fmtCache = {};
+function money(v, mon){
+  const dec = mon === 'CLP' ? 0 : 2;
+  const k = mon + dec;
+  fmtCache[k] = fmtCache[k] || new Intl.NumberFormat('es-CL', {minimumFractionDigits: dec, maximumFractionDigits: dec});
+  return (mon === 'CLP' ? '$' : 'US$') + fmtCache[k].format(v || 0);
+}
+const int = (v) => new Intl.NumberFormat('es-CL', {maximumFractionDigits: 0}).format(v || 0);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const iso = (d) => d.toISOString().slice(0, 10);
+const hoy = () => new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Santiago'}).format(new Date());
+const mesLabel = (ym) => MESES[+ym.slice(5, 7) - 1] + ' ' + ym.slice(0, 4);
+
+async function pedir(desde, hasta){
+  const r = await fetch(SB, {method: 'POST', headers: {apikey: KEY, 'Content-Type': 'application/json'},
+    body: JSON.stringify({clave: CLAVE, desde, hasta})});
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.message || 'error');
+  return d;
+}
+
+function rango(p){
+  const h = hoy(), [y, m] = h.split('-').map(Number);
+  if (p === 'mes') return [h.slice(0, 8) + '01', h];
+  if (p === 'mesant'){
+    const ini = new Date(Date.UTC(y, m - 2, 1)), fin = new Date(Date.UTC(y, m - 1, 0));
+    return [iso(ini), iso(fin)];
+  }
+  if (p === '30'){ const d = new Date(h + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - 29); return [iso(d), h]; }
+  if (p === 'anio') return [y + '-01-01', h];
+  return [PRIMER || '2026-01-01', h];
+}
+
+async function cargar(){
+  const desde = $('desde').value, hasta = $('hasta').value;
+  if (!desde || !hasta) return;
+  $('estado').textContent = 'Cargando…';
+  try {
+    D = await pedir(desde, hasta);
+  } catch (e) {
+    if (/clave/.test(e.message)) { salir('La contraseña cambió. Vuelve a entrar.'); return; }
+    $('estado').textContent = 'Error: ' + e.message; return;
+  }
+  PRIMER = D.primer_dia;
+  const t = $('fTienda'), sel = t.value;
+  const tiendas = [...new Set([...D.cuentas.map((c) => c.tienda), ...(D.tramos || []).map((x) => x.tienda), ...D.filas.map((f) => f.tienda)])].sort();
+  t.innerHTML = '<option value="">Todas</option>' + tiendas.map((x) => `<option${x === sel ? ' selected' : ''}>${esc(x)}</option>`).join('');
+  pintar();
+}
+
+function filas(){
+  const t = $('fTienda').value;
+  return D.filas.filter((f) => !t || f.tienda === t);
+}
+
+function agrupar(rows, keyFn){
+  const m = new Map();
+  for (const r of rows){
+    const k = keyFn(r);
+    const a = m.get(k) || {tienda: r.tienda, cuenta: r.cuenta, cuenta_id: r.cuenta_id, moneda: r.moneda, gasto: 0, compras: 0, valor: 0, dias: 0, d0: r.fecha, d1: r.fecha};
+    if (r.fecha < a.d0) a.d0 = r.fecha;
+    if (r.fecha > a.d1) a.d1 = r.fecha;
+    a.gasto += +r.gasto; a.compras += +r.compras; a.valor += +r.valor_compras; a.dias++;
+    m.set(k, a);
+  }
+  return m;
+}
+
+function pintar(){
+  const rows = filas();
+  const st = D.status || {};
+  const ok = st.ultimo_ok ? new Date(st.ultimo_ok) : null;
+  $('estado').textContent = ok ? 'Actualizado ' + ok.toLocaleString('es-CL', {dateStyle: 'medium', timeStyle: 'short'}) + ' · se actualiza cada hora' : 'Sin sincronizar';
+  $('errSync').classList.toggle('hide', !st.error);
+  $('errSync').textContent = st.error ? 'La última sincronización tuvo errores: ' + st.error : '';
+
+  // KPIs por moneda
+  const porMon = {};
+  for (const r of rows) porMon[r.moneda] = (porMon[r.moneda] || 0) + +r.gasto;
+  const nT = new Set(rows.map((r) => r.tienda)).size;
+  $('kpis').innerHTML = Object.entries(porMon).sort().map(([m, v]) =>
+      `<div class="kpi"><div class="l">Gasto total ${m}</div><div class="v">${money(v, m)}</div></div>`).join('') +
+    `<div class="kpi"><div class="l">Tiendas con gasto</div><div class="v">${nT}</div></div>` +
+    `<div class="kpi"><div class="l">Período</div><div class="v" style="font-size:16px">${$('desde').value} → ${$('hasta').value}</div></div>`;
+
+  // por tienda
+  const pt = [...agrupar(rows, (r) => r.cuenta_id + '|' + r.tienda).values()].sort((a, b) => a.moneda.localeCompare(b.moneda) || b.gasto - a.gasto);
+  let h = '<thead><tr><th>Tienda</th><th>Cuenta publicitaria</th><th>ID cuenta</th><th>Moneda</th><th class="n">Gasto</th><th class="n">% de la moneda</th><th class="n">Compras (Meta)</th><th class="n">Ventas atribuidas (Meta)</th><th>Período con gasto</th></tr></thead><tbody>';
+  for (const a of pt) h += `<tr><td>${esc(a.tienda)}</td><td>${esc(a.cuenta)}</td><td class="muted">${a.cuenta_id}</td><td>${a.moneda}</td><td class="n">${money(a.gasto, a.moneda)}</td><td class="n">${porMon[a.moneda] ? (100 * a.gasto / porMon[a.moneda]).toFixed(1) + '%' : ''}</td><td class="n">${int(a.compras)}</td><td class="n">${money(a.valor, a.moneda)}</td><td class="muted">${a.d0} → ${a.d1}</td></tr>`;
+  h += '</tbody><tfoot>' + Object.entries(porMon).sort().map(([m, v]) =>
+    `<tr><td colspan="4">Total ${m}</td><td class="n">${money(v, m)}</td><td class="n">100%</td><td class="n">${int(pt.filter((a) => a.moneda === m).reduce((s, a) => s + a.compras, 0))}</td><td class="n">${money(pt.filter((a) => a.moneda === m).reduce((s, a) => s + a.valor, 0), m)}</td><td></td></tr>`).join('') + '</tfoot>';
+  // cuentas que en el período gastaron en más de una tienda (la tienda sale de la URL de cada campaña)
+  const varias = [...agrupar(rows, (r) => r.cuenta_id).keys()].map((id) => pt.filter((a) => a.cuenta_id === id)).filter((l) => l.length > 1);
+  $('nTramos').classList.toggle('hide', !varias.length);
+  $('nTramos').innerHTML = varias.length ? '<b>Cuentas con más de una tienda en este período</b> (el gasto se reparte por la URL de los anuncios de cada campaña): ' +
+    varias.map((l) => esc(l[0].cuenta) + ' = ' + [...l].sort((a, b) => a.d0.localeCompare(b.d0)).map((a) => `${esc(a.tienda)} ${money(a.gasto, a.moneda)} (${a.d0} → ${a.d1})`).join(' · ')).join(' | ') : '';
+  $('tTienda').innerHTML = rows.length ? h : '<tbody><tr><td class="muted">Sin gasto en este período.</td></tr></tbody>';
+
+  // por mes (pivote)
+  const meses = [...new Set(rows.map((r) => r.fecha.slice(0, 7)))].sort();
+  const pm = agrupar(rows, (r) => r.cuenta_id + '|' + r.tienda + '|' + r.fecha.slice(0, 7));
+  h = '<thead><tr><th>Tienda</th><th>Cuenta</th><th>Moneda</th>' + meses.map((m) => `<th class="n">${mesLabel(m)}</th>`).join('') + '<th class="n">Total</th></tr></thead><tbody>';
+  for (const a of pt){
+    h += `<tr><td>${esc(a.tienda)}</td><td>${esc(a.cuenta)}</td><td>${a.moneda}</td>` +
+      meses.map((m) => { const x = pm.get(a.cuenta_id + '|' + a.tienda + '|' + m); return `<td class="n">${x ? money(x.gasto, a.moneda) : '<span class="muted">—</span>'}</td>`; }).join('') +
+      `<td class="n"><b>${money(a.gasto, a.moneda)}</b></td></tr>`;
+  }
+  h += '</tbody><tfoot>' + Object.keys(porMon).sort().map((mon) =>
+    `<tr><td colspan="3">Total ${mon}</td>` + meses.map((m) => `<td class="n">${money(rows.filter((r) => r.moneda === mon && r.fecha.startsWith(m)).reduce((s, r) => s + +r.gasto, 0), mon)}</td>`).join('') +
+    `<td class="n">${money(porMon[mon], mon)}</td></tr>`).join('') + '</tfoot>';
+  $('tMes').innerHTML = rows.length ? h : '<tbody><tr><td class="muted">Sin gasto en este período.</td></tr></tbody>';
+
+  // por día (más reciente primero, con subtotal diario por moneda)
+  const dias = [...new Set(rows.map((r) => r.fecha))].sort().reverse();
+  h = '<thead><tr><th>Fecha</th><th>Tienda</th><th>Cuenta</th><th>Moneda</th><th class="n">Gasto</th><th class="n">Compras (Meta)</th><th class="n">Ventas atribuidas (Meta)</th></tr></thead><tbody>';
+  for (const d of dias){
+    const del = rows.filter((r) => r.fecha === d).sort((a, b) => a.moneda.localeCompare(b.moneda) || b.gasto - a.gasto);
+    for (const r of del) h += `<tr><td>${d}</td><td>${esc(r.tienda)}</td><td>${esc(r.cuenta)}</td><td>${r.moneda}</td><td class="n">${money(r.gasto, r.moneda)}</td><td class="n">${int(r.compras)}</td><td class="n">${money(r.valor_compras, r.moneda)}</td></tr>`;
+    const sub = {};
+    for (const r of del) sub[r.moneda] = (sub[r.moneda] || 0) + +r.gasto;
+    h += `<tr class="sub"><td>${d}</td><td colspan="3">Total del día</td><td class="n">${Object.entries(sub).sort().map(([m, v]) => money(v, m)).join(' · ')}</td><td></td><td></td></tr>`;
+  }
+  $('tDia').innerHTML = rows.length ? h + '</tbody>' : '<tbody><tr><td class="muted">Sin gasto en este período.</td></tr></tbody>';
+}
+
+// ---------- exportar ----------
+function nombreArchivo(ext){
+  const t = $('fTienda').value;
+  return `gasto_meta_${$('desde').value}_a_${$('hasta').value}${t ? '_' + t.replace(/[^a-z0-9.-]/gi, '') : ''}.${ext}`;
+}
+function hoja(aoa, fmtCols){
+  const ws = XLSX.utils.aoa_to_sheet(aoa);
+  const rg = XLSX.utils.decode_range(ws['!ref']);
+  for (let R = 1; R <= rg.e.r; R++){
+    for (const [c, monCol] of fmtCols){
+      const cell = ws[XLSX.utils.encode_cell({r: R, c})];
+      if (cell && typeof cell.v === 'number'){
+        const mon = monCol == null ? null : aoa[R][monCol];
+        cell.z = mon === 'CLP' ? '#,##0' : (mon == null ? '#,##0' : '#,##0.00');
+      }
+    }
+  }
+  ws['!cols'] = aoa[0].map((_, i) => ({wch: Math.min(40, Math.max(10, ...aoa.map((r) => String(r[i] ?? '').length)) + 2)}));
+  return ws;
+}
+function exportarXlsx(){
+  const rows = filas();
+  const r2 = (v, m) => m === 'CLP' ? Math.round(+v) : Math.round(+v * 100) / 100;
+  const pt = [...agrupar(rows, (r) => r.cuenta_id + '|' + r.tienda).values()].sort((a, b) => a.moneda.localeCompare(b.moneda) || b.gasto - a.gasto);
+  const wb = XLSX.utils.book_new();
+
+  const a1 = [['Tienda', 'Cuenta publicitaria', 'ID cuenta', 'Moneda', 'Gasto', 'Compras (Meta)', 'Ventas atribuidas (Meta)', 'Días con gasto', 'Primer día', 'Último día']];
+  for (const a of pt) a1.push([a.tienda, a.cuenta, a.cuenta_id, a.moneda, r2(a.gasto, a.moneda), a.compras, r2(a.valor, a.moneda), a.dias, a.d0, a.d1]);
+  XLSX.utils.book_append_sheet(wb, hoja(a1, [[4, 3], [5, null], [6, 3]]), 'Por tienda');
+
+  const meses = [...new Set(rows.map((r) => r.fecha.slice(0, 7)))].sort();
+  const pm = agrupar(rows, (r) => r.cuenta_id + '|' + r.tienda + '|' + r.fecha.slice(0, 7));
+  const a2 = [['Tienda', 'Cuenta publicitaria', 'ID cuenta', 'Moneda', ...meses.map(mesLabel), 'Total']];
+  for (const a of pt) a2.push([a.tienda, a.cuenta, a.cuenta_id, a.moneda, ...meses.map((m) => { const x = pm.get(a.cuenta_id + '|' + a.tienda + '|' + m); return x ? r2(x.gasto, a.moneda) : 0; }), r2(a.gasto, a.moneda)]);
+  XLSX.utils.book_append_sheet(wb, hoja(a2, [...meses.map((_, i) => [4 + i, 3]), [4 + meses.length, 3]]), 'Por mes');
+
+  const a3 = [['Fecha', 'Mes', 'Tienda', 'Cuenta publicitaria', 'ID cuenta', 'Moneda', 'Gasto', 'Compras (Meta)', 'Ventas atribuidas (Meta)']];
+  for (const r of [...rows].sort((a, b) => a.fecha.localeCompare(b.fecha) || a.tienda.localeCompare(b.tienda)))
+    a3.push([r.fecha, r.fecha.slice(0, 7), r.tienda, r.cuenta, r.cuenta_id, r.moneda, r2(r.gasto, r.moneda), +r.compras, r2(r.valor_compras, r.moneda)]);
+  XLSX.utils.book_append_sheet(wb, hoja(a3, [[6, 5], [7, null], [8, 5]]), 'Por día');
+
+  const a4 = [['ID cuenta', 'Cuenta publicitaria', 'Tienda', 'Moneda', 'Zona horaria']];
+  for (const c of D.cuentas) a4.push([c.id, c.nombre, c.tienda, c.moneda, c.zona]);
+  XLSX.utils.book_append_sheet(wb, hoja(a4, []), 'Cuentas');
+
+  const a5 = [['ID cuenta', 'Cuenta publicitaria', 'Tienda (por URL)', 'Moneda', 'Gasto', 'Primer día', 'Último día']];
+  const ids = [...new Set(pt.map((x) => x.cuenta_id))].filter((id) => pt.filter((x) => x.cuenta_id === id).length > 1);
+  for (const id of ids) for (const x of pt.filter((y) => y.cuenta_id === id).sort((a, b) => a.d0.localeCompare(b.d0)))
+    a5.push([x.cuenta_id, x.cuenta, x.tienda, x.moneda, r2(x.gasto, x.moneda), x.d0, x.d1]);
+  if (a5.length > 1) XLSX.utils.book_append_sheet(wb, hoja(a5, [[4, 3]]), 'Cuentas con varias tiendas');
+
+  XLSX.writeFile(wb, nombreArchivo('xlsx'));
+}
+function exportarCsv(){
+  // separador ; y coma decimal: así lo abre Excel en español sin asistente
+  const num = (v, m) => (m === 'CLP' ? Math.round(+v).toString() : (+v).toFixed(2)).replace('.', ',');
+  const lin = [['Fecha', 'Tienda', 'Cuenta publicitaria', 'ID cuenta', 'Moneda', 'Gasto', 'Compras (Meta)', 'Ventas atribuidas (Meta)'].join(';')];
+  for (const r of [...filas()].sort((a, b) => a.fecha.localeCompare(b.fecha) || a.tienda.localeCompare(b.tienda)))
+    lin.push([r.fecha, r.tienda, r.cuenta, r.cuenta_id, r.moneda, num(r.gasto, r.moneda), num(r.compras, 'CLP'), num(r.valor_compras, r.moneda)]
+      .map((x) => /[;"]/.test(x) ? '"' + x.replace(/"/g, '""') + '"' : x).join(';'));
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['﻿' + lin.join('\r\n')], {type: 'text/csv;charset=utf-8'}));
+  a.download = nombreArchivo('csv');
+  a.click();
+}
+
+// ---------- actualizar ahora ----------
+// dispara conta-sync desde la base (conta_refrescar) y espera a que cambie ultimo_run
+async function actualizar(){
+  const b = $('bSync');
+  b.disabled = true; b.textContent = 'Actualizando…';
+  try {
+    const r = await fetch(SB_SYNC, {method: 'POST', headers: {apikey: KEY, 'Content-Type': 'application/json'},
+      body: JSON.stringify({clave: CLAVE})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.message || 'error');
+    if (!d.ok){ b.textContent = 'Se actualizó hace menos de 2 min'; await cargar(); return; }
+    const antes = d.ultimo_run;
+    for (let i = 0; i < 24; i++){
+      await new Promise((ok) => setTimeout(ok, 5000));
+      const s = (await pedir(hoy(), hoy())).status || {};
+      if (s.ultimo_run && s.ultimo_run !== antes){ await cargar(); b.textContent = s.error ? 'Actualizado con errores' : 'Actualizado ✓'; return; }
+    }
+    b.textContent = 'Tarda más de lo normal';
+  } catch (e) {
+    b.textContent = 'No se pudo: ' + e.message;
+  } finally {
+    setTimeout(() => { b.disabled = false; b.textContent = 'Actualizar ahora'; }, 4000);
+  }
+}
+
+// ---------- eventos ----------
+function aplicarPreset(p){
+  const [d, h] = rango(p);
+  $('desde').value = d; $('hasta').value = h;
+  document.querySelectorAll('#presets button').forEach((b) => b.classList.toggle('on', b.dataset.p === p));
+  store.set('conta_preset', p);
+  cargar();
+}
+function salir(msg){
+  store.del('conta_clave'); CLAVE = null;
+  $('vApp').classList.add('hide'); $('vLogin').classList.remove('hide');
+  $('loginErr').textContent = msg || '';
+}
+async function entrar(){
+  $('vLogin').classList.add('hide'); $('vApp').classList.remove('hide');
+  aplicarPreset(store.get('conta_preset') || 'mes');
+}
+$('fLogin').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  CLAVE = $('clave').value.trim();
+  $('loginErr').textContent = 'Comprobando…';
+  try {
+    await pedir(hoy(), hoy());
+    store.set('conta_clave', CLAVE);
+    $('loginErr').textContent = '';
+    entrar();
+  } catch (err) {
+    $('loginErr').textContent = /clave/.test(err.message) ? 'Contraseña incorrecta.' : 'No se pudo conectar: ' + err.message;
+  }
+});
+$('presets').addEventListener('click', (e) => { if (e.target.dataset.p) aplicarPreset(e.target.dataset.p); });
+['desde', 'hasta'].forEach((id) => $(id).addEventListener('change', () => {
+  document.querySelectorAll('#presets button').forEach((b) => b.classList.remove('on'));
+  cargar();
+}));
+$('fTienda').addEventListener('change', () => D && pintar());
+$('bXlsx').addEventListener('click', () => D && exportarXlsx());
+$('bSync').addEventListener('click', actualizar);
+$('bCsv').addEventListener('click', () => D && exportarCsv());
+$('bSalir').addEventListener('click', () => salir());
+if (CLAVE) entrar();
+</script>
+</body>
+</html>

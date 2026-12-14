@@ -1,0 +1,670 @@
+{
+ "blockTitle": "¡EL MAYOR AHORRO DEL AÑO!",
+ "blockVisibility": "selected-products",
+ "discountName": "",
+ "excludeB2bCustomers": false,
+ "blockLayout": "vertical",
+ "differentVariantsEnabled": false,
+ "requireVariantSelectionEnabled": false,
+ "hideVariantPicker": false,
+ "disableVariantOptionSync": false,
+ "hideUnavailableOptions": false,
+ "showPricesPerItem": false,
+ "showBothPrices": false,
+ "unitLabel": "",
+ "useProductCompareAtPrice": true,
+ "hideFullPrice": false,
+ "showPricesWithoutDecimals": true,
+ "priceRounding": true,
+ "priceRoundingPrecision": ".00",
+ "updateNativePrice": true,
+ "updateNativePriceType": "item",
+ "showTotalPriceInAddToCartButton": false,
+ "includeUpsellsInDealBarPrice": false,
+ "skipCart": false,
+ "skipCartRemoveOtherProducts": false,
+ "lowStockAlertEnabled": false,
+ "lowStockAlert": null,
+ "showVariantsForSingleQuantity": true,
+ "preselectedDealBarId": "c491a16a-9787-4dbe-b552-c74280215e86",
+ "dealBars": [
+  {
+   "id": "fb736be1-efcf-42b0-ad93-d8a5443c4fc6",
+   "title": "COMPRA 1 + 1 GRATIS",
+   "subtitle": " ENVÍO GRATIS",
+   "label": "",
+   "badgeStyle": "simple",
+   "badgeText": "",
+   "badgeImageGID": null,
+   "mediaImageGID": "gid://shopify/MediaImage/1234567890",
+   "featuredMediaGID": null,
+   "featuredProductGID": null,
+   "featuredImages": [],
+   "freeGifts": [],
+   "freeGiftsSummary": null,
+   "multipleGiftsSelectors": [],
+   "upsells": [],
+   "sectionsOrder": [
+    "upsells",
+    "freeGifts",
+    "multipleGiftsSelectors"
+   ],
+   "productPersonalisation": null,
+   "highlights": null,
+   "sellingPlanEnabled": false,
+   "sellingPlanGid": null,
+   "subscriptionMode": "customer-choice",
+   "hideBehindScratchOff": false,
+   "showAsSoldOutEnabled": false,
+   "showAsSoldOut": null,
+   "dealBarType": "quantity-break",
+   "quantity": 2,
+   "quantitySelector": false,
+   "discountType": "specific",
+   "discountValue": 799
+  },
+  {
+   "id": "c491a16a-9787-4dbe-b552-c74280215e86",
+   "title": "COMPRA 2, LLEVA 1 GRATIS",
+   "subtitle": "Tratamiento 3 Meses",
+   "label": "",
+   "badgeStyle": "simple",
+   "badgeText": "EL FAVORITO DE TODOS",
+   "badgeImageGID": null,
+   "mediaImageGID": "gid://shopify/MediaImage/1234567890",
+   "featuredMediaGID": null,
+   "featuredProductGID": null,
+   "featuredImages": [],
+   "freeGifts": [],
+   "freeGiftsSummary": null,
+   "multipleGiftsSelectors": [],
+   "upsells": [],
+   "sectionsOrder": [
+    "upsells",
+    "freeGifts",
+    "multipleGiftsSelectors"
+   ],
+   "productPersonalisation": null,
+   "highlights": null,
+   "sellingPlanEnabled": false,
+   "sellingPlanGid": null,
+   "subscriptionMode": "customer-choice",
+   "hideBehindScratchOff": false,
+   "showAsSoldOutEnabled": false,
+   "showAsSoldOut": {
+    "label": "Sold out",
+    "opacity": 0.3,
+    "backgroundColor": {
+     "red": 0,
+     "green": 0,
+     "blue": 0,
+     "alpha": 1
+    },
+    "textColor": {
+     "red": 255,
+     "green": 255,
+     "blue": 255,
+     "alpha": 1
+    },
+    "textSize": 13
+   },
+   "dealBarType": "quantity-break",
+   "quantity": 3,
+   "quantitySelector": false,
+   "discountType": "specific",
+   "discountValue": 1399
+  },
+  {
+   "id": "85d48672-b34a-4086-a551-04125f98c83b",
+   "title": "COMPRA 3, LLEVA 2 GRATIS",
+   "subtitle": "Tratamiento 5 Meses",
+   "label": "",
+   "badgeStyle": "simple",
+   "badgeText": "",
+   "badgeImageGID": null,
+   "mediaImageGID": "gid://shopify/MediaImage/1234567890",
+   "featuredMediaGID": null,
+   "featuredProductGID": null,
+   "featuredImages": [],
+   "freeGifts": [],
+   "freeGiftsSummary": null,
+   "multipleGiftsSelectors": [],
+   "upsells": [],
+   "sectionsOrder": [
+    "upsells",
+    "freeGifts",
+    "multipleGiftsSelectors"
+   ],
+   "productPersonalisation": null,
+   "highlights": null,
+   "sellingPlanEnabled": false,
+   "sellingPlanGid": null,
+   "subscriptionMode": "customer-choice",
+   "hideBehindScratchOff": false,
+   "showAsSoldOutEnabled": false,
+   "showAsSoldOut": {
+    "label": "Sold out",
+    "opacity": 0.3,
+    "backgroundColor": {
+     "red": 0,
+     "green": 0,
+     "blue": 0,
+     "alpha": 1
+    },
+    "textColor": {
+     "red": 255,
+     "green": 255,
+     "blue": 255,
+     "alpha": 1
+    },
+    "textSize": 13
+   },
+   "dealBarType": "quantity-break",
+   "quantity": 5,
+   "quantitySelector": false,
+   "discountType": "specific",
+   "discountValue": 1937
+  }
+ ],
+ "badgesEnabled": true,
+ "badges": [
+  {
+   "id": "hpZh",
+   "attachedTo": {
+    "type": "dealBar",
+    "dealBarId": "c491a16a-9787-4dbe-b552-c74280215e86"
+   },
+   "text": "EL FAVORITO DE TODOS",
+   "colors": {
+    "text": {
+     "red": 255,
+     "green": 255,
+     "blue": 255,
+     "alpha": 1
+    },
+    "background": {
+     "red": 102,
+     "green": 114,
+     "blue": 48,
+     "alpha": 1
+    }
+   },
+   "badgeType": "simple",
+   "textSize": 12
+  }
+ ],
+ "cornerRadius": 9,
+ "spacing": 1,
+ "colors": {
+  "background": {
+   "red": 255,
+   "green": 255,
+   "blue": 255,
+   "alpha": 1
+  },
+  "selectedBackground": {
+   "red": 238,
+   "green": 245,
+   "blue": 228,
+   "alpha": 1
+  },
+  "border": {
+   "red": 6,
+   "green": 72,
+   "blue": 60,
+   "alpha": 1
+  },
+  "blockTitle": {
+   "red": 6,
+   "green": 72,
+   "blue": 60,
+   "alpha": 1
+  },
+  "title": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "subtitle": {
+   "red": 85,
+   "green": 85,
+   "blue": 85,
+   "alpha": 1
+  },
+  "price": {
+   "red": 6,
+   "green": 72,
+   "blue": 60,
+   "alpha": 1
+  },
+  "fullPrice": {
+   "red": 85,
+   "green": 85,
+   "blue": 85,
+   "alpha": 1
+  },
+  "labelBackground": {
+   "red": 102,
+   "green": 114,
+   "blue": 48,
+   "alpha": 1
+  },
+  "label": {
+   "red": 255,
+   "green": 255,
+   "blue": 255,
+   "alpha": 1
+  },
+  "badgeBackground": {
+   "red": 159,
+   "green": 63,
+   "blue": 63,
+   "alpha": 1
+  },
+  "badgeText": {
+   "red": 255,
+   "green": 255,
+   "blue": 255,
+   "alpha": 1
+  },
+  "freeGiftBackground": {
+   "red": 179,
+   "green": 179,
+   "blue": 179,
+   "alpha": 1
+  },
+  "freeGiftText": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "freeGiftSelectedBackground": {
+   "red": 6,
+   "green": 72,
+   "blue": 60,
+   "alpha": 1
+  },
+  "freeGiftSelectedText": {
+   "red": 255,
+   "green": 255,
+   "blue": 255,
+   "alpha": 1
+  },
+  "upsellBackground": {
+   "red": 204,
+   "green": 204,
+   "blue": 204,
+   "alpha": 1
+  },
+  "upsellText": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "upsellSelectedBackground": {
+   "red": 204,
+   "green": 204,
+   "blue": 204,
+   "alpha": 1
+  },
+  "upsellSelectedText": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "pillBackground": {
+   "red": 255,
+   "green": 255,
+   "blue": 255,
+   "alpha": 1
+  },
+  "pillText": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "pillBorder": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 0.3
+  },
+  "pillSelectedBackground": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "pillSelectedText": {
+   "red": 255,
+   "green": 255,
+   "blue": 255,
+   "alpha": 1
+  },
+  "pillSelectedBorder": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  }
+ },
+ "fonts": {
+  "fontFamily": null,
+  "blockTitle": {
+   "size": 14,
+   "style": "bold"
+  },
+  "title": {
+   "size": 13,
+   "style": "bold"
+  },
+  "subtitle": {
+   "size": 13,
+   "style": "regular"
+  },
+  "label": {
+   "size": 12,
+   "style": "regular"
+  },
+  "freeGift": {
+   "size": 12,
+   "style": "bold"
+  },
+  "upsell": {
+   "size": 13,
+   "style": "bold"
+  },
+  "unitLabel": {
+   "size": 12,
+   "style": "bold"
+  },
+  "pill": {
+   "size": 14,
+   "style": "regular"
+  }
+ },
+ "customStylesEnabled": false,
+ "customStyles": "",
+ "swatchOptions": [],
+ "swatchSize": 18,
+ "swatchShape": "circle",
+ "pillCornerRadius": null,
+ "showSelectedSwatchName": false,
+ "imageSize": 63,
+ "imageCornerRadius": 4,
+ "collectionBreaksEnabled": false,
+ "collectionBreaks": null,
+ "chooseProductModal": null,
+ "addPersonalisationModal": {
+  "size": 1,
+  "roundness": 2,
+  "heading": "Personalisation",
+  "placeholderText": "Type here",
+  "lettersAllowed": true,
+  "numbersAllowed": true,
+  "characterLimitEnabled": true,
+  "characterLimit": 30,
+  "imageSize": 48,
+  "textSize": 20,
+  "overlayColor": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 0.5
+  },
+  "primaryTextColor": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "secondaryTextColor": {
+   "red": 115,
+   "green": 115,
+   "blue": 115,
+   "alpha": 1
+  },
+  "buttonColor": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "buttonTextColor": {
+   "red": 255,
+   "green": 255,
+   "blue": 255,
+   "alpha": 1
+  },
+  "errorColor": {
+   "red": 240,
+   "green": 68,
+   "blue": 56,
+   "alpha": 1
+  }
+ },
+ "timerEnabled": false,
+ "scratchOffEnabled": false,
+ "scratchOff": null,
+ "subscriptionsEnabled": false,
+ "subscriptions": {
+  "layout": "checkbox",
+  "position": "below",
+  "title": "",
+  "subscribeTitle": "Suscripción Mensual | 10%",
+  "subscribeSubtitle": "Enviado mensualmente",
+  "oneTimeTitle": "One-time purchase",
+  "oneTimeSubtitle": "",
+  "subscribeByDefault": false,
+  "showPrices": false,
+  "hideDealBarPrices": false,
+  "titleColor": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "subtitleColor": {
+   "red": 85,
+   "green": 85,
+   "blue": 85,
+   "alpha": 1
+  },
+  "titleSize": 15,
+  "subtitleSize": 13,
+  "highlights": null
+ },
+ "currency": {
+  "currencyCode": "MXN",
+  "currencyRate": 1
+ },
+ "stickyAtcEnabled": false,
+ "stickyAtc": {
+  "title": "{{product}}",
+  "buttonText": "Choose bundle",
+  "backgroundColor": {
+   "red": 255,
+   "green": 255,
+   "blue": 255,
+   "alpha": 1
+  },
+  "titleColor": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "buttonColor": {
+   "red": 48,
+   "green": 48,
+   "blue": 48,
+   "alpha": 1
+  },
+  "buttonTextColor": {
+   "red": 255,
+   "green": 255,
+   "blue": 255,
+   "alpha": 1
+  },
+  "titleFont": {
+   "size": 16,
+   "style": "regular"
+  },
+  "buttonFont": {
+   "size": 16,
+   "style": "bold"
+  },
+  "productPhotoSize": 40,
+  "buttonPadding": 15,
+  "barPadding": 16,
+  "productPhotoCornerRadius": 0,
+  "buttonCornerRadius": 8,
+  "sameSizeOnMobile": true,
+  "mobile": {
+   "titleFontSize": 16,
+   "buttonFontSize": 16,
+   "productPhotoSize": 40,
+   "buttonPadding": 15,
+   "barPadding": 16,
+   "productPhotoCornerRadius": 0,
+   "buttonCornerRadius": 8
+  }
+ },
+ "progressiveGiftsEnabled": true,
+ "checkboxUpsellsEnabled": false,
+ "savingsSummaryEnabled": false,
+ "savingsSummary": null,
+ "excludedProductIds": [],
+ "excludedCollectionIds": [],
+ "selectedProductIds": [
+  12345678901234
+ ],
+ "selectedCollectionIds": [],
+ "marketId": 12345678901,
+ "excludedMarketIds": [],
+ "timer": null,
+ "progressiveGifts": {
+  "layout": "horizontal",
+  "title": "Desbloquea regalos con tu compra!",
+  "subtitle": "",
+  "hideLockedGifts": false,
+  "showLockedGiftLabels": true,
+  "showLockedGiftProducts": false,
+  "includeInCompareAt": false,
+  "gifts": [
+   {
+    "id": "gK8n",
+    "giftType": "product",
+    "productGID": "gid://shopify/Product/1234567890",
+    "variantGIDs": null,
+    "mediaImageGID": "gid://shopify/MediaImage/1234567890",
+    "unlockAtBar": 1,
+    "unlockAtBarOnly": false,
+    "unlockAtScope": "and-higher",
+    "label": "GRATIS",
+    "labelCrossedOut": "",
+    "title": "{{product}}",
+    "lockedTitle": "Bloqueado",
+    "quantity": 1,
+    "differentVariantsEnabled": false,
+    "applyOnlyForSubscriptions": false,
+    "excludeRatesAboveThreshold": false,
+    "excludeRatesAboveThresholdAmount": 0
+   },
+   {
+    "id": "aXLK",
+    "giftType": "product",
+    "productGID": "gid://shopify/Product/1234567890",
+    "variantGIDs": null,
+    "mediaImageGID": null,
+    "unlockAtBar": 1,
+    "unlockAtBarOnly": false,
+    "unlockAtScope": "and-higher",
+    "label": "GRATIS",
+    "labelCrossedOut": "",
+    "title": "{{product}}",
+    "lockedTitle": "Bloqueado",
+    "quantity": 1,
+    "differentVariantsEnabled": false,
+    "applyOnlyForSubscriptions": false,
+    "excludeRatesAboveThreshold": false,
+    "excludeRatesAboveThresholdAmount": 0
+   },
+   {
+    "id": "YXVX",
+    "giftType": "product",
+    "productGID": "gid://shopify/Product/1234567890",
+    "variantGIDs": null,
+    "mediaImageGID": "gid://shopify/MediaImage/1234567890",
+    "unlockAtBar": 2,
+    "unlockAtBarOnly": false,
+    "unlockAtScope": "and-higher",
+    "label": "GRATIS",
+    "labelCrossedOut": "",
+    "title": "{{product}}",
+    "lockedTitle": "Bloqueado",
+    "quantity": 1,
+    "differentVariantsEnabled": false,
+    "applyOnlyForSubscriptions": false,
+    "excludeRatesAboveThreshold": false,
+    "excludeRatesAboveThresholdAmount": 0
+   },
+   {
+    "id": "Y8R_",
+    "giftType": "product",
+    "productGID": "gid://shopify/Product/1234567890",
+    "variantGIDs": null,
+    "mediaImageGID": "gid://shopify/MediaImage/1234567890",
+    "unlockAtBar": 3,
+    "unlockAtBarOnly": false,
+    "unlockAtScope": "and-higher",
+    "label": "GRATIS",
+    "labelCrossedOut": "",
+    "title": "$350 GIFTCARD",
+    "lockedTitle": "Bloqueado",
+    "quantity": 1,
+    "differentVariantsEnabled": false,
+    "applyOnlyForSubscriptions": false,
+    "excludeRatesAboveThreshold": false,
+    "excludeRatesAboveThresholdAmount": 0
+   }
+  ],
+  "titleColor": {
+   "red": 6,
+   "green": 72,
+   "blue": 60,
+   "alpha": 1
+  },
+  "titleAlignment": "center",
+  "titleStyle": "bold",
+  "titleSize": 20,
+  "subtitleColor": {
+   "red": 0,
+   "green": 0,
+   "blue": 0,
+   "alpha": 1
+  },
+  "subtitleAlignment": "center",
+  "subtitleStyle": "regular",
+  "subtitleSize": 16,
+  "inheritStyle": true,
+  "style": null,
+  "dealBarStyle": null
+ },
+ "checkboxUpsells": null,
+ "defaultVariantsV2": [],
+ "id": "216d664c-3ce6-46f9-9b96-a9bdc8202131",
+ "nanoId": "uyPZ",
+ "versionId": "091499db-198e-4908-8134-a9303db3daa1",
+ "otherProductHandles": [
+  "envio-gratis",
+  "recetario-30-comidas-para-desinflar-la-panza",
+  "pastillero",
+  "20-giftcard"
+ ]
+}

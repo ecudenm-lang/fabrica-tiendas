@@ -1,0 +1,424 @@
+{% comment %}
+  Sticky Add-to-Cart Bar — sticky-atc-bar.liquid
+  Incluir en product.liquid con: {% render 'sticky-atc-bar' %}
+{% endcomment %}
+
+{% assign compare_price = product.compare_at_price %}
+{% assign current_price = product.price %}
+{% assign savings = compare_price | minus: current_price %}
+
+<div id="sticky-atc-bar" class="sticky-atc-bar" aria-label="Barra de compra rápida">
+  <div class="sticky-atc-bar__inner">
+
+    <!-- Imagen + Info -->
+    <div class="sticky-atc-bar__product">
+      <div class="sticky-atc-bar__image">
+        {% if product.featured_image %}
+          <img
+            src="{{ product.featured_image | img_url: '80x80', crop: 'center' }}"
+            alt="{{ product.featured_image.alt | escape }}"
+            width="60"
+            height="60"
+            loading="lazy"
+          >
+        {% endif %}
+      </div>
+
+      <div class="sticky-atc-bar__info">
+        <div class="cm-sx-rating"><span class="cm-sx-stars"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z" fill="currentColor"/></svg><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z" fill="currentColor"/></svg><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z" fill="currentColor"/></svg><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z" fill="currentColor"/></svg><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z" fill="currentColor"/></svg></span><span data-cm-sx-rating-text>Excelente 4.7 | +858 Reseñas</span></div>
+        <span class="sticky-atc-bar__title">{{ product.title }}</span>
+        <div class="sticky-atc-bar__pricing">
+          <span class="sticky-atc-bar__price">{{ current_price | money }}</span>
+          <span class="sticky-atc-bar__compare" style="display: none;"></span>
+          <span class="sticky-atc-bar__badge" style="display: none;"></span>
+          <span class="cm-sx-cu" data-cm-sx-cu hidden></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Botón -->
+    <div class="sticky-atc-bar__cta">
+      <button
+        type="button"
+        class="sticky-atc-bar__btn"
+        id="sticky-atc-btn"
+        data-variant-id="{{ product.selected_or_first_available_variant.id }}"
+        {% unless product.selected_or_first_available_variant.available %}disabled{% endunless %}
+      >
+        <span class="sticky-atc-bar__btn-text">
+          {% if product.selected_or_first_available_variant.available %}
+            QUIERO MI 1+1 GRATIS
+          {% else %}
+            Agotado
+          {% endif %}
+        </span>
+        <svg class="sticky-atc-bar__cart-icon" xmlns="https://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"/>
+          <circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<style>
+  /* ── Variables ── */
+  :root {
+    --sticky-bg: #ffffff;
+    --sticky-border: #e5e7eb;
+    --sticky-btn-bg: #1a3d2b;
+    --sticky-btn-hover: #14301f;
+    --sticky-btn-text: #ffffff;
+    --sticky-price-color: #111827;
+    --sticky-compare-color: #9ca3af;
+    --sticky-badge-bg: #fee2e2;
+    --sticky-badge-text: #dc2626;
+    --sticky-title-color: #111827;
+    --sticky-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+    --sticky-z: 999;
+    --sticky-height-desk: 76px;
+    --sticky-height-mob: auto;
+    --sticky-transition: transform 0.3s cubic-bezier(0.4,0,0.2,1);
+  }
+
+  /* ── Base ── */
+  .sticky-atc-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: var(--sticky-z);
+    background: var(--sticky-bg);
+    border-top: 1px solid var(--sticky-border);
+    box-shadow: var(--sticky-shadow);
+    transform: translateY(100%);
+    transition: var(--sticky-transition);
+    will-change: transform;
+  }
+
+  .sticky-atc-bar.is-visible {
+    transform: translateY(0);
+  }
+
+  .sticky-atc-bar__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: var(--sticky-height-desk);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  /* ── Producto ── */
+  .sticky-atc-bar__product {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: fit-content;
+    min-width: 0;
+  }
+
+  .sticky-atc-bar__image {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f9fafb;
+  }
+
+  .sticky-atc-bar__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  .sticky-atc-bar__info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+  }
+
+  .sticky-atc-bar__title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--sticky-title-color);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    color: #1a1a1a;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+  }
+
+  .sticky-atc-bar__pricing {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .sticky-atc-bar__price {
+    font-size: 16px;
+    font-weight: 700;
+    color: #12382C;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: -1.31px;
+    vertical-align: middle;
+
+  }
+
+  .sticky-atc-bar__compare {
+    font-size: 14px;
+    color: #707070;
+    text-decoration: line-through;
+    font-family: Inter;
+    font-weight: 400;
+    letter-spacing: -0.66px;
+  }
+
+  .sticky-atc-bar__badge {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--sticky-badge-text);
+    background: var(--sticky-badge-bg);
+    padding: 2px 8px;
+    border-radius: 99px;
+    white-space: nowrap;
+  }
+
+  /* ── Botón ── */
+  .sticky-atc-bar__cta {
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 385px;
+    text-align: center;
+  }
+
+  .sticky-atc-bar__btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 385px;
+    background: var(--sticky-btn-bg);
+    color: var(--sticky-btn-text);
+    border: none;
+    border-radius: 999px;
+    padding: 12px 20px;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+
+  .sticky-atc-bar__btn:hover:not(:disabled) {
+    background: var(--sticky-btn-hover);
+    transform: scale(1.02);
+  }
+
+  .sticky-atc-bar__btn:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  .sticky-atc-bar__btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .sticky-atc-bar__cart-icon {
+    flex-shrink: 0;
+  }
+
+  /* ── Loading state ── */
+  .sticky-atc-bar__btn.is-loading .sticky-atc-bar__btn-text {
+    opacity: 0.6;
+  }
+
+  /* ── Mobile ── */
+  @media (max-width: 768px) {
+    .sticky-atc-bar__inner {
+      height: auto;
+      padding: 12px 16px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .sticky-atc-bar__title {
+      font-size: 14px;
+    }
+
+    .sticky-atc-bar__price {
+      font-size: 16px;
+    }
+
+    .sticky-atc-bar__cta {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .sticky-atc-bar__btn {
+      width: 100%;
+      max-width: 100%;
+      justify-content: center;
+      padding: 13px 24px;
+      font-size: 15px;
+    }
+  }
+</style>
+
+
+<script>
+  (function () {
+    const bar = document.getElementById('sticky-atc-bar');
+    const btn = document.getElementById('sticky-atc-btn');
+
+    if (!bar || !btn) return;
+
+    /* ── Helpers de precio (formato CLP) ── */
+    function parsePriceCLP(str) {
+      return parseInt(String(str || '').replace(/[^\d]/g, ''), 10) || 0;
+    }
+
+    function formatCLP(amount) {
+      return '$' + amount.toLocaleString('es-CL');
+    }
+
+    /* ── Sincronizar precios desde el bundle seleccionado ── */
+    function updatePricesFromBundle() {
+      /* CM 2026-10: la opción elegida fuera del bloque de suscripción */
+      const selectedBar = Array.from(document.querySelectorAll('.kaching-bundles__bar--selected')).find(b => !b.closest('.kaching-bundles__subscriptions-wrapper'));
+      if (!selectedBar) return;
+
+      /* CM 2026-10: Kaching ya no trae data-a11y-label; se lee .kaching-bundles__bar-price */
+      const priceEl   = selectedBar.querySelector('[data-a11y-label="system.price"], .kaching-bundles__bar-price');
+      const compareEl = selectedBar.querySelector('[data-a11y-label="system.original_price"]');
+      if (!priceEl) return;
+
+      const priceText   = priceEl.textContent.trim();
+      const compareText = compareEl?.textContent.trim();
+      const savings     = parsePriceCLP(compareText) - parsePriceCLP(priceText);
+
+      const stickyPrice   = bar.querySelector('.sticky-atc-bar__price');
+      const stickyCompare = bar.querySelector('.sticky-atc-bar__compare');
+      const stickyBadge   = bar.querySelector('.sticky-atc-bar__badge');
+
+      if (stickyPrice)   stickyPrice.textContent = priceText;
+      if (stickyCompare) {
+        stickyCompare.textContent = compareText || '';
+        stickyCompare.style.display = compareText ? '' : 'none';
+      }
+
+      if (stickyBadge)   { stickyBadge.textContent = ''; stickyBadge.style.display = savings > 0 ? '' : 'none'; }
+
+      console.log('[sticky-atc] ✅ Precios actualizados:', { priceText, compareText, savings });
+    }
+
+    /* ── Esperar a que Kaching renderice y luego observar ── */
+    function initBundleObserver() {
+      const bundlesContainer = document.querySelector('.kaching-bundles__bars');
+
+      if (!bundlesContainer) {
+        console.warn('[sticky-atc] ⏳ Kaching aún no renderizó, reintentando...');
+        return false;
+      }
+
+      console.log('[sticky-atc] ✅ bundlesContainer encontrado');
+      updatePricesFromBundle();
+
+      new MutationObserver((mutations) => {
+        const relevantChange = mutations.some(m =>
+          m.type === 'attributes' &&
+          m.attributeName === 'class' &&
+          m.target.classList.contains('kaching-bundles__bar')
+        );
+        if (relevantChange) {
+          console.log('[sticky-atc] 🔄 Bundle cambió');
+          updatePricesFromBundle();
+        }
+      }).observe(bundlesContainer, { attributes: true, attributeFilter: ['class'], subtree: true });
+
+      /* CM 2026-10: también al cambiar el precio sin cambiar de opción (suscripción) */
+      let cmPriceQueued = false;
+      new MutationObserver(() => {
+        if (cmPriceQueued) return;
+        cmPriceQueued = true;
+        requestAnimationFrame(() => { cmPriceQueued = false; updatePricesFromBundle(); });
+      }).observe(bundlesContainer, { characterData: true, childList: true, subtree: true });
+
+      return true;
+    }
+
+    /* Intenta hasta 20 veces con 200ms de intervalo (4 segundos total) */
+    let attempts = 0;
+    const bundleInterval = setInterval(() => {
+      attempts++;
+      if (initBundleObserver() || attempts >= 20) {
+        if (attempts >= 20) console.error('[sticky-atc] ❌ Kaching no apareció después de 4s');
+        clearInterval(bundleInterval);
+      }
+    }, 200);
+
+    /* ── Estado centralizado de visibilidad ── */
+    let isPastMainBtn   = false;
+    let isFooterVisible = false;
+
+    function updateVisibility() {
+      bar.classList.toggle('is-visible', isPastMainBtn && !isFooterVisible);
+    }
+
+    /* ── Observer 1: .shop-add-to-cart-wrapper ── */
+    const mainBtn = document.querySelector('.shop-add-to-cart-wrapper');
+
+    if (mainBtn) {
+      new IntersectionObserver(([entry]) => {
+        isPastMainBtn = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+        updateVisibility();
+      }, { threshold: 0 }).observe(mainBtn);
+    }
+
+    /* ── Observer 2: footer ── */
+    const footer = document.querySelector('.footer-main');
+
+    if (footer) {
+      new IntersectionObserver(([entry]) => {
+        isFooterVisible = entry.isIntersecting;
+        updateVisibility();
+      }, { threshold: 0.01 }).observe(footer);
+    }
+
+    /* ── Actualizar variant al cambiar opciones ── */
+    document.addEventListener('variant:change', (e) => {
+      const variant = e.detail?.variant;
+      if (!variant) return;
+      btn.dataset.variantId = variant.id;
+      btn.disabled = !variant.available;
+      const label = btn.querySelector('.sticky-atc-bar__btn-text');
+      if (label) label.textContent = variant.available ? 'QUIERO MI 1+1 GRATIS' : 'Agotado';
+    });
+
+    /* ── Click → simular click en botón nativo ── */
+    btn.addEventListener('click', () => {
+      const nativeBtn = document.querySelector('button.shop-add-to-cart-button.product-form__submit');
+      if (nativeBtn && !nativeBtn.disabled) nativeBtn.click();
+    });
+
+  })();
+</script>
+{% render 'cm-sticky-extras' %}

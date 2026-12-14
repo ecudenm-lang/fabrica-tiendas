@@ -1,0 +1,229 @@
+{
+ "data": {
+  "type": "flow",
+  "id": "KLV061",
+  "attributes": {
+   "name": "Carrito Abandonado CL (ES) - Marca4",
+   "status": "live",
+   "archived": false,
+   "created": "2026-09-05T14:16:04+00:00",
+   "updated": "2026-09-09T16:36:13+00:00",
+   "trigger_type": "Metric",
+   "definition": {
+    "triggers": [
+     {
+      "type": "metric",
+      "id": "KLV070",
+      "trigger_filter": null
+     }
+    ],
+    "profile_filter": {
+     "condition_groups": [
+      {
+       "conditions": [
+        {
+         "type": "profile-metric",
+         "metric_id": "KLV051",
+         "measurement": "count",
+         "measurement_filter": {
+          "type": "numeric",
+          "operator": "equals",
+          "value": 0
+         },
+         "timeframe_filter": {
+          "type": "date",
+          "operator": "flow-start"
+         },
+         "metric_filters": null
+        }
+       ]
+      }
+     ]
+    },
+    "actions": [
+     {
+      "id": "116529284",
+      "type": "time-delay",
+      "data": {
+       "unit": "minutes",
+       "value": 5,
+       "secondary_value": null,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529285"
+      }
+     },
+     {
+      "id": "116529285",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "{{ first_name|default:'Hey👋🏼' }} ¡Tu pedido está listo! 🚀",
+        "preview_text": "¿La dirección de entrega es correcta?",
+        "template_id": "KLV057",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "(Test Time Delay) Abandoned Cart Ignited: Email 1",
+        "id": "KLV033"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529286"
+      }
+     },
+     {
+      "id": "116529286",
+      "type": "time-delay",
+      "data": {
+       "unit": "hours",
+       "value": 3,
+       "secondary_value": 0,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529287"
+      }
+     },
+     {
+      "id": "116529287",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "Te lo reservamos",
+        "preview_text": "Tu Marca4 sigue guardado · envío gratis a todo Chile",
+        "template_id": "KLV013",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "(Test Time Delay) Abandoned Cart Ignited: Email 2",
+        "id": "KLV004"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529288"
+      }
+     },
+     {
+      "id": "116529288",
+      "type": "time-delay",
+      "data": {
+       "unit": "hours",
+       "value": 6,
+       "secondary_value": 0,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529289"
+      }
+     },
+     {
+      "id": "116529289",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "{{ first_name|default:'¡Psst!' }} ¡Aquí tienes un regalo! 🎁",
+        "preview_text": "Un 10% para terminar tu pedido hoy",
+        "template_id": "KLV069",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Abandoned Cart Ignited: Email 3",
+        "id": "KLV059"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": "116529290"
+      }
+     },
+     {
+      "id": "116529290",
+      "type": "time-delay",
+      "data": {
+       "unit": "hours",
+       "value": 23,
+       "secondary_value": 0,
+       "timezone": "profile"
+      },
+      "links": {
+       "next": "116529291"
+      }
+     },
+     {
+      "id": "116529291",
+      "type": "send-email",
+      "data": {
+       "message": {
+        "from_email": "correo@ejemplo.com",
+        "from_label": "Marca4",
+        "reply_to_email": "correo@ejemplo.com",
+        "cc_email": null,
+        "bcc_email": null,
+        "subject_line": "Últimas horas ⏰",
+        "preview_text": "Si no finalizas hoy, tu pedido no podrá guardarse.",
+        "template_id": "KLV045",
+        "smart_sending_enabled": false,
+        "transactional": false,
+        "add_tracking_params": false,
+        "custom_tracking_params": null,
+        "additional_filters": null,
+        "name": "Abandoned Cart Ignited: Email 4",
+        "id": "KLV029"
+       },
+       "status": "live"
+      },
+      "links": {
+       "next": null
+      }
+     }
+    ],
+    "entry_action_id": "116529284"
+   }
+  },
+  "relationships": {
+   "flow-actions": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/KLV061/relationships/flow-actions/",
+     "related": "https://a.klaviyo.com/api/flows/KLV061/flow-actions/"
+    }
+   },
+   "tags": {
+    "links": {
+     "self": "https://a.klaviyo.com/api/flows/KLV061/relationships/tags/",
+     "related": "https://a.klaviyo.com/api/flows/KLV061/tags/"
+    }
+   }
+  },
+  "links": {
+   "self": "https://a.klaviyo.com/api/flows/KLV061/"
+  }
+ },
+ "links": {
+  "self": "https://a.klaviyo.com/api/flows/KLV061/?additional-fields[flow]=definition"
+ }
+}

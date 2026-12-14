@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ola 1 · Keyframes</title>
+<style>
+/* VOICE work: hoja de revisión antes de gastar en animación
+   IDEA el contacto de rodaje: cuadros en fila como un story board, ganchos marcados
+   PICTURE la grilla de keyframes de cada batch
+   COLOUR blanco, tinta casi negra, acero como campo, naranja fuego para ganchos
+   TYPE Space Grotesk títulos + Inter texto
+   LAYOUT título y pedido arriba, voces en banda de acero, luego un storyboard por batch */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1316);--ink:light-dark(#11161a,#e8edf0);--mut:light-dark(#5b6670,#9aa6ae);--acero:light-dark(#e6ebee,#1b2328);--linea:light-dark(#d3dade,#2c363c);--fuego:light-dark(#e2580b,#ff8a3d);--gancho:light-dark(#fff3ea,#2a1c12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,tienda-xx,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(30px,4.4vw,46px)}
+h2{font-size:clamp(22px,2.6vw,30px)}
+h3{font-size:19px}
+.band{padding-block:clamp(24px,3.5vw,44px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.lead{font-size:17px;max-width:66ch;margin:12px 0 0}
+.pide{margin-top:16px;padding:14px 16px;border-left:4px solid var(--fuego);background:var(--gancho);max-width:80ch}
+.pide b{display:block;margin-bottom:4px}
+nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-weight:600}
+nav a{color:var(--ink)}
+.voces{background:var(--acero)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px;margin-top:14px}
+.voz{background:var(--bg);border:1px solid var(--linea);border-radius:8px;padding:14px}
+.voz .lin{color:var(--mut);font-size:14px;margin:4px 0 10px}
+.ops{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.op b{display:block;font-size:14px;margin-bottom:3px}
+audio{width:100%;height:36px}
+section{margin-top:26px}
+.meta{font-weight:600;font-size:14px;margin:4px 0 12px;color:var(--mut)}
+.kfs{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+figure{margin:0;border-radius:8px;overflow:hidden;border:1px solid var(--linea);background:var(--bg)}
+figure.gancho{border-color:var(--fuego);background:var(--gancho)}
+figure img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+.falta{aspect-ratio:9/16;display:grid;place-items:center;color:var(--mut)}
+figcaption{padding:8px 9px 10px;font-size:13px}
+figcaption b{font-family:"Space Grotesk",Inter,sans-serif;font-size:15px}
+.tipo{color:var(--mut);margin-left:4px}
+.lin{display:block;margin-top:4px}
+.sup{display:block;margin-top:5px;font-weight:700;color:var(--fuego);font-size:12px}
+@media(max-width:600px){.kfs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="band">
+ <h1>{{OLA}}: keyframes de todos los batches y voces para elegir</h1>
+ <p class="lead">{{NKF}} keyframes, uno por toma, hechos con las fichas aprobadas. Las tarjetas con borde naranja son los ganchos. Los textos en pantalla los pone el montaje, no la imagen.</p>
+ <div class="pide"><b>Qué necesito de ti</b>1) La voz de cada personaje: el número de la que te guste. 2) OK para animar, o qué keyframes rehago. Animar las {{SEG}} s cuesta ≈ {{ANIM}} en Grok, hasta {{ANIM30}} si hay que rehacer tomas.</div>
+ <nav><a href="#voces">Voces</a>{{NAV}}</nav>
+</div>
+<div class="band voces" id="voces">
+ <h2>Voces: cada personaje dice su línea con varias voces de tu cuenta</h2>
+ <div class="vgrid">{{VOCES}}</div>
+</div>
+<div class="band">{{SECCIONES}}</div>
+</body>
+</html>

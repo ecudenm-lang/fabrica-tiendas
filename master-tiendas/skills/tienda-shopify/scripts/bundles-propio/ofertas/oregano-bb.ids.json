@@ -1,0 +1,28 @@
+{
+ "product_id": "gid://shopify/Product/1234567890",
+ "variante_base": "gid://shopify/ProductVariant/1234567890",
+ "variantes": {
+  "2": "gid://shopify/ProductVariant/1234567890",
+  "3": "gid://shopify/ProductVariant/1234567890",
+  "5": "gid://shopify/ProductVariant/1234567890"
+ },
+ "descuentos": {
+  "pack_2": "gid://shopify/DiscountAutomaticNode/1234567890",
+  "pack_3": "gid://shopify/DiscountAutomaticNode/1234567890",
+  "pack_5": "gid://shopify/DiscountAutomaticNode/1234567890"
+ },
+ "descuentos_borrados": {
+  "regalo_recetario": "gid://shopify/DiscountAutomaticNode/1234567890",
+  "regalo_giftcard": "gid://shopify/DiscountAutomaticNode/1234567890"
+ },
+ "regalos": {
+  "recetario": {
+   "product_id": "gid://shopify/Product/1234567890",
+   "variante_id": "gid://shopify/ProductVariant/1234567890"
+  },
+  "giftcard": {
+   "product_id": "gid://shopify/Product/1234567890",
+   "variante_id": "gid://shopify/ProductVariant/1234567890"
+  }
+ }
+}

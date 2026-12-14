@@ -1,0 +1,58 @@
+api_version = "2026-07"
+
+[[extensions]]
+name = "Marca2 · Envío prioritario"
+handle = "vt-seguro"
+type = "ui_extension"
+uid = "a61413b3-5ff1-2dfb-3aef-d28dff4621af49aabf21"
+
+[[extensions.targeting]]
+module = "./src/Checkout.tsx"
+target = "purchase.checkout.block.render"
+
+[extensions.capabilities]
+api_access = true
+
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "variante"
+type = "variant_reference"
+name = "Producto «Envío prioritario»"
+description = "La variante que se agrega al marcar la casilla."
+
+[[extensions.settings.fields]]
+key = "marcado"
+type = "boolean"
+name = "Viene marcado por defecto"
+description = "Si se activa, se agrega solo la primera vez (si la persona lo desmarca, no vuelve)."
+
+[[extensions.settings.fields]]
+key = "encabezado"
+type = "single_line_text_field"
+name = "Encabezado"
+description = "Por defecto: «¡Sí, quiero asegurar mi pedido!»."
+
+[[extensions.settings.fields]]
+key = "titulo"
+type = "single_line_text_field"
+name = "Título"
+description = "Por defecto: «Envío prioritario»."
+
+[[extensions.settings.fields]]
+key = "linea_precio"
+type = "single_line_text_field"
+name = "Línea del precio"
+description = "Usa {precio} donde va el valor. Por defecto: «Reserva tu lugar en la fila por {precio}»."
+
+[[extensions.settings.fields]]
+key = "icono"
+type = "single_line_text_field"
+name = "Ícono (URL)"
+description = "Por defecto: caja verde con líneas de velocidad."
+
+[[extensions.settings.fields]]
+key = "descripcion"
+type = "multi_line_text_field"
+name = "Descripción"
+description = "Qué gana la persona. Por defecto: frascos apartados aunque se agote el stock + se prepara antes que el resto."
+

@@ -1,0 +1,282 @@
+[
+ {
+  "id": 12345678901234,
+  "handle": "aceite-de-oregano",
+  "url": "/products/aceite-de-oregano",
+  "availableForSale": true,
+  "title": "Marca1® Aceite de Orégano + Comino Negro",
+  "image": "//www.marca1world.com/cdn/shop/files/ore-ajotpl-1.jpg?height=200&v=1796264109",
+  "collectionIds": [],
+  "options": [
+   {
+    "defaultName": "Title",
+    "name": "Title",
+    "position": 1,
+    "optionValues": [
+     {
+      "id": 12345678901234,
+      "defaultName": "Default Title",
+      "name": "Default Title",
+      "swatch": {
+       "color": null,
+       "image": null
+      }
+     }
+    ]
+   }
+  ],
+  "selectedVariantId": 12345678901234,
+  "variants": [
+   {
+    "id": 12345678901234,
+    "availableForSale": true,
+    "price": 75900,
+    "compareAtPrice": 113900,
+    "options": [
+     "Default Title"
+    ],
+    "imageId": null,
+    "featuredMediaId": null,
+    "image": null,
+    "inventoryManagement": null,
+    "inventoryPolicy": "continue",
+    "inventoryQuantity": -4,
+    "unitPriceMeasurement": null,
+    "sellingPlans": []
+   }
+  ],
+  "requiresSellingPlan": false,
+  "sellingPlans": [],
+  "isNativeBundle": null,
+  "metafields": {
+   "text": null,
+   "text2": null,
+   "text3": null,
+   "text4": null
+  }
+ },
+ {
+  "id": 12345678901234,
+  "handle": "envio-gratis",
+  "url": "/products/envio-gratis",
+  "availableForSale": true,
+  "title": "Envío Gratis",
+  "image": "//www.marca1world.com/cdn/shop/files/producto_envio_gratis.png?height=200&v=1794249284",
+  "collectionIds": [],
+  "options": [
+   {
+    "defaultName": "Title",
+    "name": "Title",
+    "position": 1,
+    "optionValues": [
+     {
+      "id": 12345678901234,
+      "defaultName": "Default Title",
+      "name": "Default Title",
+      "swatch": {
+       "color": null,
+       "image": null
+      }
+     }
+    ]
+   }
+  ],
+  "selectedVariantId": 12345678901234,
+  "variants": [
+   {
+    "id": 12345678901234,
+    "availableForSale": true,
+    "price": 0,
+    "compareAtPrice": null,
+    "options": [
+     "Default Title"
+    ],
+    "imageId": null,
+    "featuredMediaId": null,
+    "image": null,
+    "inventoryManagement": null,
+    "inventoryPolicy": "deny",
+    "inventoryQuantity": -688,
+    "unitPriceMeasurement": null,
+    "sellingPlans": []
+   }
+  ],
+  "requiresSellingPlan": false,
+  "sellingPlans": [],
+  "isNativeBundle": null,
+  "metafields": {
+   "text": null,
+   "text2": null,
+   "text3": null,
+   "text4": null
+  }
+ },
+ {
+  "id": 12345678901234,
+  "handle": "recetario-30-comidas-para-desinflar-la-panza",
+  "url": "/products/recetario-30-comidas-para-desinflar-la-panza",
+  "availableForSale": true,
+  "title": "Recetario: 30 comidas para desinflar la panza",
+  "image": "//www.marca1world.com/cdn/shop/files/producto_recetario_panza.png?height=200&v=1796260124",
+  "collectionIds": [],
+  "options": [
+   {
+    "defaultName": "Title",
+    "name": "Title",
+    "position": 1,
+    "optionValues": [
+     {
+      "id": 12345678901234,
+      "defaultName": "Default Title",
+      "name": "Default Title",
+      "swatch": {
+       "color": null,
+       "image": null
+      }
+     }
+    ]
+   }
+  ],
+  "selectedVariantId": 12345678901234,
+  "variants": [
+   {
+    "id": 12345678901234,
+    "availableForSale": true,
+    "price": 18600,
+    "compareAtPrice": null,
+    "options": [
+     "Default Title"
+    ],
+    "imageId": null,
+    "featuredMediaId": null,
+    "image": null,
+    "inventoryManagement": null,
+    "inventoryPolicy": "deny",
+    "inventoryQuantity": -2,
+    "unitPriceMeasurement": null,
+    "sellingPlans": []
+   }
+  ],
+  "requiresSellingPlan": false,
+  "sellingPlans": [],
+  "isNativeBundle": null,
+  "metafields": {
+   "text": null,
+   "text2": null,
+   "text3": null,
+   "text4": null
+  }
+ },
+ {
+  "id": 12345678901234,
+  "handle": "pastillero",
+  "url": "/products/pastillero",
+  "availableForSale": true,
+  "title": "Pastillero Semanal Marca1",
+  "image": "//www.marca1world.com/cdn/shop/files/PASILLERO2.png?height=200&v=1792861248",
+  "collectionIds": [],
+  "options": [
+   {
+    "defaultName": "Title",
+    "name": "Title",
+    "position": 1,
+    "optionValues": [
+     {
+      "id": 12345678901234,
+      "defaultName": "Default Title",
+      "name": "Default Title",
+      "swatch": {
+       "color": null,
+       "image": null
+      }
+     }
+    ]
+   }
+  ],
+  "selectedVariantId": 12345678901234,
+  "variants": [
+   {
+    "id": 12345678901234,
+    "availableForSale": true,
+    "price": 0,
+    "compareAtPrice": null,
+    "options": [
+     "Default Title"
+    ],
+    "imageId": null,
+    "featuredMediaId": null,
+    "image": null,
+    "inventoryManagement": null,
+    "inventoryPolicy": "deny",
+    "inventoryQuantity": -547,
+    "unitPriceMeasurement": null,
+    "sellingPlans": []
+   }
+  ],
+  "requiresSellingPlan": false,
+  "sellingPlans": [],
+  "isNativeBundle": null,
+  "metafields": {
+   "text": null,
+   "text2": null,
+   "text3": null,
+   "text4": null
+  }
+ },
+ {
+  "id": 1234567890123,
+  "handle": "20-giftcard",
+  "url": "/products/20-giftcard",
+  "availableForSale": true,
+  "title": "$20 GIFTCARD",
+  "image": "//www.marca1world.com/cdn/shop/files/giftcard.webp?height=200&v=1777405320",
+  "collectionIds": [],
+  "options": [
+   {
+    "defaultName": "Title",
+    "name": "Title",
+    "position": 1,
+    "optionValues": [
+     {
+      "id": 1234567890123,
+      "defaultName": "Default Title",
+      "name": "Default Title",
+      "swatch": {
+       "color": null,
+       "image": null
+      }
+     }
+    ]
+   }
+  ],
+  "selectedVariantId": 12345678901234,
+  "variants": [
+   {
+    "id": 12345678901234,
+    "availableForSale": true,
+    "price": 37900,
+    "compareAtPrice": null,
+    "options": [
+     "Default Title"
+    ],
+    "imageId": null,
+    "featuredMediaId": null,
+    "image": null,
+    "inventoryManagement": null,
+    "inventoryPolicy": "deny",
+    "inventoryQuantity": -603,
+    "unitPriceMeasurement": null,
+    "sellingPlans": []
+   }
+  ],
+  "requiresSellingPlan": false,
+  "sellingPlans": [],
+  "isNativeBundle": null,
+  "metafields": {
+   "text": null,
+   "text2": null,
+   "text3": null,
+   "text4": null
+  }
+ }
+]

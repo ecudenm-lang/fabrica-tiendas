@@ -1,0 +1,30 @@
+{
+  "marca": "Aure",
+  "dominio": "https://www.tutienda.com",
+  "moneda": "USD",
+  "zona": "America/Santiago",
+  "cuenta_meta": "123456789012345",
+  "nombre_cuenta": "Aure",
+  "fecha_inicio": "2026-10-01",
+  "excluir_campanas": "",
+  "productos": [
+    { "k": "Principal", "label": "Producto principal", "patron": "", "principal": true, "margen_bruto": null, "roas_objetivo": 2.0 }
+  ],
+  "evolve": {
+    "tramo_ad_spend": "0-100k",
+    "umbral_spend_winner_pct": 0.65,
+    "crecimiento_breakthrough_pct": 0.20,
+    "dias_ramp": 3,
+    "dias_etiqueta": 7,
+    "gasto_minimo_significativo_pct": 0.10,
+    "kill_d3_multiplo": 3
+  },
+  "supabase": {
+    "ref": "PEGA-AQUI-EL-REF-DEL-PROYECTO",
+    "anon_key": "PEGA-AQUI-LA-CLAVE-ANON"
+  },
+  "clave_web": "CAMBIA-ESTA-CLAVE",
+  "color": "#111827",
+  "logo_png": "",
+  "token_vence": ""
+}

@@ -1,0 +1,45 @@
+{
+  "_nota": "Plan de scripts/meta/lanza_videos.py (hoy lee `_PLAN_VIDEOS.json`). Los videos van en videos/<video>.mp4 junto al lanzador. Un adset por batch; dentro solo cambia el video. Aquí va la historia de cada tanda (pedido del usuario, tarjeta, decisiones de página/destino/CBO).",
+  "_cbo": {
+    "PRINCIPAL": "<id One-CBO · meta.campanas.one_cbo>",
+    "HOMBRES": "<id CBO hombres>",
+    "RT": "<id CBO RT · meta.campanas.rt>"
+  },
+  "_landings": {
+    "PDP": "https://<dominio>/products/<handle>",
+    "ADV": "https://<dominio>/pages/<advertorial>"
+  },
+  "_clickup": {
+    "243": "<task_id madre del BATCH #243>"
+  },
+  "adsets": [
+    {
+      "clave": "B243",
+      "batch": 243,
+      "fecha": "05/11",
+      "start": "2026-11-05T06:00:00-0300",
+      "cta": "SHOP_NOW",
+      "cbo": "PRINCIPAL",
+      "landing": "PDP",
+      "generos": [2],
+      "pagina": "CAMINO",
+      "adset": "DD/MM - Batch#243 - Problem → Solution Aware | <ángulo> (<formato>)",
+      "descripcion": "<opcional: link_description>",
+      "bodies": [
+        "<texto 1>",
+        "<texto 2>"
+      ],
+      "titles": [
+        "<título 1>",
+        "<título 2>"
+      ],
+      "ads": [
+        {
+          "nombre": "Vid1 - Problem → Solution Aware",
+          "video": "B243",
+          "archivo": "<NOMBRE DEL ARCHIVO EN DRIVE>.mp4"
+        }
+      ]
+    }
+  ]
+}

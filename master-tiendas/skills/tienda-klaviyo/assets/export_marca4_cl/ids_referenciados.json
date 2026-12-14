@@ -1,0 +1,32 @@
+[
+ {
+  "tipo": "metric",
+  "id": "KLV051",
+  "nombre": "Placed Order",
+  "integracion": "Shopify"
+ },
+ {
+  "tipo": "metric",
+  "id": "KLV009",
+  "nombre": "Opened Email",
+  "integracion": "Klaviyo"
+ },
+ {
+  "tipo": "list",
+  "id": "KLV023",
+  "nombre": "Email List",
+  "integracion": null
+ },
+ {
+  "tipo": "metric",
+  "id": "KLV070",
+  "nombre": "Checkout Started",
+  "integracion": "Shopify"
+ },
+ {
+  "tipo": "metric",
+  "id": "KLV041",
+  "nombre": "Viewed Product",
+  "integracion": "API"
+ }
+]

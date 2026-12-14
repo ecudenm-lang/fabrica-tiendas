@@ -1,0 +1,731 @@
+{
+ "sections": {
+  "sticky_add_to_cart_t3Rgf9": {
+   "type": "sticky-add-to-cart",
+   "name": "Sticky Add to Cart",
+   "settings": {
+    "satc_toggle_variant": false,
+    "select_button_behavior": "scrollup",
+    "button_text": "QUIERO MI PANZA PLANA",
+    "delivery_days": 7,
+    "title_color": "#000000",
+    "title_desktop_font_size": 16,
+    "title_letter_spacing": 0,
+    "rating_text": "Excelente 4.9 | +75.000 Clientes",
+    "use_theme_colors": true,
+    "use_global_button_styling": true,
+    "custom_button_padding_y": 15,
+    "custom_button_font_size": 14,
+    "button_bg_color": "#2bc089",
+    "button_hover_color": "#26a979",
+    "button_text_color": "#ffffff",
+    "star_color": "#f1c40f",
+    "background_color": "#ffffff",
+    "border_radius": 6,
+    "transparent_background": false,
+    "z_index": 9900,
+    "rating_text_color": "#333333",
+    "rating_text_font_weight": "var(--font-weight-regular)",
+    "rating_text_desktop_font_size": 14,
+    "rating_text_letter_spacing": 0,
+    "delivery_text_color": "#333333",
+    "delivery_text_font_weight": "var(--font-weight-regular)",
+    "delivery_text_desktop_font_size": 14,
+    "delivery_text_mobile_font_size": 11,
+    "delivery_text_letter_spacing": 0,
+    "delivery_date_display_format": "weekday_month_day",
+    "turn_off_delivery_date": false,
+    "delivery_text_prefix": "Recíbelo el"
+   }
+  },
+  "ore3_xv4deg": {
+   "type": "ore3-xv4deg",
+   "settings": {}
+  },
+  "main": {
+   "type": "shop-product-details",
+   "blocks": {
+    "reviews_R4dtXw": {
+     "type": "reviews",
+     "name": "REVIEW",
+     "settings": {
+      "use_theme_colors": false,
+      "star_color": "#f1c40f",
+      "empty_star_color": "#e0e0e0",
+      "star_spacing": -5,
+      "rating_text_content": "<p>Calificación 4.9<strong> \"Excelente\" | </strong><span style=\"text-decoration:underline\">+75.000 Clientes</span><br/></p>",
+      "rating_text_color": "#121212",
+      "satisfaction_text": "",
+      "satisfaction_text_color": "#ffffff",
+      "satisfaction_bg_color": "#1e3a2e",
+      "rating_text_size": 12,
+      "rating_text_size_mobile": 11,
+      "satisfaction_text_size": 13,
+      "satisfaction_text_size_mobile": 10,
+      "margin_top": 0,
+      "margin_bottom": -5,
+      "element_gap": 4
+     }
+    },
+    "title": {
+     "type": "title",
+     "name": "TITULO PRODUCTO",
+     "settings": {
+      "use_custom_title": true,
+      "custom_title": "Marca1 Aceite de Orégano + Comino Negro. Desinfla tu panza y baja de talla sin dieta",
+      "font_size": 24,
+      "margin_top": 3,
+      "margin_bottom": 0,
+      "title_color": "#12211c",
+      "line_height": 1
+     }
+    },
+    "price": {
+     "type": "price",
+     "settings": {
+      "price_color": "#1e3a2e",
+      "compare_price_color": "#c2c2c2",
+      "sale_badge_bg_color": "#eefdf7",
+      "sale_badge_text_color": "#2bc089",
+      "save_badge_enable_border": false,
+      "save_badge_border_color": "#000000",
+      "save_badge_border_width": 1,
+      "save_badge_border_style": "solid",
+      "price_font_size": 28,
+      "compare_price_font_size": 21,
+      "save_badge_font_size": 12,
+      "price_font_weight": "600",
+      "price_margin_top": -1,
+      "price_margin_bottom": 0,
+      "show_save_icon": true,
+      "save_icon_size_ratio": 0.9,
+      "save_icon_position_y": 0,
+      "save_badge_padding_v": 5,
+      "save_badge_padding_h": 6,
+      "custom_save_text": "AHORRA",
+      "save_badge_display_type": "percentage",
+      "custom_save_amount": ""
+     }
+    },
+    "divider_yp8EHi": {
+     "type": "divider",
+     "name": "DIVISOR",
+     "settings": {
+      "color": "#000000",
+      "style": "solid",
+      "thickness": 1,
+      "width": "100%",
+      "max_width": "100%",
+      "alignment": "center",
+      "margin_top": 0,
+      "margin_bottom": 3
+     }
+    },
+    "custom_text_VEHNzL": {
+     "type": "custom_text",
+     "name": "PREGUNTA DOLOR - PROMESA",
+     "settings": {
+      "text": "",
+      "show_description": true,
+      "description": "<p><strong>6.000 mg de aceite de orégano con aceite de comino negro</strong>, en una cápsula blanda que saca lo que traes adentro, desinfla la panza de la noche y ayuda a tu cuerpo a volver a quemar.<span style=\"text-decoration:underline\"> Sin regusto y sin ardor.</span></p>",
+      "description_font_size": 16,
+      "description_spacing": 0,
+      "description_color": "#000000",
+      "description_opacity": 0.9,
+      "show_accent_text": false,
+      "accent_text": "Accent Text",
+      "accent_text_position": "before",
+      "use_accent_gradient": false,
+      "accent_text_gradient": "linear-gradient(135deg, rgba(102, 126, 234, 1), rgba(118, 75, 162, 1) 100%)",
+      "accent_text_color": "#667eea",
+      "accent_text_font_size": 16,
+      "accent_text_font_weight": "semibold",
+      "accent_text_spacing": 8,
+      "show_icon": false,
+      "custom_icon": "<svg width=\"24\" height=\"24\" viewbox=\"0 0 16 16\" xmlns=\"https://www.w3.org/2000/svg\" fill=\"currentColor\" class=\"bi bi-stars\"><path d=\"M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828l.645-1.937zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.734 1.734 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.734 1.734 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.734 1.734 0 0 0 3.407 2.31l.387-1.162zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L10.863.1z\"></path></svg>",
+      "icon_color": "#333333",
+      "icon_size": 20,
+      "icon_spacing": 8,
+      "icon_alignment": "center",
+      "text_align": "left",
+      "font_size": 14,
+      "text_color": "#333333",
+      "margin_top": 0,
+      "margin_bottom": 4,
+      "padding_top": 0,
+      "padding_bottom": 0,
+      "use_container": false,
+      "container_bg_type": "color",
+      "container_bg": "#f9f9fa",
+      "container_bg_gradient": "linear-gradient(180deg, rgba(248, 248, 248, 1), rgba(229, 229, 229, 1) 100%)",
+      "container_padding_top": 30,
+      "container_padding_bottom": 11,
+      "container_padding_h": 14,
+      "border_radius": 2,
+      "show_divider": false,
+      "divider_color": "#e0e0e0",
+      "divider_height": 1,
+      "divider_style": "solid",
+      "divider_spacing": 12
+     }
+    },
+    "benefits_grid_U6wiqL": {
+     "type": "benefits_grid",
+     "settings": {
+      "benefit_1_text": "Panza más plana",
+      "benefit_1_use_image": true,
+      "benefit_1_image": "shopify://shop_images/ore-icon-panza.svg",
+      "benefit_1_use_custom_icon": false,
+      "benefit_1_custom_icon": "",
+      "benefit_2_text": "Baja de talla",
+      "benefit_2_use_image": true,
+      "benefit_2_image": "shopify://shop_images/ore-icon-talla.svg",
+      "benefit_2_use_custom_icon": false,
+      "benefit_2_custom_icon": "",
+      "benefit_3_text": "Menos antojos",
+      "benefit_3_use_image": true,
+      "benefit_3_image": "shopify://shop_images/ore-icon-antojos.svg",
+      "benefit_3_use_custom_icon": false,
+      "benefit_3_custom_icon": "",
+      "benefit_4_text": "Adiós inflamación",
+      "benefit_4_use_image": true,
+      "benefit_4_image": "shopify://shop_images/ore-icon-inflamacion.svg",
+      "benefit_4_use_custom_icon": false,
+      "benefit_4_custom_icon": "",
+      "icon_bg_color": "#ffffff",
+      "enable_icon_circle_stroke": false,
+      "icon_circle_stroke_color": "#53e6b0",
+      "icon_circle_stroke_width": 2,
+      "icon_stroke_color": "#53e6b0",
+      "text_color": "#287d5e",
+      "font_size": 12,
+      "icon_size": 24,
+      "icon_container_size": 36,
+      "grid_gap": 15,
+      "container_margin_top": -16,
+      "container_margin_bottom": -16
+     }
+    },
+    "selling_out_fast_64gtmU": {
+     "type": "selling_out_fast",
+     "disabled": true,
+     "settings": {
+      "show_icon": false,
+      "icon_type": "fire",
+      "custom_icon_svg": "",
+      "icon_size": 18,
+      "icon_color": "#33e2a2",
+      "text_alignment": "center",
+      "main_text": "SELLING OUT FAST",
+      "subtitle_text": "Due to high demand, limited quantities available",
+      "progress_percentage": 93,
+      "progress_text": "SOLD",
+      "enable_multiple_bars": false,
+      "bars_gap": 8,
+      "bar_title_size": 12,
+      "bar1_title": "October 8th",
+      "bar1_percentage": 100,
+      "bar1_status": "SOLD OUT",
+      "bar1_status_color": "#20df99",
+      "bar2_title": "October 25th",
+      "bar2_percentage": 70,
+      "bar2_status": "70% SOLD",
+      "bar2_status_color": "#ff8c00",
+      "bar3_title": "November 11th",
+      "bar3_percentage": 0,
+      "bar3_status": "0% sold",
+      "bar3_status_color": "#666666",
+      "background_color": "#f8f8f8",
+      "text_color": "#000000",
+      "progress_bar_color": "#000000",
+      "progress_bar_gradient": false,
+      "progress_bar_gradient_start": "#000000",
+      "progress_bar_gradient_end": "#333333",
+      "progress_background_color": "#e0e0e0",
+      "progress_bar_height": 20,
+      "show_progress_border": false,
+      "progress_border_width": 2,
+      "progress_border_color": "#000000",
+      "show_block_border": false,
+      "block_border_width": 2,
+      "block_border_color": "#000000",
+      "block_border_radius": 8,
+      "show_background": true,
+      "progress_text_overlay": false,
+      "border_radius": 8,
+      "main_text_size": 14,
+      "subtitle_text_size": 11,
+      "progress_text_size": 11,
+      "overlay_text_size": 11,
+      "overlay_text_color": "#ffffff",
+      "overlay_text_weight": "semibold",
+      "margin_top": 15,
+      "margin_bottom": 15,
+      "padding": 12
+     }
+    },
+    "shipping_notice_WqbthK": {
+     "type": "shipping_notice",
+     "disabled": true,
+     "settings": {
+      "notice_text_before": "Listo para enviar, recibelo el",
+      "notice_text_after": "",
+      "days_ahead": 2,
+      "show_suffix": true,
+      "custom_shipping_text": "#333333",
+      "custom_date_color": "#333333",
+      "custom_highlight_color_off_theme": "#4caf50",
+      "custom_bg_color_off_theme": "#ffffff",
+      "highlight_color": "#4caf50",
+      "dot_color": "#4caf50",
+      "bg_color": "#ffffff",
+      "enable_border": false,
+      "border_color": "#e5e5e5",
+      "border_width": 1,
+      "border_style": "solid",
+      "font_size": 12,
+      "container_margin_top": 5,
+      "container_margin_bottom": 0,
+      "enable_animation": true,
+      "suffix_text": ".",
+      "text_alignment": "center"
+     }
+    },
+    "custom_liquid_gKQFQY": {
+     "type": "custom_liquid",
+     "settings": {
+      "custom_liquid": "<div style=\"width:100%;max-width:560px;margin:16px auto 0 auto;padding:0 12px;box-sizing:border-box;\">\n  <div style=\"display:flex;align-items:center;gap:16px;background:#ffffff;border-radius:14px;padding:16px 22px;box-shadow:0 1px 2px rgba(70,15,15,0.04),0 4px 14px rgba(70,15,15,0.10);box-sizing:border-box;\">\n    <div style=\"flex:1;height:16px;background:#f3f3f3;border-radius:999px;position:relative;box-shadow:inset 0 1px 2px rgba(70,15,15,0.10);overflow:hidden;\">\n      <div style=\"display:block;width:93%;height:100%;border-radius:999px;background:linear-gradient(90deg, #ef5350 0%, #d32f2f 50%, #b71c1c 100%);box-shadow:rgba(239,83,80,0.7) 0px 0px 8px, rgba(211,47,47,0.5) 0px 0px 16px, rgba(255,200,200,0.5) 0px 0px 8px inset;position:relative;overflow:hidden;\">\n        <span style=\"position:absolute;top:0;left:0;width:30%;height:100%;background:linear-gradient(90deg,transparent 0%,rgba(255,255,255,0.55) 50%,transparent 100%);animation:soomiStreak 3s ease-in-out infinite;pointer-events:none;\"></span>\n      </div>\n    </div>\n    <span style=\"font-family:'Open Sans',sans-serif;font-size:17px;font-weight:700;color:#d32f2f;letter-spacing:0.2px;white-space:nowrap;flex-shrink:0;\">93% Vendido</span>\n  </div>\n</div>\n\n<style>\n  @keyframes soomiStreak {\n    0%   { transform: translateX(-100%); }\n    50%  { transform: translateX(350%); }\n    100% { transform: translateX(350%); }\n  }\n</style>"
+     }
+    },
+    "add_to_cart_Kr8rKx": {
+     "type": "add_to_cart",
+     "settings": {
+      "use_theme_colors": true,
+      "use_global_button_styling": false,
+      "show_fast_payment": false,
+      "button_behavior": "add_to_cart",
+      "button_text_override": "SÍ, QUIERO DESINFLAR MI PANZA",
+      "show_price_in_button": false,
+      "button_icon": "cart",
+      "custom_icon": "",
+      "icon_size": 20,
+      "button_border_color": "#2bc089",
+      "buy_box_button_bg_color": "#2bc089",
+      "button_text_color": "#ffffff",
+      "buy_box_button_hover_color": "#26a979",
+      "price_color": "#ffffff",
+      "custom_button_padding_y": 6,
+      "custom_button_font_size": 14,
+      "card_border_radius": 10
+     }
+    },
+    "custom_liquid_CxXM4t": {
+     "type": "custom_liquid",
+     "settings": {
+      "custom_liquid": "<div class=\"replica-warning\" style=\"\n          background-color: #287d5e !important;\n          color: #ffffff !important;\n          border: 1px dashed #2bc089 !important;\n          border-radius: 8px;\n          padding: 8px;\n          padding-left: 44px;\n          margin-top: 5px;\n          margin-bottom: 5px;\n          width: 100%;\n          position: relative;\n        \">\n        <div class=\"warning-icon\" style=\"\n            background-color: #ffffff !important;\n            color: #287d5e !important;\n            width: 20px;\n            height: 20px;\n            border-radius: 50%;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            font-weight: bold;\n            flex-shrink: 0;\n            font-size: 10px;\n            position: absolute;\n            top: 10px;\n            left: 14px;\n          \">\n          <svg fill=\"#287d5e\" version=\"1.1\" xmlns=\"https://www.w3.org/2000/svg\" xmlns:xlink=\"https://www.w3.org/1999/xlink\" width=\"16px\" height=\"16px\" viewBox=\"0 0 416.979 416.979\">\n            <g>\n              <path d=\"M356.004,61.156c-81.37-81.47-213.377-81.551-294.848-0.182c-81.47,81.371-81.552,213.379-0.181,294.85\n                c81.369,81.47,213.378,81.551,294.849,0.181C437.293,274.636,437.375,142.626,356.004,61.156z M237.6,340.786\n                c0,3.217-2.607,5.822-5.822,5.822h-46.576c-3.215,0-5.822-2.605-5.822-5.822V167.885c0-3.217,2.607-5.822,5.822-5.822h46.576\n                c3.215,0,5.822,2.604,5.822,5.822V340.786z M208.49,137.901c-18.618,0-33.766-15.146-33.766-33.765\n                c0-18.617,15.147-33.766,33.766-33.766c18.619,0,33.766,15.148,33.766,33.766C242.256,122.755,227.107,137.901,208.49,137.901z\"></path>\n            </g>\n          </svg>\n        </div>\n        <div class=\"warning-content\">\n          <div class=\"warning-title\" style=\"font-size: 14px; color: #ffffff !important;\">\n            Garantía de 60 días, sin preguntas.\n          </div>\n          <div class=\"warning-text\" style=\"\n              font-size: 12px;\n              letter-spacing: var(--letter-spacing-body);\n              color: #ffffff !important;\n            \">\n            Pruébalo 60 días. Si no quedas conforme, nos devuelves los envases sin abrir y te reembolsamos todo.\n          </div>\n        </div>\n      </div>"
+     }
+    },
+    "payment_icons_JDygLJ": {
+     "type": "payment_icons",
+     "settings": {
+      "custom_payment_icons": "mastercard, visa, american_express, paypal, shopify_pay, apple_pay, google_pay,shopify_pay",
+      "alignment": "center",
+      "icon_height": 22,
+      "icon_spacing": 6,
+      "margin_top": -3,
+      "margin_bottom": -2
+     }
+    },
+    "guarantee_badges_aiFhMW": {
+     "type": "guarantee_badges",
+     "settings": {
+      "badge_1_show": true,
+      "badge_1_text": "Garantía de 60 Días",
+      "badge_1_icon": "custom",
+      "badge_1_custom_icon": "<svg xmlns=\"https://www.w3.org/2000/svg\" width=\"13\" height=\"15\" viewbox=\"0 0 13 15\" fill=\"none\">\n  <path d=\"M12.4527 1.50452L6.55969 0.0162727C6.47371 -0.00542422 6.38344 -0.00542422 6.29745 0.0162727L0.404473 1.50452C0.16661 1.56452 0 1.77854 0 2.0239V6.3314C0 8.94414 1.31896 11.3367 3.52802 12.7312L6.14236 14.3818C6.22968 14.4369 6.32906 14.4645 6.42844 14.4645C6.52781 14.4645 6.62719 14.4369 6.71451 14.3818L9.32912 12.7312C11.5385 11.3364 12.8571 8.94387 12.8571 6.3314V2.0239C12.8571 1.77854 12.6905 1.56452 12.4527 1.50452ZM9.34975 5.06415L5.95968 8.45422C5.85521 8.55895 5.71806 8.61118 5.58092 8.61118C5.44377 8.61118 5.30663 8.55895 5.20216 8.45422L3.50713 6.75918C3.29793 6.54998 3.29793 6.21087 3.50713 6.00167C3.71606 5.79246 4.05571 5.79246 4.26464 6.00167L5.58092 7.31794L8.59223 4.30663C8.80116 4.09743 9.14081 4.09743 9.34975 4.30663C9.55895 4.51583 9.55895 4.85494 9.34975 5.06415Z\" fill=\"#2bc089\"></path>\n</svg>",
+      "badge_2_show": true,
+      "badge_2_text": "Envío Gratis Incluido",
+      "badge_2_icon": "custom",
+      "badge_2_custom_icon": "<svg xmlns=\"https://www.w3.org/2000/svg\" width=\"16\" height=\"15\" viewbox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 7h11v8H3z\" stroke=\"#2bc089\" stroke-width=\"1.8\" fill=\"none\"></path><path d=\"M14 10h4l3 3v2h-7z\" stroke=\"#2bc089\" stroke-width=\"1.8\" fill=\"none\"></path><circle cx=\"7\" cy=\"17\" r=\"2\" stroke=\"#2bc089\" stroke-width=\"1.8\" fill=\"none\"></circle><circle cx=\"17\" cy=\"17\" r=\"2\" stroke=\"#2bc089\" stroke-width=\"1.8\" fill=\"none\"></circle></svg>",
+      "icon_color": "#ffffff",
+      "text_color": "#000000",
+      "container_margin_top": 0,
+      "container_margin_right": 0,
+      "container_margin_bottom": 0,
+      "container_margin_left": 0,
+      "font_size": 11,
+      "icon_size": 12,
+      "gap": 6,
+      "align_center": true,
+      "mobile_stack": false
+     }
+    },
+    "divider_pHe7BC": {
+     "type": "divider",
+     "settings": {
+      "color": "#e0e0e0",
+      "style": "solid",
+      "thickness": 1,
+      "width": "100%",
+      "max_width": "100%",
+      "alignment": "center",
+      "margin_top": 0,
+      "margin_bottom": 0
+     }
+    },
+    "custom_money_back_YfeApU": {
+     "type": "custom_money_back",
+     "disabled": true,
+     "settings": {
+      "title_text": "Marca1 te ofrece 60 días de prueba sin riesgo.",
+      "description_text": "Tómalo 60 días. Si tu panza no baja, te devolvemos cada centavo. Sin preguntas.",
+      "badge_svg": "",
+      "use_svg_badge": false,
+      "badge_size": 30,
+      "gradient_start_color": "#fef3c7",
+      "gradient_end_color": "#f1c40f",
+      "title_color": "#000000",
+      "text_color": "#000000",
+      "title_font_size": 11,
+      "description_font_size": 11,
+      "border_style": "dotted",
+      "border_color": "#000000",
+      "border_radius": 7,
+      "margin_top": 0,
+      "margin_bottom": 0,
+      "enable_shine": true,
+      "padding_top": 3,
+      "padding_right": 10,
+      "padding_bottom": 3,
+      "padding_left": 10
+     }
+    },
+    "product_faq_33MMg3": {
+     "type": "product_faq",
+     "name": "FAQ PRODUCTO",
+     "settings": {
+      "use_theme_colors": true,
+      "items_limit": 6,
+      "image_size": 30,
+      "image_border_radius": 4,
+      "image_fit": "cover",
+      "text_size": 14,
+      "answer_text_size": 13,
+      "item_padding": 3,
+      "question_padding": 8,
+      "margin_top": 5,
+      "margin_bottom": 5,
+      "border_radius": 10,
+      "border_color": "#e5e5e5",
+      "border_style": "full",
+      "question_color": "#211a28",
+      "question_bg_color": "#ffffff",
+      "answer_color": "#211a28",
+      "answer_bg_color": "#ffffff",
+      "accordion_mode": true,
+      "question_1": "Beneficios del ACEITE DE ORÉGANO",
+      "use_product_description_for_question_1": false,
+      "answer_1": "<p><strong>Marca1 Orégano combina aceite de orégano de alta potencia (6.000 mg, 165 mg de carvacrol) con aceite de comino negro (200 mg) en una cápsula blanda.</strong></p><p>El orégano lleva más de 2.000 años usándose para sacar lo que se queda en el intestino: comida atorada, bacterias y bichos. El comino negro es uno de los botánicos más estudiados: más de 82 ensayos clínicos, y en un meta-análisis bajó el peso, el índice de masa corporal y la cintura.</p><ul><li>Desinfla la panza que te crece durante el día</li><li>Te ayuda a bajar de talla sin hacer dieta</li><li>Calma los antojos de pan y azúcar</li><li>Saca lo que traes adentro: vas al baño todos los días</li><li>Calma la inflamación de tu intestino</li><li>Cápsulas sin sabor y fáciles de tragar</li></ul>",
+      "question_2": "¿Cómo se toma?",
+      "answer_2": "<p><strong>Uso recomendado</strong></p><p>Toma <strong>2 cápsulas blandas al día</strong> con un vaso de agua, de preferencia <strong>junto a una comida</strong>.</p><p>La constancia diaria da los mejores resultados. La mayoría nota cambios entre los 7 y los 14 días.</p>",
+      "question_3": "¿Por qué lo necesitas?",
+      "answer_3": "<p>Si amaneces plana y en la noche pareces de cinco meses, si ya hiciste dietas, gimnasio y tés y la panza no se va, <strong>no te sobra grasa: es lo que traes adentro.</strong></p><p>Comida atorada, bacterias y bichos que te inflan, te roban lo que comes y te piden azúcar, y que ninguna dieta toca. El orégano los saca; el comino negro calma la inflamación y ayuda a tu cuerpo a volver a quemar.</p><p><strong>Dos cápsulas con el desayuno, y tu panza baja.</strong></p>",
+      "question_4": "¿Qué hay exactamente dentro de cada cápsula?",
+      "answer_4": "<p><strong>Aceite de orégano</strong> (Origanum minutiflorum), extracto 20:1: el equivalente a <strong>6.000 mg de orégano fresco</strong> por porción, estandarizado a <strong>165 mg de carvacrol</strong>.</p><p><strong>Aceite de comino negro</strong> (Nigella sativa), 200 mg por porción, con timoquinona de forma natural.</p><p><strong>Lo que no vas a encontrar:</strong> gluten, lácteos, soya, azúcar, aditivos artificiales ni rellenos.</p><p><br/>“Este producto no es un medicamento. No reemplaza tratamientos médicos ni diagnósticos profesionales.”</p>",
+      "question_5": "Prueba sin riesgo por 60 días",
+      "answer_5": "<p>En <strong>Marca1®</strong> te damos <strong>60 días</strong> para probarlo con tranquilidad.</p><p>Si no quedas conforme, nos escribes a correo@ejemplo.com, nos devuelves los envases sin abrir y te reembolsamos el 100% de tu dinero.</p>",
+      "question_6": "",
+      "answer_6": "",
+      "question_7": "",
+      "answer_7": "",
+      "question_8": "",
+      "answer_8": "",
+      "question_9": "",
+      "answer_9": "",
+      "question_10": "",
+      "answer_10": ""
+     }
+    },
+    "customer_review_XcjYbg": {
+     "type": "customer_review",
+     "name": "RESEÑA ",
+     "disabled": true,
+     "settings": {
+      "reviewer_name": "Lupita R., 52 años",
+      "review_text": "\"Tres años de zumba y ensaladas y la panza igual cada noche. En dos meses con Marca1 bajé 5 kilos y dos tallas sin cambiar lo que como.\"",
+      "rating": 5,
+      "background_color_start": "#ffffff",
+      "background_color_end": "#ffffff",
+      "text_color": "#1e3a2e",
+      "border_color": "#1e3a2e",
+      "border_radius": 8,
+      "border_style": "dashed",
+      "show_shadow": true,
+      "star_color": "#1e3a2e",
+      "reviewer_name_size": 16,
+      "review_text_size": 14,
+      "star_size": 15,
+      "avatar_size_desktop": 75,
+      "avatar_size_mobile": 50,
+      "margin_top": 5,
+      "margin_right": 0,
+      "margin_bottom": 15,
+      "margin_left": 0,
+      "verified_icon_color": "#008dff",
+      "review_text_color": "#1e3a2e"
+     }
+    },
+    "kaching_bundles_app_block_ore01": {
+     "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
+     "settings": {
+      "product": "",
+      "manual_deal_block_id": ""
+     }
+    }
+   },
+   "block_order": [
+    "reviews_R4dtXw",
+    "title",
+    "price",
+    "divider_yp8EHi",
+    "custom_text_VEHNzL",
+    "benefits_grid_U6wiqL",
+    "selling_out_fast_64gtmU",
+    "shipping_notice_WqbthK",
+    "custom_liquid_gKQFQY",
+    "kaching_bundles_app_block_ore01",
+    "add_to_cart_Kr8rKx",
+    "custom_liquid_CxXM4t",
+    "payment_icons_JDygLJ",
+    "guarantee_badges_aiFhMW",
+    "divider_pHe7BC",
+    "custom_money_back_YfeApU",
+    "product_faq_33MMg3",
+    "customer_review_XcjYbg"
+   ],
+   "settings": {
+    "use_theme_colors": false,
+    "current_product": "",
+    "section_bg_color": "#ffffff",
+    "blocks_spacing": 4,
+    "text_color": "#333333",
+    "accent_color": "#1e3a2e",
+    "divider_color": "#eeeeee",
+    "show_product_info": true,
+    "show_product_gallery": true,
+    "show_product_variants": true,
+    "thumbnail_border_color": "#eeeeee",
+    "thumbnail_active_border_color": "#1e3a2e",
+    "thumbnails_include_section_padding": false,
+    "dots_color": "#cccccc",
+    "enable_full_width_image": false,
+    "enable_mobile_full_width_image": true,
+    "image_aspect_ratio": "1:1",
+    "hide_thumbnails": false,
+    "dot_size": 8,
+    "dot_color": "#cccccc",
+    "dot_active_color": "#000000",
+    "show_desktop_arrows": false,
+    "desktop_arrow_background": "#ffffff",
+    "desktop_arrow_border": "#e0e0e0",
+    "desktop_arrow_icon": "#000000",
+    "desktop_arrow_hover_background": "#f5f5f5",
+    "desktop_arrow_hover_border": "#d0d0d0",
+    "arrow_border_radius": 50,
+    "arrow_opacity": 90,
+    "desktop_arrow_placement": "overlaid",
+    "show_mobile_arrows": false,
+    "mobile_arrow_placement": "overlaid",
+    "mobile_thumbnails_2x2_grid": false,
+    "hide_thumbnails_mobile": false,
+    "thumbnails_left_column_desktop": false,
+    "main_image_portrait_adaptation": false
+   }
+  },
+  "ore3_pfewht": {
+   "type": "ore3-pfewht",
+   "settings": {}
+  },
+  "ore3_9cji63": {
+   "type": "ore3-9cji63",
+   "settings": {}
+  },
+  "ore3_hkdngf": {
+   "type": "ore3-hkdngf",
+   "settings": {}
+  },
+  "ore3_dedcpx": {
+   "type": "ore3-dedcpx",
+   "settings": {}
+  },
+  "ore3_xaua9b": {
+   "type": "ore3-xaua9b",
+   "settings": {}
+  },
+  "ore3_p9akdz": {
+   "type": "ore3-p9akdz",
+   "settings": {}
+  },
+  "ore3_qlgfww": {
+   "type": "ore3-qlgfww",
+   "settings": {}
+  },
+  "ore3_u7qqxf": {
+   "type": "ore3-u7qqxf",
+   "settings": {}
+  },
+  "ore3_cugery": {
+   "type": "ore3-cugery",
+   "settings": {}
+  },
+  "ore3_yflp44": {
+   "type": "ore3-yflp44",
+   "settings": {}
+  },
+  "ore3_wf8itp": {
+   "type": "ore3-wf8itp",
+   "settings": {}
+  },
+  "ore3_ppfjyn": {
+   "type": "ore3-ppfjyn",
+   "settings": {}
+  },
+  "ore3_xgqwvr": {
+   "type": "ore3-xgqwvr",
+   "settings": {}
+  },
+  "faq_accordion_jH7tny": {
+   "type": "faq-accordion",
+   "blocks": {
+    "faq_KKpwiN": {
+     "type": "faq",
+     "settings": {
+      "question": "¿Sabe o huele a orégano?",
+      "answer": "<p>No. Son cápsulas blandas <strong>sin sabor</strong>: no dejan regusto, no repiten y no arden como las gotas de aceite.</p>"
+     }
+    },
+    "faq_eiGkjr": {
+     "type": "faq",
+     "settings": {
+      "question": "¿Cuándo comenzaré a notar resultados?",
+      "answer": "<p>La primera semana todavía no ves mucho: no lo dejes. <strong>Entre la semana 2 y la 3 la panza deja de crecerte en la tarde</strong>, y para la semana 6 ya es una talla menos y la báscula empieza a bajar.</p>"
+     }
+    },
+    "faq_fzqfbV": {
+     "type": "faq",
+     "settings": {
+      "question": "¿Qué tiene de especial el comino negro?",
+      "answer": "<p>Es uno de los botánicos más estudiados: <strong>más de 82 ensayos clínicos</strong> con más de 5.000 participantes. Su compuesto estrella, la timoquinona, aporta actividad antioxidante.</p>"
+     }
+    },
+    "faq_VYtdGH": {
+     "type": "faq",
+     "settings": {
+      "question": "Tengo el estómago delicado. ¿Puedo tomarlo?",
+      "answer": "<p>Sí. Las cápsulas blandas son suaves y se toman sin reflujo ni ardor. Si tienes una condición médica o tomas medicamentos, consulta a tu médico antes de empezar.</p>"
+     }
+    },
+    "faq_EzCMTq": {
+     "type": "faq",
+     "settings": {
+      "question": "¿Cómo debo tomarlo?",
+      "answer": "<p>Dos cápsulas al día con un vaso de agua, de preferencia con una comida. No cambias nada de tu rutina: solo sumas las cápsulas a tu desayuno.</p>"
+     }
+    },
+    "faq_BB9XFg": {
+     "type": "faq",
+     "settings": {
+      "question": "¿Cómo funciona la garantía de 60 días?",
+      "answer": "<p>Simple. Si en 60 días no quedas conforme, nos escribes a correo@ejemplo.com, nos devuelves los envases sin abrir y te reembolsamos el 100% de tu dinero.</p>"
+     }
+    },
+    "faq_3YkLT8": {
+     "type": "faq",
+     "settings": {
+      "question": "¿Es para todos los días?",
+      "answer": "<p>Sí. No es un detox de 7 días que te deja igual: es un hábito diario que mantiene tu panza plana, todas las mañanas.</p>"
+     }
+    }
+   },
+   "block_order": [
+    "faq_KKpwiN",
+    "faq_eiGkjr",
+    "faq_fzqfbV",
+    "faq_VYtdGH",
+    "faq_EzCMTq",
+    "faq_BB9XFg",
+    "faq_3YkLT8"
+   ],
+   "name": "FAQ Accordion",
+   "settings": {
+    "heading": "<h3>Preguntas frecuentes<strong><br/></strong>Lo que más nos preguntan.</h3>",
+    "heading_color": "#3f9f7c",
+    "heading_size": 36,
+    "body": "<p>Cómo funciona Marca1 Orégano y cómo sacarle el máximo provecho.</p>",
+    "body_color": "#555555",
+    "body_size": 16,
+    "question_color": "#1a1a1a",
+    "question_size": 16,
+    "answer_color": "#444444",
+    "answer_size": 15,
+    "icon_color": "#1a1a1a",
+    "divider_color": "#e5e5e5",
+    "divider_width": 1,
+    "item_padding": 16,
+    "bg_type": "solid",
+    "bg_color": "#ffffff",
+    "bg_color_2": "#f5f3ef",
+    "gradient_direction": "to bottom",
+    "col_gap": 64,
+    "padding_top": 56,
+    "padding_bottom": 56
+   }
+  },
+  "1780342282c006ad6d": {
+   "type": "apps",
+   "blocks": {
+    "judge_me_reviews_review_widget_JdDqKm": {
+     "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+     "settings": {
+      "review_data": "real_data",
+      "max_width": 1200,
+      "show_shop_reviews": false,
+      "empty_state": "other_products_reviews"
+     }
+    }
+   },
+   "block_order": [
+    "judge_me_reviews_review_widget_JdDqKm"
+   ],
+   "settings": {
+    "include_margins": true
+   },
+   "disabled": true
+  },
+  "ore3_verde": {
+   "type": "ore3-verde",
+   "settings": {}
+  }
+ },
+ "order": [
+  "sticky_add_to_cart_t3Rgf9",
+  "ore3_xv4deg",
+  "main",
+  "ore3_pfewht",
+  "ore3_9cji63",
+  "ore3_hkdngf",
+  "ore3_dedcpx",
+  "ore3_xaua9b",
+  "ore3_p9akdz",
+  "ore3_qlgfww",
+  "ore3_u7qqxf",
+  "ore3_cugery",
+  "ore3_yflp44",
+  "ore3_wf8itp",
+  "ore3_ppfjyn",
+  "ore3_xgqwvr",
+  "faq_accordion_jH7tny",
+  "1780342282c006ad6d",
+  "ore3_verde"
+ ]
+}

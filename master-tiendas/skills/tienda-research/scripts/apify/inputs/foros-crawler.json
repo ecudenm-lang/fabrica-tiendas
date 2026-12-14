@@ -1,0 +1,14 @@
+{
+  "_comment": "HealthUnlocked (comunidad hipertension UK) — VoC britanica pura: NHS, GP, repeat prescription, surgery.",
+  "startUrls": [
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" }
+  ],
+  "maxCrawlPages": 35,
+  "crawlerType": "playwright:firefox",
+  "saveMarkdown": true,
+  "includeUrlGlobs": [ { "glob": "https://ejemplo.com" } ],
+  "proxyConfiguration": { "useApifyProxy": true }
+}

@@ -1,0 +1,12 @@
+{
+  "startUrls": [
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" },
+    { "url": "https://ejemplo.com" }
+  ],
+  "maxCrawlPages": 30, "crawlerType": "playwright:firefox", "saveMarkdown": true,
+  "proxy": { "useApifyProxy": true }
+}
